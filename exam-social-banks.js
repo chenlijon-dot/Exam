@@ -93,6 +93,16 @@
       schoolBankLabel: '升學王七年級 3-1｜紙本自我練習錯題',
       schoolBankTitle: '各校考題〈錯題〉'
     },
+    'hist-05': {
+      title: '第5章　清帝國時期農商業的發展',
+      subtitle: '第5章｜選擇難度',
+      path: 'chapter-bank/social/7-1/history/chapter-05',
+      questionCounts: { easy: 20, medium: 30, hard: 50 },
+      scoreMode: 'percent',
+      subjectName: '歷史',
+      backText: '歷史章節',
+      pathLabel: '歷史'
+    },
     'civics-01': {
       title: '第1章　公民與公民德性',
       subtitle: '第1章｜選擇題庫',
@@ -233,7 +243,8 @@
     if (!item) return;
     const badge = button?.querySelector('.catalog-badge');
     const chapter = CHAPTERS[currentChapterKey];
-    const oldBadge = badge?.textContent || `${chapter.questionCount} 題`;
+    const expectedCount = chapter.questionCounts?.[level] ?? chapter.questionCount;
+    const oldBadge = badge?.textContent || `${expectedCount} 題`;
     if (button) button.disabled = true;
     if (badge) badge.textContent = '載入中';
     try {
@@ -241,8 +252,8 @@
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       const data = await res.json();
       const questions = Array.isArray(data.questions) ? data.questions : [];
-      if (questions.length !== chapter.questionCount) {
-        throw new Error(`題庫題數異常：預期 ${chapter.questionCount} 題，實際 ${questions.length} 題`);
+      if (questions.length !== expectedCount) {
+        throw new Error(`題庫題數異常：預期 ${expectedCount} 題，實際 ${questions.length} 題`);
       }
       if (typeof banks === 'undefined' || typeof startExam !== 'function') throw new Error('題庫引擎尚未就緒');
 
@@ -294,11 +305,11 @@
       <button class="catalog-back" id="backSocialGeo01Btn">← 返回${backText}</button>
       <div class="catalog-path">社會　›　${pathLabel}　›　七年級上學期（一上）　›　第一冊　›　${chapter.title}</div>
       <h2 class="catalog-title">${chapter.title}</h2>
-      <p class="catalog-sub">目前先以文字選擇題為主；每個難度 ${chapter.questionCount} 題，每題 ${chapter.pointsPerQuestion} 分。</p>
+      <p class="catalog-sub">目前先以文字選擇題為主；${chapter.questionCounts ? `簡易 ${chapter.questionCounts.easy} 題、中等 ${chapter.questionCounts.medium} 題、困難 ${chapter.questionCounts.hard} 題，採百分制。` : `每個難度 ${chapter.questionCount} 題，每題 ${chapter.pointsPerQuestion} 分。`}</p>
       <div class="catalog-grid">
         ${Object.entries(LEVELS).map(([key, item]) => `
           <button class="catalog-card" id="socialGeo01${key[0].toUpperCase() + key.slice(1)}Btn">
-            <span class="top"><span class="icon">${item.icon}</span><strong>${item.label}</strong><span class="catalog-badge">${chapter.questionCount} 題</span></span>
+            <span class="top"><span class="icon">${item.icon}</span><strong>${item.label}</strong><span class="catalog-badge">${chapter.questionCounts?.[key] ?? chapter.questionCount} 題</span></span>
             <span class="desc">${item.desc}</span>
           </button>`).join('')}
         ${chapter.schoolBank ? `
@@ -327,7 +338,7 @@
   }
 
   document.addEventListener('click', event => {
-    const chapter = event.target.closest?.('[data-social-chapter="geo-01"], [data-social-chapter="geo-02"], [data-social-chapter="geo-03"], [data-social-chapter="geo-04"], [data-social-chapter="hist-01"], [data-social-chapter="hist-02"], [data-social-chapter="hist-03"], [data-social-chapter="civics-01"], [data-social-chapter="civics-02"], [data-social-chapter="civics-03"]');
+    const chapter = event.target.closest?.('[data-social-chapter="geo-01"], [data-social-chapter="geo-02"], [data-social-chapter="geo-03"], [data-social-chapter="geo-04"], [data-social-chapter="hist-01"], [data-social-chapter="hist-02"], [data-social-chapter="hist-03"], [data-social-chapter="hist-05"], [data-social-chapter="civics-01"], [data-social-chapter="civics-02"], [data-social-chapter="civics-03"]');
     if (!chapter) return;
     event.preventDefault();
     event.stopImmediatePropagation();

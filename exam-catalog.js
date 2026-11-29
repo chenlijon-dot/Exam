@@ -330,7 +330,8 @@
         { key: 'hist-inquiry-02', code: '歷史探查', title: '面對臺灣——從被動到積極的清帝國', page: 138, type: 'inquiry' },
         {
           key: 'hist-05', code: '第5章', title: '清帝國時期農商業的發展', page: 140, type: 'chapter',
-          detail: '5-1 農業發展（p.142）｜5-2 商業活動（p.144）'
+          referenceReady: true,
+          detail: 'p.140～149 教材已收錄；5-1 農業發展（p.142）｜5-2 商業活動（p.144）｜簡易20題／中等30題／困難50題'
         },
         {
           key: 'hist-06', code: '第6章', title: '清帝國時期社會文化的變遷', page: 150, type: 'chapter',
