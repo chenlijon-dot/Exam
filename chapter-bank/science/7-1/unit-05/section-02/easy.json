@@ -1,0 +1,630 @@
+{
+ "schemaVersion": 3,
+ "exam": {
+  "title": "5-2 神經系統｜簡易",
+  "difficulty": "science-7-1-u05-s02-easy",
+  "sourceType": "practice-generated",
+  "subject": "science",
+  "subjectLabel": "自然",
+  "semester": "7-1",
+  "semesterLabel": "七年級上學期",
+  "unitGroup": "unit-05",
+  "unitGroupLabel": "單元 5 生物體內的協調作用",
+  "section": "section-02",
+  "unit": "5-2 神經系統",
+  "difficultyLabel": "簡易",
+  "scoreMode": "percent",
+  "questionCount": 20,
+  "preserveOptionOrder": false,
+  "analysisEligible": true,
+  "lifecycle": "active",
+  "status": "ready",
+  "sourceMaterial": "biology_7-1_5-1_5-2.md；僅取 5-2，頁251～257、259～261；原始來源缺258、262～267頁",
+  "sourceNote": "依5-2辨識教材 p.251–257、259–261 核對題幹、選項、答案與詳解後啟用；原書 p.258、262–267 未提供，未據此補題。AI協助校對，非人工逐題背書。",
+  "targetQuestionCount": 20,
+  "reviewStatus": "assistant-reviewed-against-available-textbook",
+  "answerAuthority": "使用者提供的5-2教材辨識文字 p.251–257、259–261（原書 p.258、262–267 未提供）"
+ },
+ "questions": [
+  {
+   "questionId": "261213231600000",
+   "revision": 1,
+   "lifecycle": "active",
+   "number": 1,
+   "q": "神經系統在接受刺激到產生反應的過程中，主要負責什麼？",
+   "o": [
+    "傳遞、統整訊息並協調反應",
+    "運送氧氣",
+    "分解廢物",
+    "製造養分"
+   ],
+   "a": 0,
+   "e": "神經系統負責訊息傳遞、統整與協調。",
+   "sourceType": "practice-generated",
+   "answerVerified": true,
+   "conceptIds": [
+    "science-7-1-u05-s02-nervous-function"
+   ],
+   "sourcePage": 251,
+   "sourceNote": "神經系統功能",
+   "preserveOptionOrder": false,
+   "optionCanonicalIndices": [
+    1,
+    2,
+    3,
+    0
+   ],
+   "reviewStatus": "assistant-reviewed"
+  },
+  {
+   "questionId": "261213231600001",
+   "revision": 1,
+   "lifecycle": "active",
+   "number": 2,
+   "q": "神經系統的基本單位稱為什麼？",
+   "o": [
+    "受器",
+    "神經元",
+    "肌肉細胞",
+    "腺體"
+   ],
+   "a": 1,
+   "e": "神經細胞又稱神經元，是神經系統基本單位，負責傳遞訊息。",
+   "sourceType": "practice-generated",
+   "answerVerified": true,
+   "conceptIds": [
+    "science-7-1-u05-s02-neuron-def"
+   ],
+   "sourcePage": 251,
+   "sourceNote": "神經元",
+   "preserveOptionOrder": false,
+   "optionCanonicalIndices": [
+    3,
+    0,
+    1,
+    2
+   ],
+   "reviewStatus": "assistant-reviewed"
+  },
+  {
+   "questionId": "261213231600002",
+   "revision": 1,
+   "lifecycle": "active",
+   "number": 3,
+   "q": "神經元中含有細胞核、控制代謝與生長的部位是？",
+   "o": [
+    "突觸",
+    "神經纖維",
+    "細胞本體",
+    "神經束"
+   ],
+   "a": 2,
+   "e": "細胞本體含細胞核，控制代謝與生長，並整合、發出訊息。",
+   "sourceType": "practice-generated",
+   "answerVerified": true,
+   "conceptIds": [
+    "science-7-1-u05-s02-cell-body"
+   ],
+   "sourcePage": 251,
+   "sourceNote": "神經元構造",
+   "preserveOptionOrder": false,
+   "optionCanonicalIndices": [
+    3,
+    0,
+    1,
+    2
+   ],
+   "reviewStatus": "assistant-reviewed"
+  },
+  {
+   "questionId": "261213231600003",
+   "revision": 1,
+   "lifecycle": "active",
+   "number": 4,
+   "q": "神經元負責接收與傳遞訊息的突起部分稱為什麼？",
+   "o": [
+    "腦膜",
+    "細胞本體",
+    "細胞核",
+    "神經纖維"
+   ],
+   "a": 3,
+   "e": "神經纖維是神經元的突起，負責接收與傳遞訊息。",
+   "sourceType": "practice-generated",
+   "answerVerified": true,
+   "conceptIds": [
+    "science-7-1-u05-s02-nerve-fiber"
+   ],
+   "sourcePage": 251,
+   "sourceNote": "神經元構造",
+   "preserveOptionOrder": false,
+   "optionCanonicalIndices": [
+    3,
+    0,
+    1,
+    2
+   ],
+   "reviewStatus": "assistant-reviewed"
+  },
+  {
+   "questionId": "261213231600004",
+   "revision": 1,
+   "lifecycle": "active",
+   "number": 5,
+   "q": "許多神經纖維聚集成束，稱為什麼？",
+   "o": [
+    "神經",
+    "脊髓",
+    "大腦",
+    "受器"
+   ],
+   "a": 0,
+   "e": "神經纖維聚集成束稱為神經。",
+   "sourceType": "practice-generated",
+   "answerVerified": true,
+   "conceptIds": [
+    "science-7-1-u05-s02-nerve-bundle"
+   ],
+   "sourcePage": 251,
+   "sourceNote": "神經元構造",
+   "preserveOptionOrder": false,
+   "optionCanonicalIndices": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "reviewStatus": "assistant-reviewed"
+  },
+  {
+   "questionId": "261213231600005",
+   "revision": 1,
+   "lifecycle": "active",
+   "number": 6,
+   "q": "人體的中樞神經系統由哪兩部分組成？",
+   "o": [
+    "脊髓與脊神經",
+    "腦與脊髓",
+    "腦神經與脊神經",
+    "大腦與小腦"
+   ],
+   "a": 1,
+   "e": "中樞神經系統包括腦與脊髓，是指揮中心。",
+   "sourceType": "practice-generated",
+   "answerVerified": true,
+   "conceptIds": [
+    "science-7-1-u05-s02-cns-def"
+   ],
+   "sourcePage": 252,
+   "sourceNote": "神經系統組成",
+   "preserveOptionOrder": false,
+   "optionCanonicalIndices": [
+    3,
+    0,
+    1,
+    2
+   ],
+   "reviewStatus": "assistant-reviewed"
+  },
+  {
+   "questionId": "261213231600006",
+   "revision": 1,
+   "lifecycle": "active",
+   "number": 7,
+   "q": "人體的周圍神經系統包括哪兩類神經？",
+   "o": [
+    "視神經與聽神經",
+    "感覺神經與運動神經",
+    "腦神經與脊神經",
+    "大腦與脊髓"
+   ],
+   "a": 2,
+   "e": "周圍神經系統由腦神經（12對）與脊神經（31對）組成。",
+   "sourceType": "practice-generated",
+   "answerVerified": true,
+   "conceptIds": [
+    "science-7-1-u05-s02-pns-def"
+   ],
+   "sourcePage": 252,
+   "sourceNote": "神經系統組成",
+   "preserveOptionOrder": false,
+   "optionCanonicalIndices": [
+    3,
+    0,
+    1,
+    2
+   ],
+   "reviewStatus": "assistant-reviewed"
+  },
+  {
+   "questionId": "261213231600007",
+   "revision": 1,
+   "lifecycle": "active",
+   "number": 8,
+   "q": "人體的腦神經共有幾對？",
+   "o": [
+    "24對",
+    "31對",
+    "10對",
+    "12對"
+   ],
+   "a": 3,
+   "e": "腦神經共12對，連接腦與眼、耳、鼻、顏面、內臟等。",
+   "sourceType": "practice-generated",
+   "answerVerified": true,
+   "conceptIds": [
+    "science-7-1-u05-s02-cranial-count"
+   ],
+   "sourcePage": 254,
+   "sourceNote": "腦神經",
+   "preserveOptionOrder": false,
+   "optionCanonicalIndices": [
+    2,
+    3,
+    0,
+    1
+   ],
+   "reviewStatus": "assistant-reviewed"
+  },
+  {
+   "questionId": "261213231600008",
+   "revision": 1,
+   "lifecycle": "active",
+   "number": 9,
+   "q": "人體的脊神經共有幾對？",
+   "o": [
+    "31對",
+    "62對",
+    "12對",
+    "20對"
+   ],
+   "a": 0,
+   "e": "脊神經共31對，連接脊髓與軀幹、四肢、內臟等。",
+   "sourceType": "practice-generated",
+   "answerVerified": true,
+   "conceptIds": [
+    "science-7-1-u05-s02-spinal-count"
+   ],
+   "sourcePage": 254,
+   "sourceNote": "脊神經",
+   "preserveOptionOrder": false,
+   "optionCanonicalIndices": [
+    2,
+    3,
+    0,
+    1
+   ],
+   "reviewStatus": "assistant-reviewed"
+  },
+  {
+   "questionId": "261213231600009",
+   "revision": 1,
+   "lifecycle": "active",
+   "number": 10,
+   "q": "主管運動、感覺、語言、記憶與思考，是意識中樞的部位是？",
+   "o": [
+    "腦幹",
+    "大腦",
+    "脊髓",
+    "小腦"
+   ],
+   "a": 1,
+   "e": "大腦主管運動、感覺、語言、記憶、思考，是意識中樞。",
+   "sourceType": "practice-generated",
+   "answerVerified": true,
+   "conceptIds": [
+    "science-7-1-u05-s02-cerebrum-function"
+   ],
+   "sourcePage": 253,
+   "sourceNote": "大腦",
+   "preserveOptionOrder": false,
+   "optionCanonicalIndices": [
+    1,
+    2,
+    3,
+    0
+   ],
+   "reviewStatus": "assistant-reviewed"
+  },
+  {
+   "questionId": "261213231600010",
+   "revision": 1,
+   "lifecycle": "active",
+   "number": 11,
+   "q": "協調全身肌肉、維持身體平衡的部位是？",
+   "o": [
+    "間腦",
+    "大腦",
+    "小腦",
+    "腦幹"
+   ],
+   "a": 2,
+   "e": "小腦協調肌肉、維持平衡，稱平衡中樞。",
+   "sourceType": "practice-generated",
+   "answerVerified": true,
+   "conceptIds": [
+    "science-7-1-u05-s02-cerebellum-function"
+   ],
+   "sourcePage": 254,
+   "sourceNote": "小腦",
+   "preserveOptionOrder": false,
+   "optionCanonicalIndices": [
+    3,
+    0,
+    1,
+    2
+   ],
+   "reviewStatus": "assistant-reviewed"
+  },
+  {
+   "questionId": "261213231600011",
+   "revision": 1,
+   "lifecycle": "active",
+   "number": 12,
+   "q": "與心跳、呼吸等生命機能密切相關，稱為生命中樞的部位是？",
+   "o": [
+    "小腦",
+    "大腦",
+    "脊髓",
+    "腦幹"
+   ],
+   "a": 3,
+   "e": "腦幹與心跳、呼吸等生命機能密切相關，稱生命中樞。",
+   "sourceType": "practice-generated",
+   "answerVerified": true,
+   "conceptIds": [
+    "science-7-1-u05-s02-brainstem-function"
+   ],
+   "sourcePage": 254,
+   "sourceNote": "腦幹",
+   "preserveOptionOrder": false,
+   "optionCanonicalIndices": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "reviewStatus": "assistant-reviewed"
+  },
+  {
+   "questionId": "261213231600012",
+   "revision": 1,
+   "lifecycle": "active",
+   "number": 13,
+   "q": "位於大腦後下方、體積僅次於大腦的部位是？",
+   "o": [
+    "小腦",
+    "腦幹",
+    "間腦",
+    "脊髓"
+   ],
+   "a": 0,
+   "e": "小腦位於大腦後下方，體積僅次於大腦。",
+   "sourceType": "practice-generated",
+   "answerVerified": true,
+   "conceptIds": [
+    "science-7-1-u05-s02-cerebellum-location"
+   ],
+   "sourcePage": 254,
+   "sourceNote": "小腦",
+   "preserveOptionOrder": false,
+   "optionCanonicalIndices": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "reviewStatus": "assistant-reviewed"
+  },
+  {
+   "questionId": "261213231600013",
+   "revision": 1,
+   "lifecycle": "active",
+   "number": 14,
+   "q": "保護腦的硬骨構造是什麼？",
+   "o": [
+    "脊椎骨",
+    "顱骨",
+    "肋骨",
+    "胸骨"
+   ],
+   "a": 1,
+   "e": "腦由顱骨保護，脊髓由脊椎骨保護。",
+   "sourceType": "practice-generated",
+   "answerVerified": true,
+   "conceptIds": [
+    "science-7-1-u05-s02-skull-protection"
+   ],
+   "sourcePage": 252,
+   "sourceNote": "中樞保護",
+   "preserveOptionOrder": false,
+   "optionCanonicalIndices": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "reviewStatus": "assistant-reviewed"
+  },
+  {
+   "questionId": "261213231600014",
+   "revision": 1,
+   "lifecycle": "active",
+   "number": 15,
+   "q": "保護脊髓的硬骨構造是什麼？",
+   "o": [
+    "顱骨",
+    "肋骨",
+    "脊椎骨",
+    "骨盆"
+   ],
+   "a": 2,
+   "e": "脊髓由脊椎骨（脊柱）保護。",
+   "sourceType": "practice-generated",
+   "answerVerified": true,
+   "conceptIds": [
+    "science-7-1-u05-s02-spine-protection"
+   ],
+   "sourcePage": 252,
+   "sourceNote": "中樞保護",
+   "preserveOptionOrder": false,
+   "optionCanonicalIndices": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "reviewStatus": "assistant-reviewed"
+  },
+  {
+   "questionId": "261213231600015",
+   "revision": 1,
+   "lifecycle": "active",
+   "number": 16,
+   "q": "將受器端的訊息傳遞到神經中樞的是哪一種神經元？",
+   "o": [
+    "聯絡神經元",
+    "肌肉神經元",
+    "運動神經元",
+    "感覺神經元"
+   ],
+   "a": 3,
+   "e": "感覺神經元將受器訊息傳入腦或脊髓。",
+   "sourceType": "practice-generated",
+   "answerVerified": true,
+   "conceptIds": [
+    "science-7-1-u05-s02-sensory-neuron"
+   ],
+   "sourcePage": 255,
+   "sourceNote": "神經傳導路徑",
+   "preserveOptionOrder": false,
+   "optionCanonicalIndices": [
+    2,
+    3,
+    0,
+    1
+   ],
+   "reviewStatus": "assistant-reviewed"
+  },
+  {
+   "questionId": "261213231600016",
+   "revision": 1,
+   "lifecycle": "active",
+   "number": 17,
+   "q": "將神經中樞的命令傳送到動器的是哪一種神經元？",
+   "o": [
+    "運動神經元",
+    "受器",
+    "腺體",
+    "感覺神經元"
+   ],
+   "a": 0,
+   "e": "運動神經元將中樞命令傳至肌肉、腺體等動器。",
+   "sourceType": "practice-generated",
+   "answerVerified": true,
+   "conceptIds": [
+    "science-7-1-u05-s02-motor-neuron"
+   ],
+   "sourcePage": 255,
+   "sourceNote": "神經傳導路徑",
+   "preserveOptionOrder": false,
+   "optionCanonicalIndices": [
+    1,
+    2,
+    3,
+    0
+   ],
+   "reviewStatus": "assistant-reviewed"
+  },
+  {
+   "questionId": "261213231600017",
+   "revision": 1,
+   "lifecycle": "active",
+   "number": 18,
+   "q": "生物從接受刺激到產生反應所需的時間稱為什麼？",
+   "o": [
+    "傳導速度",
+    "反應時間",
+    "反射時間",
+    "適應時間"
+   ],
+   "a": 1,
+   "e": "從接受刺激到產生反應所需時間稱為反應時間。",
+   "sourceType": "practice-generated",
+   "answerVerified": true,
+   "conceptIds": [
+    "science-7-1-u05-s02-reaction-time-def"
+   ],
+   "sourcePage": 256,
+   "sourceNote": "反應時間",
+   "preserveOptionOrder": false,
+   "optionCanonicalIndices": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "reviewStatus": "assistant-reviewed"
+  },
+  {
+   "questionId": "261213231600018",
+   "revision": 1,
+   "lifecycle": "active",
+   "number": 19,
+   "q": "手碰到熱茶壺立刻縮回，這種不經大腦意識判斷的快速反應稱為什麼？",
+   "o": [
+    "學習行為",
+    "意識行為",
+    "反射作用",
+    "感覺疲勞"
+   ],
+   "a": 2,
+   "e": "不經大腦意識思考而快速反應，稱為反射作用。",
+   "sourceType": "practice-generated",
+   "answerVerified": true,
+   "conceptIds": [
+    "science-7-1-u05-s02-reflex-def"
+   ],
+   "sourcePage": 257,
+   "sourceNote": "反射作用",
+   "preserveOptionOrder": false,
+   "optionCanonicalIndices": [
+    3,
+    0,
+    1,
+    2
+   ],
+   "reviewStatus": "assistant-reviewed"
+  },
+  {
+   "questionId": "261213231600019",
+   "revision": 1,
+   "lifecycle": "active",
+   "number": 20,
+   "q": "四肢反射的中樞主要是哪一個部位？",
+   "o": [
+    "間腦",
+    "大腦",
+    "小腦",
+    "脊髓"
+   ],
+   "a": 3,
+   "e": "脊髓是四肢反射中樞，如碰熱物縮手由脊髓控制。",
+   "sourceType": "practice-generated",
+   "answerVerified": true,
+   "conceptIds": [
+    "science-7-1-u05-s02-spinal-reflex-center"
+   ],
+   "sourcePage": 254,
+   "sourceNote": "脊髓",
+   "preserveOptionOrder": false,
+   "optionCanonicalIndices": [
+    3,
+    0,
+    1,
+    2
+   ],
+   "reviewStatus": "assistant-reviewed"
+  }
+ ]
+}

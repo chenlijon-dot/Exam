@@ -1,0 +1,930 @@
+{
+ "schemaVersion": 3,
+ "exam": {
+  "title": "5-2 神經系統｜困難",
+  "difficulty": "science-7-1-u05-s02-hard",
+  "sourceType": "practice-generated",
+  "subject": "science",
+  "subjectLabel": "自然",
+  "semester": "7-1",
+  "semesterLabel": "七年級上學期",
+  "unitGroup": "unit-05",
+  "unitGroupLabel": "單元 5 生物體內的協調作用",
+  "section": "section-02",
+  "unit": "5-2 神經系統",
+  "difficultyLabel": "困難",
+  "scoreMode": "percent",
+  "questionCount": 30,
+  "preserveOptionOrder": false,
+  "analysisEligible": true,
+  "lifecycle": "active",
+  "status": "ready",
+  "sourceMaterial": "biology_7-1_5-1_5-2.md；僅取 5-2，頁251～257、259～261；原始來源缺258、262～267頁",
+  "sourceNote": "依5-2辨識教材 p.251–257、259–261 核對題幹、選項、答案與詳解後啟用；原書 p.258、262–267 未提供，未據此補題。AI協助校對，非人工逐題背書。",
+  "targetQuestionCount": 30,
+  "reviewStatus": "assistant-reviewed-against-available-textbook",
+  "answerAuthority": "使用者提供的5-2教材辨識文字 p.251–257、259–261（原書 p.258、262–267 未提供）"
+ },
+ "questions": [
+  {
+   "questionId": "261213231600040",
+   "revision": 1,
+   "lifecycle": "active",
+   "number": 1,
+   "q": "下列哪一項的傳導路徑順序正確？",
+   "o": [
+    "刺激→受器→感覺神經元→中樞→運動神經元→動器→反應",
+    "刺激→受器→運動神經元→中樞→感覺神經元→動器→反應",
+    "刺激→中樞→受器→感覺神經元→動器→運動神經元→反應",
+    "刺激→動器→感覺神經元→中樞→運動神經元→受器→反應"
+   ],
+   "a": 0,
+   "e": "基本路徑：刺激→受器→感覺神經元→中樞→運動神經元→動器→反應。",
+   "sourceType": "practice-generated",
+   "answerVerified": true,
+   "conceptIds": [
+    "science-7-1-u05-s02-pathway-order"
+   ],
+   "sourcePage": 255,
+   "sourceNote": "路徑判讀",
+   "preserveOptionOrder": false,
+   "optionCanonicalIndices": [
+    1,
+    2,
+    3,
+    0
+   ],
+   "reviewStatus": "assistant-reviewed"
+  },
+  {
+   "questionId": "261213231600041",
+   "revision": 1,
+   "lifecycle": "active",
+   "number": 2,
+   "q": "看見小狗伸手握手，比看見小狗微笑反應時間通常較長，主要原因是？",
+   "o": [
+    "握手需要小腦判斷",
+    "握手路徑經大腦再下傳脊髓到手部，路徑較長",
+    "微笑是反射作用",
+    "手部肌肉沒有動器"
+   ],
+   "a": 1,
+   "e": "握手路徑較長，反應時間較長；微笑與握手都是意識行為。",
+   "sourceType": "practice-generated",
+   "answerVerified": true,
+   "conceptIds": [
+    "science-7-1-u05-s02-handshake-time"
+   ],
+   "sourcePage": 256,
+   "sourceNote": "反應時間推論",
+   "preserveOptionOrder": false,
+   "optionCanonicalIndices": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "reviewStatus": "assistant-reviewed"
+  },
+  {
+   "questionId": "261213231600042",
+   "revision": 1,
+   "lifecycle": "active",
+   "number": 3,
+   "q": "下列何者屬於反射作用？",
+   "o": [
+    "看到紅燈踩煞車",
+    "聽到名字轉頭",
+    "異物接近眼睛立刻眨眼",
+    "看題目寫答案"
+   ],
+   "a": 2,
+   "e": "眨眼由腦幹控制、不經意識判斷，屬反射；其餘經大腦判斷。",
+   "sourceType": "practice-generated",
+   "answerVerified": true,
+   "conceptIds": [
+    "science-7-1-u05-s02-reflex-identification"
+   ],
+   "sourcePage": 257,
+   "sourceNote": "反射辨析",
+   "preserveOptionOrder": false,
+   "optionCanonicalIndices": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "reviewStatus": "assistant-reviewed"
+  },
+  {
+   "questionId": "261213231600043",
+   "revision": 1,
+   "lifecycle": "active",
+   "number": 4,
+   "q": "下列何者屬於大腦意識行為？",
+   "o": [
+    "手碰熱鍋立刻縮回",
+    "打噴嚏",
+    "咳嗽",
+    "縮手後用手撫摸痛處檢查傷勢"
+   ],
+   "a": 3,
+   "e": "撫摸痛處經大腦整合判斷，屬意識行為；其餘為反射。",
+   "sourceType": "practice-generated",
+   "answerVerified": true,
+   "conceptIds": [
+    "science-7-1-u05-s02-conscious-identification"
+   ],
+   "sourcePage": 257,
+   "sourceNote": "反射辨析",
+   "preserveOptionOrder": false,
+   "optionCanonicalIndices": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "reviewStatus": "assistant-reviewed"
+  },
+  {
+   "questionId": "261213231600044",
+   "revision": 1,
+   "lifecycle": "active",
+   "number": 5,
+   "q": "手碰熱茶壺的完整過程，下列敘述何者正確？",
+   "o": [
+    "脊髓先命令縮手，訊息同時上傳大腦產生痛覺",
+    "縮手與痛覺都由小腦控制",
+    "痛覺由運動神經元傳入大腦",
+    "先感覺痛，大腦判斷後才縮手"
+   ],
+   "a": 0,
+   "e": "縮手是脊反射，訊息也上傳大腦感覺區產生疼痛。",
+   "sourceType": "practice-generated",
+   "answerVerified": true,
+   "conceptIds": [
+    "science-7-1-u05-s02-hot-pot-sequence"
+   ],
+   "sourcePage": 257,
+   "sourceNote": "反射推論",
+   "preserveOptionOrder": false,
+   "optionCanonicalIndices": [
+    1,
+    2,
+    3,
+    0
+   ],
+   "reviewStatus": "assistant-reviewed"
+  },
+  {
+   "questionId": "261213231600045",
+   "revision": 1,
+   "lifecycle": "active",
+   "number": 6,
+   "q": "某生脊髓胸段受損，但大腦正常。下列推論何者最合理？",
+   "o": [
+    "完全無法思考",
+    "腳部訊息傳遞與反射可能受影響，但意識思考仍在",
+    "心跳立刻停止",
+    "腦神經全部失效"
+   ],
+   "a": 1,
+   "e": "脊髓負責傳導與四肢反射，受損影響下傳與反射；大腦意識仍在。",
+   "sourceType": "practice-generated",
+   "answerVerified": true,
+   "conceptIds": [
+    "science-7-1-u05-s02-cord-injury"
+   ],
+   "sourcePage": 254,
+   "sourceNote": "部位功能推論",
+   "preserveOptionOrder": false,
+   "optionCanonicalIndices": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "reviewStatus": "assistant-reviewed"
+  },
+  {
+   "questionId": "261213231600046",
+   "revision": 1,
+   "lifecycle": "active",
+   "number": 7,
+   "q": "小腦受損的病人，最可能出現哪種症狀？",
+   "o": [
+    "感覺不到疼痛",
+    "失去語言能力",
+    "走路搖晃、動作不協調",
+    "心跳呼吸停止"
+   ],
+   "a": 2,
+   "e": "小腦協調肌肉、維持平衡，受損造成動作不協調。",
+   "sourceType": "practice-generated",
+   "answerVerified": true,
+   "conceptIds": [
+    "science-7-1-u05-s02-cerebellum-injury"
+   ],
+   "sourcePage": 254,
+   "sourceNote": "部位功能推論",
+   "preserveOptionOrder": false,
+   "optionCanonicalIndices": [
+    3,
+    0,
+    1,
+    2
+   ],
+   "reviewStatus": "assistant-reviewed"
+  },
+  {
+   "questionId": "261213231600047",
+   "revision": 1,
+   "lifecycle": "active",
+   "number": 8,
+   "q": "腦幹嚴重損傷最危險的原因是？",
+   "o": [
+    "不能寫字",
+    "失去記憶",
+    "無法維持平衡",
+    "心跳、呼吸等生命機能受影響"
+   ],
+   "a": 3,
+   "e": "腦幹是生命中樞，嚴重損傷可能造成腦死及死亡。",
+   "sourceType": "practice-generated",
+   "answerVerified": true,
+   "conceptIds": [
+    "science-7-1-u05-s02-brainstem-injury"
+   ],
+   "sourcePage": 254,
+   "sourceNote": "部位功能推論",
+   "preserveOptionOrder": false,
+   "optionCanonicalIndices": [
+    3,
+    0,
+    1,
+    2
+   ],
+   "reviewStatus": "assistant-reviewed"
+  },
+  {
+   "questionId": "261213231600048",
+   "revision": 1,
+   "lifecycle": "active",
+   "number": 9,
+   "q": "大腦右半球受損，較可能影響哪一側身體的活動？",
+   "o": [
+    "左側",
+    "兩側完全相同",
+    "只有頭部",
+    "右側"
+   ],
+   "a": 0,
+   "e": "右半球主要控制左半身活動。",
+   "sourceType": "practice-generated",
+   "answerVerified": true,
+   "conceptIds": [
+    "science-7-1-u05-s02-right-hemisphere-injury"
+   ],
+   "sourcePage": 253,
+   "sourceNote": "大腦推論",
+   "preserveOptionOrder": false,
+   "optionCanonicalIndices": [
+    1,
+    2,
+    3,
+    0
+   ],
+   "reviewStatus": "assistant-reviewed"
+  },
+  {
+   "questionId": "261213231600049",
+   "revision": 1,
+   "lifecycle": "active",
+   "number": 10,
+   "q": "關於感覺神經元與運動神經元，下列敘述何者正確？",
+   "o": [
+    "感覺神經元本身負責產生感覺，運動神經元本身使肌肉收縮",
+    "兩者都負責傳遞訊息，感覺神經元傳入中樞、運動神經元傳出命令",
+    "感覺神經元連接動器，運動神經元連接受器",
+    "兩者都屬於中樞神經系統"
+   ],
+   "a": 1,
+   "e": "兩者皆傳遞訊息；不是神經元本身執行感覺或肌肉運動。",
+   "sourceType": "practice-generated",
+   "answerVerified": true,
+   "conceptIds": [
+    "science-7-1-u05-s02-neuron-roles"
+   ],
+   "sourcePage": 255,
+   "sourceNote": "觀念辨析",
+   "preserveOptionOrder": false,
+   "optionCanonicalIndices": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "reviewStatus": "assistant-reviewed"
+  },
+  {
+   "questionId": "261213231600050",
+   "revision": 1,
+   "lifecycle": "active",
+   "number": 11,
+   "q": "下列哪一組全部屬於中樞神經系統？",
+   "o": [
+    "大腦、腦神經、脊髓",
+    "小腦、脊神經、腦幹",
+    "大腦、小腦、腦幹、脊髓",
+    "腦神經、脊神經、大腦"
+   ],
+   "a": 2,
+   "e": "腦（大腦、小腦、腦幹等）與脊髓屬中樞；腦、脊神經屬周圍。",
+   "sourceType": "practice-generated",
+   "answerVerified": true,
+   "conceptIds": [
+    "science-7-1-u05-s02-cns-group"
+   ],
+   "sourcePage": 252,
+   "sourceNote": "分類判讀",
+   "preserveOptionOrder": false,
+   "optionCanonicalIndices": [
+    2,
+    3,
+    0,
+    1
+   ],
+   "reviewStatus": "assistant-reviewed"
+  },
+  {
+   "questionId": "261213231600051",
+   "revision": 1,
+   "lifecycle": "active",
+   "number": 12,
+   "q": "下列哪一組全部屬於周圍神經系統？",
+   "o": [
+    "小腦、腦幹",
+    "脊髓、脊神經",
+    "大腦、脊髓",
+    "腦神經、脊神經"
+   ],
+   "a": 3,
+   "e": "周圍神經系統由腦神經與脊神經組成。",
+   "sourceType": "practice-generated",
+   "answerVerified": true,
+   "conceptIds": [
+    "science-7-1-u05-s02-pns-group"
+   ],
+   "sourcePage": 252,
+   "sourceNote": "分類判讀",
+   "preserveOptionOrder": false,
+   "optionCanonicalIndices": [
+    2,
+    3,
+    0,
+    1
+   ],
+   "reviewStatus": "assistant-reviewed"
+  },
+  {
+   "questionId": "261213231600052",
+   "revision": 1,
+   "lifecycle": "active",
+   "number": 13,
+   "q": "接尺實驗中，某生5次落距為20、18、16、18、18 cm，平均落距與反應時間約為？（參考表：18 cm→0.19 s，20 cm→0.20 s）",
+   "o": [
+    "平均18 cm，約0.19秒",
+    "平均20 cm，約0.20秒",
+    "平均16 cm，約0.18秒",
+    "平均19 cm，約0.25秒"
+   ],
+   "a": 0,
+   "e": "平均=(20+18+16+18+18)/5=18 cm，對照表約0.19秒。",
+   "sourceType": "practice-generated",
+   "answerVerified": true,
+   "conceptIds": [
+    "science-7-1-u05-s02-ruler-average"
+   ],
+   "sourcePage": 260,
+   "sourceNote": "實驗判讀",
+   "preserveOptionOrder": false,
+   "optionCanonicalIndices": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "reviewStatus": "assistant-reviewed"
+  },
+  {
+   "questionId": "261213231600053",
+   "revision": 1,
+   "lifecycle": "active",
+   "number": 14,
+   "q": "接尺實驗中，落距越大代表什麼？",
+   "o": [
+    "反應時間越短",
+    "反應時間越長",
+    "傳導路徑越短",
+    "專心程度越高"
+   ],
+   "a": 1,
+   "e": "尺落下距離越大，表示從看到到夾住的時間越長。",
+   "sourceType": "practice-generated",
+   "answerVerified": true,
+   "conceptIds": [
+    "science-7-1-u05-s02-ruler-distance"
+   ],
+   "sourcePage": 260,
+   "sourceNote": "實驗判讀",
+   "preserveOptionOrder": false,
+   "optionCanonicalIndices": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "reviewStatus": "assistant-reviewed"
+  },
+  {
+   "questionId": "261213231600054",
+   "revision": 1,
+   "lifecycle": "active",
+   "number": 15,
+   "q": "接尺實驗為什麼要重複測量多次取平均？",
+   "o": [
+    "練習夾尺技巧",
+    "讓尺落得更慢",
+    "減少單次誤差，使結果較可靠",
+    "增加反應時間"
+   ],
+   "a": 2,
+   "e": "多次測量取平均可減少偶然誤差。",
+   "sourceType": "practice-generated",
+   "answerVerified": true,
+   "conceptIds": [
+    "science-7-1-u05-s02-ruler-repeat"
+   ],
+   "sourcePage": 259,
+   "sourceNote": "實驗設計",
+   "preserveOptionOrder": false,
+   "optionCanonicalIndices": [
+    3,
+    0,
+    1,
+    2
+   ],
+   "reviewStatus": "assistant-reviewed"
+  },
+  {
+   "questionId": "261213231600055",
+   "revision": 1,
+   "lifecycle": "active",
+   "number": 16,
+   "q": "接尺實驗中，主試者放尺時機不固定、受試者事先不知道，主要是為了避免什麼？",
+   "o": [
+    "手指張太開",
+    "刻度看不清楚",
+    "尺太重",
+    "受試者預判時機而提前反應"
+   ],
+   "a": 3,
+   "e": "放尺時機由主試者決定，避免受試者預判。",
+   "sourceType": "practice-generated",
+   "answerVerified": true,
+   "conceptIds": [
+    "science-7-1-u05-s02-ruler-timing"
+   ],
+   "sourcePage": 259,
+   "sourceNote": "實驗設計",
+   "preserveOptionOrder": false,
+   "optionCanonicalIndices": [
+    2,
+    3,
+    0,
+    1
+   ],
+   "reviewStatus": "assistant-reviewed"
+  },
+  {
+   "questionId": "261213231600056",
+   "revision": 1,
+   "lifecycle": "active",
+   "number": 17,
+   "q": "兩位同學接尺平均落距分別為16 cm與24 cm，依參考表（16→0.18 s，24→0.22 s），何者反應較快？",
+   "o": [
+    "16 cm者，0.18秒",
+    "兩者相同",
+    "無法比較",
+    "24 cm者，0.22秒"
+   ],
+   "a": 0,
+   "e": "落距較小、反應時間較短者反應較快。",
+   "sourceType": "practice-generated",
+   "answerVerified": true,
+   "conceptIds": [
+    "science-7-1-u05-s02-ruler-compare"
+   ],
+   "sourcePage": 260,
+   "sourceNote": "實驗判讀",
+   "preserveOptionOrder": false,
+   "optionCanonicalIndices": [
+    1,
+    2,
+    3,
+    0
+   ],
+   "reviewStatus": "assistant-reviewed"
+  },
+  {
+   "questionId": "261213231600057",
+   "revision": 1,
+   "lifecycle": "active",
+   "number": 18,
+   "q": "同一人重複接尺，每次反應時間不完全相同。依教材，下列何者不是可能原因？",
+   "o": [
+    "練習程度",
+    "直尺的顏色改變了傳導路徑",
+    "專心程度不同",
+    "神經傳導速度差異"
+   ],
+   "a": 1,
+   "e": "差異與路徑長短、傳導速度、專心程度、練習有關。",
+   "sourceType": "practice-generated",
+   "answerVerified": true,
+   "conceptIds": [
+    "science-7-1-u05-s02-reaction-variation"
+   ],
+   "sourcePage": 261,
+   "sourceNote": "實驗判讀",
+   "preserveOptionOrder": false,
+   "optionCanonicalIndices": [
+    2,
+    3,
+    0,
+    1
+   ],
+   "reviewStatus": "assistant-reviewed"
+  },
+  {
+   "questionId": "261213231600058",
+   "revision": 1,
+   "lifecycle": "active",
+   "number": 19,
+   "q": "全班排成兩列拍肩傳遞計時的活動中，兩組時間不同、同一組重複也不同，最能說明什麼？",
+   "o": [
+    "路徑越長時間越短",
+    "神經傳導不需要時間",
+    "反應時間有個體與次與次之間的差異",
+    "拍肩是反射作用"
+   ],
+   "a": 2,
+   "e": "即使路徑相同，每次反應時間也可能不同。",
+   "sourceType": "practice-generated",
+   "answerVerified": true,
+   "conceptIds": [
+    "science-7-1-u05-s02-shoulder-activity"
+   ],
+   "sourcePage": 256,
+   "sourceNote": "活動判讀",
+   "preserveOptionOrder": false,
+   "optionCanonicalIndices": [
+    3,
+    0,
+    1,
+    2
+   ],
+   "reviewStatus": "assistant-reviewed"
+  },
+  {
+   "questionId": "261213231600059",
+   "revision": 1,
+   "lifecycle": "active",
+   "number": 20,
+   "q": "下列情境的控制中樞配對，何者錯誤？",
+   "o": [
+    "碰熱物縮手：脊髓",
+    "眨眼：腦幹",
+    "寫考卷：大腦",
+    "維持平衡走直線：大腦皮質語言區"
+   ],
+   "a": 3,
+   "e": "平衡協調主要由小腦負責，非語言區。",
+   "sourceType": "practice-generated",
+   "answerVerified": true,
+   "conceptIds": [
+    "science-7-1-u05-s02-center-pairing-error"
+   ],
+   "sourcePage": 254,
+   "sourceNote": "配對辨析",
+   "preserveOptionOrder": false,
+   "optionCanonicalIndices": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "reviewStatus": "assistant-reviewed"
+  },
+  {
+   "questionId": "261213231600060",
+   "revision": 1,
+   "lifecycle": "active",
+   "number": 21,
+   "q": "聞香味流口水與看酸梅流口水，兩者動器相同，但教材路徑中樞不同：前者經＿＿，後者主要經＿＿判斷。",
+   "o": [
+    "腦幹；大腦",
+    "脊髓；小腦",
+    "小腦；腦幹",
+    "大腦；脊髓"
+   ],
+   "a": 0,
+   "e": "聞香味流口水教材示意經腦幹；看見酸梅經大腦意識判斷。",
+   "sourceType": "practice-generated",
+   "answerVerified": true,
+   "conceptIds": [
+    "science-7-1-u05-s02-saliva-compare"
+   ],
+   "sourcePage": 255,
+   "sourceNote": "路徑比較",
+   "preserveOptionOrder": false,
+   "optionCanonicalIndices": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "reviewStatus": "assistant-reviewed"
+  },
+  {
+   "questionId": "261213231600061",
+   "revision": 1,
+   "lifecycle": "active",
+   "number": 22,
+   "q": "某藥物阻斷運動神經元傳導，但感覺神經元正常。手碰熱物時最可能？",
+   "o": [
+    "感覺不到熱，也不會縮手",
+    "能感覺熱，但手無法縮回",
+    "縮手更快",
+    "產生後像"
+   ],
+   "a": 1,
+   "e": "感覺傳入正常可感覺，運動命令無法傳到肌肉，縮手受阻。",
+   "sourceType": "practice-generated",
+   "answerVerified": true,
+   "conceptIds": [
+    "science-7-1-u05-s02-motor-block"
+   ],
+   "sourcePage": 255,
+   "sourceNote": "推論",
+   "preserveOptionOrder": false,
+   "optionCanonicalIndices": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "reviewStatus": "assistant-reviewed"
+  },
+  {
+   "questionId": "261213231600062",
+   "revision": 1,
+   "lifecycle": "active",
+   "number": 23,
+   "q": "某人皮膚受器受損、其他神經正常。手碰熱物時最可能？",
+   "o": [
+    "只痛不縮手",
+    "立刻縮手且感覺痛",
+    "無法接受熱刺激，縮手與痛覺都不易發生",
+    "只縮手不痛"
+   ],
+   "a": 2,
+   "e": "受器無法接受刺激，訊息無法進入，後續反應不易發生。",
+   "sourceType": "practice-generated",
+   "answerVerified": true,
+   "conceptIds": [
+    "science-7-1-u05-s02-receptor-damage-52"
+   ],
+   "sourcePage": 255,
+   "sourceNote": "推論",
+   "preserveOptionOrder": false,
+   "optionCanonicalIndices": [
+    3,
+    0,
+    1,
+    2
+   ],
+   "reviewStatus": "assistant-reviewed"
+  },
+  {
+   "questionId": "261213231600063",
+   "revision": 1,
+   "lifecycle": "active",
+   "number": 24,
+   "q": "關於大腦皮質，下列敘述何者正確？",
+   "o": [
+    "皮質表面平滑無迴轉",
+    "皮質只負責平衡",
+    "外層是白質，內層是灰質",
+    "感覺區、運動區、聯合區都在皮質"
+   ],
+   "a": 3,
+   "e": "皮質含運動區、感覺區、聯合區，表面有迴轉。",
+   "sourceType": "practice-generated",
+   "answerVerified": true,
+   "conceptIds": [
+    "science-7-1-u05-s02-cortex-statement"
+   ],
+   "sourcePage": 253,
+   "sourceNote": "觀念判讀",
+   "preserveOptionOrder": false,
+   "optionCanonicalIndices": [
+    2,
+    3,
+    0,
+    1
+   ],
+   "reviewStatus": "assistant-reviewed"
+  },
+  {
+   "questionId": "261213231600064",
+   "revision": 1,
+   "lifecycle": "active",
+   "number": 25,
+   "q": "適度練習能使動作更熟練，依教材原因是？",
+   "o": [
+    "加強神經元間連繫，使活動更靈活",
+    "受器變成動器",
+    "反應變成反射",
+    "神經元數量大量增加"
+   ],
+   "a": 0,
+   "e": "練習加強神經元間連繫，神經細胞活動更靈活。",
+   "sourceType": "practice-generated",
+   "answerVerified": true,
+   "conceptIds": [
+    "science-7-1-u05-s02-practice-effect"
+   ],
+   "sourcePage": 254,
+   "sourceNote": "觀念判讀",
+   "preserveOptionOrder": false,
+   "optionCanonicalIndices": [
+    1,
+    2,
+    3,
+    0
+   ],
+   "reviewStatus": "assistant-reviewed"
+  },
+  {
+   "questionId": "261213231600065",
+   "revision": 1,
+   "lifecycle": "active",
+   "number": 26,
+   "q": "下列何者最能說明脊髓的雙重功能？",
+   "o": [
+    "只負責思考與記憶",
+    "傳導訊息上下腦部，並為四肢反射中樞",
+    "只管心跳呼吸",
+    "只分布到顏面"
+   ],
+   "a": 1,
+   "e": "脊髓傳達訊息往返腦部，也是四肢反射中樞。",
+   "sourceType": "practice-generated",
+   "answerVerified": true,
+   "conceptIds": [
+    "science-7-1-u05-s02-cord-dual-function"
+   ],
+   "sourcePage": 254,
+   "sourceNote": "觀念判讀",
+   "preserveOptionOrder": false,
+   "optionCanonicalIndices": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "reviewStatus": "assistant-reviewed"
+  },
+  {
+   "questionId": "261213231600066",
+   "revision": 1,
+   "lifecycle": "active",
+   "number": 27,
+   "q": "腦神經與脊神經的比較，下列何者正確？",
+   "o": [
+    "脊神經只分布在頭部",
+    "腦神經31對、脊神經12對",
+    "腦神經連接腦、脊神經連接脊髓",
+    "兩者都屬中樞神經系統"
+   ],
+   "a": 2,
+   "e": "腦神經12對連接腦，脊神經31對連接脊髓，皆屬周圍。",
+   "sourceType": "practice-generated",
+   "answerVerified": true,
+   "conceptIds": [
+    "science-7-1-u05-s02-nerve-compare"
+   ],
+   "sourcePage": 254,
+   "sourceNote": "比較判讀",
+   "preserveOptionOrder": false,
+   "optionCanonicalIndices": [
+    3,
+    0,
+    1,
+    2
+   ],
+   "reviewStatus": "assistant-reviewed"
+  },
+  {
+   "questionId": "261213231600067",
+   "revision": 1,
+   "lifecycle": "active",
+   "number": 28,
+   "q": "反射作用對生存的意義，依教材主要是？",
+   "o": [
+    "產生後像",
+    "調節體溫",
+    "增加學習能力",
+    "快速反應以避免危險、減少傷害"
+   ],
+   "a": 3,
+   "e": "反射不經意識判斷快速反應，有助避免危險、減少傷害。",
+   "sourceType": "practice-generated",
+   "answerVerified": true,
+   "conceptIds": [
+    "science-7-1-u05-s02-reflex-significance"
+   ],
+   "sourcePage": 257,
+   "sourceNote": "觀念判讀",
+   "preserveOptionOrder": false,
+   "optionCanonicalIndices": [
+    2,
+    3,
+    0,
+    1
+   ],
+   "reviewStatus": "assistant-reviewed"
+  },
+  {
+   "questionId": "261213231600068",
+   "revision": 1,
+   "lifecycle": "active",
+   "number": 29,
+   "q": "下列路徑中，何者是「撫摸痛處」的正確路徑？",
+   "o": [
+    "熱→皮膚受器→感覺神經元→脊髓→大腦→脊髓→運動神經元→手部肌肉",
+    "熱→皮膚受器→運動神經元→大腦→感覺神經元→手部肌肉",
+    "熱→手部肌肉→感覺神經元→大腦→運動神經元→皮膚",
+    "熱→皮膚受器→感覺神經元→脊髓→運動神經元→手部肌肉"
+   ],
+   "a": 0,
+   "e": "撫摸痛處經大腦意識判斷，路徑比縮手反射長。",
+   "sourceType": "practice-generated",
+   "answerVerified": true,
+   "conceptIds": [
+    "science-7-1-u05-s02-touch-pain-pathway"
+   ],
+   "sourcePage": 257,
+   "sourceNote": "路徑判讀",
+   "preserveOptionOrder": false,
+   "optionCanonicalIndices": [
+    1,
+    2,
+    3,
+    0
+   ],
+   "reviewStatus": "assistant-reviewed"
+  },
+  {
+   "questionId": "261213231600069",
+   "revision": 1,
+   "lifecycle": "active",
+   "number": 30,
+   "q": "某生說：「接尺是反射，因為反應很快。」下列評論何者最適當？",
+   "o": [
+    "正確，快就是反射",
+    "不正確，接尺經大腦意識判斷，屬意識行為",
+    "正確，因為用手接",
+    "不正確，因為尺不是刺激"
+   ],
+   "a": 1,
+   "e": "是否為反射看是否經大腦意識判斷，不看速度快慢。",
+   "sourceType": "practice-generated",
+   "answerVerified": true,
+   "conceptIds": [
+    "science-7-1-u05-s02-ruler-not-reflex"
+   ],
+   "sourcePage": 259,
+   "sourceNote": "觀念辨析",
+   "preserveOptionOrder": false,
+   "optionCanonicalIndices": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "reviewStatus": "assistant-reviewed"
+  }
+ ]
+}

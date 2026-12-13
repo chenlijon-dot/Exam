@@ -1,0 +1,630 @@
+{
+ "schemaVersion": 3,
+ "exam": {
+  "title": "5-2 神經系統｜中等",
+  "difficulty": "science-7-1-u05-s02-medium",
+  "sourceType": "practice-generated",
+  "subject": "science",
+  "subjectLabel": "自然",
+  "semester": "7-1",
+  "semesterLabel": "七年級上學期",
+  "unitGroup": "unit-05",
+  "unitGroupLabel": "單元 5 生物體內的協調作用",
+  "section": "section-02",
+  "unit": "5-2 神經系統",
+  "difficultyLabel": "中等",
+  "scoreMode": "percent",
+  "questionCount": 20,
+  "preserveOptionOrder": false,
+  "analysisEligible": true,
+  "lifecycle": "active",
+  "status": "ready",
+  "sourceMaterial": "biology_7-1_5-1_5-2.md；僅取 5-2，頁251～257、259～261；原始來源缺258、262～267頁",
+  "sourceNote": "依5-2辨識教材 p.251–257、259–261 核對題幹、選項、答案與詳解後啟用；原書 p.258、262–267 未提供，未據此補題。AI協助校對，非人工逐題背書。",
+  "targetQuestionCount": 20,
+  "reviewStatus": "assistant-reviewed-against-available-textbook",
+  "answerAuthority": "使用者提供的5-2教材辨識文字 p.251–257、259–261（原書 p.258、262–267 未提供）"
+ },
+ "questions": [
+  {
+   "questionId": "261213231600020",
+   "revision": 1,
+   "lifecycle": "active",
+   "number": 1,
+   "q": "大腦左半球主要控制＿＿半身的活動，右半球主要控制＿＿半身。",
+   "o": [
+    "右；左",
+    "左；左",
+    "右；右",
+    "左；右"
+   ],
+   "a": 0,
+   "e": "大腦左右半球與對側身體活動相關。",
+   "sourceType": "practice-generated",
+   "answerVerified": true,
+   "conceptIds": [
+    "science-7-1-u05-s02-cerebrum-contralateral"
+   ],
+   "sourcePage": 253,
+   "sourceNote": "大腦",
+   "preserveOptionOrder": false,
+   "optionCanonicalIndices": [
+    1,
+    2,
+    3,
+    0
+   ],
+   "reviewStatus": "assistant-reviewed"
+  },
+  {
+   "questionId": "261213231600021",
+   "revision": 1,
+   "lifecycle": "active",
+   "number": 2,
+   "q": "依教材概略分類，寫字、語言與邏輯推理主要與大腦＿＿半球有關。",
+   "o": [
+    "腦幹",
+    "左",
+    "右",
+    "小腦"
+   ],
+   "a": 1,
+   "e": "教材補充：左半球主要與寫字、語言、邏輯推理有關。",
+   "sourceType": "practice-generated",
+   "answerVerified": true,
+   "conceptIds": [
+    "science-7-1-u05-s02-left-hemisphere"
+   ],
+   "sourcePage": 253,
+   "sourceNote": "大腦",
+   "preserveOptionOrder": false,
+   "optionCanonicalIndices": [
+    3,
+    0,
+    1,
+    2
+   ],
+   "reviewStatus": "assistant-reviewed"
+  },
+  {
+   "questionId": "261213231600022",
+   "revision": 1,
+   "lifecycle": "active",
+   "number": 3,
+   "q": "依教材概略分類，空間、繪畫與音樂理解創作主要與大腦＿＿半球有關。",
+   "o": [
+    "間腦",
+    "左",
+    "右",
+    "脊髓"
+   ],
+   "a": 2,
+   "e": "教材補充：右半球主要與空間、繪畫、音樂有關。",
+   "sourceType": "practice-generated",
+   "answerVerified": true,
+   "conceptIds": [
+    "science-7-1-u05-s02-right-hemisphere"
+   ],
+   "sourcePage": 253,
+   "sourceNote": "大腦",
+   "preserveOptionOrder": false,
+   "optionCanonicalIndices": [
+    3,
+    0,
+    1,
+    2
+   ],
+   "reviewStatus": "assistant-reviewed"
+  },
+  {
+   "questionId": "261213231600023",
+   "revision": 1,
+   "lifecycle": "active",
+   "number": 4,
+   "q": "大腦外層的灰質稱為＿＿，表面有迴轉。",
+   "o": [
+    "髓質",
+    "腦膜",
+    "白質",
+    "皮質"
+   ],
+   "a": 3,
+   "e": "大腦外層灰質稱皮質，內層白質聯絡腦各部分。",
+   "sourceType": "practice-generated",
+   "answerVerified": true,
+   "conceptIds": [
+    "science-7-1-u05-s02-cortex"
+   ],
+   "sourcePage": 253,
+   "sourceNote": "大腦構造",
+   "preserveOptionOrder": false,
+   "optionCanonicalIndices": [
+    2,
+    3,
+    0,
+    1
+   ],
+   "reviewStatus": "assistant-reviewed"
+  },
+  {
+   "questionId": "261213231600024",
+   "revision": 1,
+   "lifecycle": "active",
+   "number": 5,
+   "q": "大腦皮質中，接受各感覺器訊息的是＿＿，控制隨意運動的是＿＿。",
+   "o": [
+    "感覺區；運動區",
+    "聯合區；感覺區",
+    "感覺區；聯合區",
+    "運動區；感覺區"
+   ],
+   "a": 0,
+   "e": "感覺區接受感覺訊息，運動區控制隨意運動。",
+   "sourceType": "practice-generated",
+   "answerVerified": true,
+   "conceptIds": [
+    "science-7-1-u05-s02-sensory-motor-area"
+   ],
+   "sourcePage": 254,
+   "sourceNote": "大腦分區",
+   "preserveOptionOrder": false,
+   "optionCanonicalIndices": [
+    1,
+    2,
+    3,
+    0
+   ],
+   "reviewStatus": "assistant-reviewed"
+  },
+  {
+   "questionId": "261213231600025",
+   "revision": 1,
+   "lifecycle": "active",
+   "number": 6,
+   "q": "負責思考、學習、語言、記憶，並聯絡感覺區與運動區的是＿＿。",
+   "o": [
+    "小腦",
+    "聯合區",
+    "運動區",
+    "感覺區"
+   ],
+   "a": 1,
+   "e": "聯合區負責思考、學習、語言、記憶及聯絡各區。",
+   "sourceType": "practice-generated",
+   "answerVerified": true,
+   "conceptIds": [
+    "science-7-1-u05-s02-association-area"
+   ],
+   "sourcePage": 254,
+   "sourceNote": "大腦分區",
+   "preserveOptionOrder": false,
+   "optionCanonicalIndices": [
+    3,
+    0,
+    1,
+    2
+   ],
+   "reviewStatus": "assistant-reviewed"
+  },
+  {
+   "questionId": "261213231600026",
+   "revision": 1,
+   "lifecycle": "active",
+   "number": 7,
+   "q": "鳥類飛行與貓的敏捷動作，需要發達的＿＿來協調肌肉與平衡。",
+   "o": [
+    "脊髓",
+    "大腦",
+    "小腦",
+    "腦幹"
+   ],
+   "a": 2,
+   "e": "小腦協調全身肌肉、維持平衡，鳥與貓的小腦發達。",
+   "sourceType": "practice-generated",
+   "answerVerified": true,
+   "conceptIds": [
+    "science-7-1-u05-s02-animal-cerebellum"
+   ],
+   "sourcePage": 254,
+   "sourceNote": "小腦",
+   "preserveOptionOrder": false,
+   "optionCanonicalIndices": [
+    3,
+    0,
+    1,
+    2
+   ],
+   "reviewStatus": "assistant-reviewed"
+  },
+  {
+   "questionId": "261213231600027",
+   "revision": 1,
+   "lifecycle": "active",
+   "number": 8,
+   "q": "腦幹除了心跳、呼吸，也可管制＿＿等反射。",
+   "o": [
+    "語言與記憶",
+    "平衡與協調",
+    "寫字與計算",
+    "噴嚏、咳嗽、眨眼"
+   ],
+   "a": 3,
+   "e": "教材補充：腦幹管制噴嚏、咳嗽、眨眼、唾腺分泌、嘔吐、瞳孔縮放。",
+   "sourceType": "practice-generated",
+   "answerVerified": true,
+   "conceptIds": [
+    "science-7-1-u05-s02-brainstem-reflexes"
+   ],
+   "sourcePage": 254,
+   "sourceNote": "腦幹",
+   "preserveOptionOrder": false,
+   "optionCanonicalIndices": [
+    2,
+    3,
+    0,
+    1
+   ],
+   "reviewStatus": "assistant-reviewed"
+  },
+  {
+   "questionId": "261213231600028",
+   "revision": 1,
+   "lifecycle": "active",
+   "number": 9,
+   "q": "間腦位於大腦下方，包含視丘與＿＿；其中＿＿是體溫調節及口渴、飢餓訊息的中樞。",
+   "o": [
+    "下視丘；下視丘",
+    "小腦；小腦",
+    "腦幹；視丘",
+    "脊髓；下視丘"
+   ],
+   "a": 0,
+   "e": "間腦含視丘與下視丘，下視丘管體溫調節與口渴、飢餓訊息。",
+   "sourceType": "practice-generated",
+   "answerVerified": true,
+   "conceptIds": [
+    "science-7-1-u05-s02-hypothalamus"
+   ],
+   "sourcePage": 254,
+   "sourceNote": "間腦",
+   "preserveOptionOrder": false,
+   "optionCanonicalIndices": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "reviewStatus": "assistant-reviewed"
+  },
+  {
+   "questionId": "261213231600029",
+   "revision": 1,
+   "lifecycle": "active",
+   "number": 10,
+   "q": "脊髓位於腦幹下方、身體＿＿側中央，呈長條狀。",
+   "o": [
+    "腹",
+    "背",
+    "左",
+    "右"
+   ],
+   "a": 1,
+   "e": "脊髓位於身體背側中央。",
+   "sourceType": "practice-generated",
+   "answerVerified": true,
+   "conceptIds": [
+    "science-7-1-u05-s02-cord-location"
+   ],
+   "sourcePage": 254,
+   "sourceNote": "脊髓",
+   "preserveOptionOrder": false,
+   "optionCanonicalIndices": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "reviewStatus": "assistant-reviewed"
+  },
+  {
+   "questionId": "261213231600030",
+   "revision": 1,
+   "lifecycle": "active",
+   "number": 11,
+   "q": "腦神經連接＿＿，分布到眼、耳、鼻、顏面與內臟；脊神經連接＿＿，分布到軀幹與四肢。",
+   "o": [
+    "腦幹；大腦",
+    "脊髓；腦",
+    "腦；脊髓",
+    "大腦；小腦"
+   ],
+   "a": 2,
+   "e": "腦神經連接腦，脊神經連接脊髓。",
+   "sourceType": "practice-generated",
+   "answerVerified": true,
+   "conceptIds": [
+    "science-7-1-u05-s02-nerve-connections"
+   ],
+   "sourcePage": 254,
+   "sourceNote": "周圍神經",
+   "preserveOptionOrder": false,
+   "optionCanonicalIndices": [
+    3,
+    0,
+    1,
+    2
+   ],
+   "reviewStatus": "assistant-reviewed"
+  },
+  {
+   "questionId": "261213231600031",
+   "revision": 1,
+   "lifecycle": "active",
+   "number": 12,
+   "q": "神經傳導的基本路徑為：刺激→受器→＿＿→中樞神經系統→＿＿→動器→反應。",
+   "o": [
+    "腦神經；脊神經",
+    "大腦；脊髓",
+    "運動神經元；感覺神經元",
+    "感覺神經元；運動神經元"
+   ],
+   "a": 3,
+   "e": "感覺神經元傳入中樞，運動神經元由中樞傳出至動器。",
+   "sourceType": "practice-generated",
+   "answerVerified": true,
+   "conceptIds": [
+    "science-7-1-u05-s02-basic-pathway"
+   ],
+   "sourcePage": 255,
+   "sourceNote": "傳導路徑",
+   "preserveOptionOrder": false,
+   "optionCanonicalIndices": [
+    2,
+    3,
+    0,
+    1
+   ],
+   "reviewStatus": "assistant-reviewed"
+  },
+  {
+   "questionId": "261213231600032",
+   "revision": 1,
+   "lifecycle": "active",
+   "number": 13,
+   "q": "看見小狗而微笑的路徑是：眼→感覺神經元→＿＿→運動神經元→臉部肌肉。",
+   "o": [
+    "大腦",
+    "腦幹",
+    "小腦",
+    "脊髓"
+   ],
+   "a": 0,
+   "e": "看見小狗微笑經大腦意識判斷，再命令臉部肌肉。",
+   "sourceType": "practice-generated",
+   "answerVerified": true,
+   "conceptIds": [
+    "science-7-1-u05-s02-smile-pathway"
+   ],
+   "sourcePage": 255,
+   "sourceNote": "傳導路徑",
+   "preserveOptionOrder": false,
+   "optionCanonicalIndices": [
+    1,
+    2,
+    3,
+    0
+   ],
+   "reviewStatus": "assistant-reviewed"
+  },
+  {
+   "questionId": "261213231600033",
+   "revision": 1,
+   "lifecycle": "active",
+   "number": 14,
+   "q": "聞到食物香味而流口水，教材示意的中樞是＿＿，動器是＿＿。",
+   "o": [
+    "大腦；唾腺",
+    "腦幹；唾腺",
+    "脊髓；舌頭",
+    "小腦；唾腺"
+   ],
+   "a": 1,
+   "e": "聞香味流口水：鼻→感覺神經元→腦幹→運動神經元→唾腺。",
+   "sourceType": "practice-generated",
+   "answerVerified": true,
+   "conceptIds": [
+    "science-7-1-u05-s02-saliva-pathway"
+   ],
+   "sourcePage": 255,
+   "sourceNote": "傳導路徑",
+   "preserveOptionOrder": false,
+   "optionCanonicalIndices": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "reviewStatus": "assistant-reviewed"
+  },
+  {
+   "questionId": "261213231600034",
+   "revision": 1,
+   "lifecycle": "active",
+   "number": 15,
+   "q": "看見題目寫下答案的路徑中，思考判斷發生在＿＿，命令再經＿＿傳到手部肌肉。",
+   "o": [
+    "小腦；脊髓",
+    "脊髓；大腦",
+    "大腦；脊髓",
+    "腦幹；小腦"
+   ],
+   "a": 2,
+   "e": "眼→感覺神經元→大腦思考→脊髓→運動神經元→肌肉。",
+   "sourceType": "practice-generated",
+   "answerVerified": true,
+   "conceptIds": [
+    "science-7-1-u05-s02-writing-pathway"
+   ],
+   "sourcePage": 255,
+   "sourceNote": "傳導路徑",
+   "preserveOptionOrder": false,
+   "optionCanonicalIndices": [
+    3,
+    0,
+    1,
+    2
+   ],
+   "reviewStatus": "assistant-reviewed"
+  },
+  {
+   "questionId": "261213231600035",
+   "revision": 1,
+   "lifecycle": "active",
+   "number": 16,
+   "q": "左手被蚊子叮、右手拍打，訊息路徑需經脊髓上傳到＿＿判斷，再下傳命令。",
+   "o": [
+    "腦幹",
+    "間腦",
+    "小腦",
+    "腦"
+   ],
+   "a": 3,
+   "e": "皮膚受器→左手感覺神經元→脊髓→腦→脊髓→右手運動神經元→肌肉。",
+   "sourceType": "practice-generated",
+   "answerVerified": true,
+   "conceptIds": [
+    "science-7-1-u05-s02-mosquito-pathway"
+   ],
+   "sourcePage": 255,
+   "sourceNote": "傳導路徑",
+   "preserveOptionOrder": false,
+   "optionCanonicalIndices": [
+    2,
+    3,
+    0,
+    1
+   ],
+   "reviewStatus": "assistant-reviewed"
+  },
+  {
+   "questionId": "261213231600036",
+   "revision": 1,
+   "lifecycle": "active",
+   "number": 17,
+   "q": "反應時間的長短會受神經傳導路徑＿＿影響；路徑較長，通常反應時間較＿＿。",
+   "o": [
+    "長短；長",
+    "長短；短",
+    "顏色；長",
+    "粗細；短"
+   ],
+   "a": 0,
+   "e": "路徑長短影響反應時間，握手路徑比微笑長、反應較慢。",
+   "sourceType": "practice-generated",
+   "answerVerified": true,
+   "conceptIds": [
+    "science-7-1-u05-s02-path-length-time"
+   ],
+   "sourcePage": 256,
+   "sourceNote": "反應時間",
+   "preserveOptionOrder": false,
+   "optionCanonicalIndices": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "reviewStatus": "assistant-reviewed"
+  },
+  {
+   "questionId": "261213231600037",
+   "revision": 1,
+   "lifecycle": "active",
+   "number": 18,
+   "q": "手碰熱物縮回由＿＿控制，眨眼、打噴嚏則由＿＿控制。",
+   "o": [
+    "大腦；小腦",
+    "脊髓；腦幹",
+    "腦幹；脊髓",
+    "小腦；大腦"
+   ],
+   "a": 1,
+   "e": "縮手是脊反射，眨眼、噴嚏、咳嗽是腦幹控制的腦反射。",
+   "sourceType": "practice-generated",
+   "answerVerified": true,
+   "conceptIds": [
+    "science-7-1-u05-s02-reflex-centers"
+   ],
+   "sourcePage": 257,
+   "sourceNote": "反射作用",
+   "preserveOptionOrder": false,
+   "optionCanonicalIndices": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "reviewStatus": "assistant-reviewed"
+  },
+  {
+   "questionId": "261213231600038",
+   "revision": 1,
+   "lifecycle": "active",
+   "number": 19,
+   "q": "縮手後覺得痛，是因為訊息也經脊髓傳到大腦＿＿，產生疼痛感。",
+   "o": [
+    "小腦",
+    "運動區",
+    "感覺區",
+    "聯合區"
+   ],
+   "a": 2,
+   "e": "訊息傳至大腦感覺區產生疼痛感，之後撫摸痛處是意識行為。",
+   "sourceType": "practice-generated",
+   "answerVerified": true,
+   "conceptIds": [
+    "science-7-1-u05-s02-pain-sensation"
+   ],
+   "sourcePage": 257,
+   "sourceNote": "反射與意識",
+   "preserveOptionOrder": false,
+   "optionCanonicalIndices": [
+    3,
+    0,
+    1,
+    2
+   ],
+   "reviewStatus": "assistant-reviewed"
+  },
+  {
+   "questionId": "261213231600039",
+   "revision": 1,
+   "lifecycle": "active",
+   "number": 20,
+   "q": "接尺實驗中，看到尺滑落到夾住尺，訊息路徑經大腦判斷，屬於＿＿行為。",
+   "o": [
+    "本能",
+    "感覺疲勞",
+    "反射",
+    "意識"
+   ],
+   "a": 3,
+   "e": "接尺路徑：眼→感覺神經元→大腦→脊髓→運動神經元→手指肌肉，屬意識行為。",
+   "sourceType": "practice-generated",
+   "answerVerified": true,
+   "conceptIds": [
+    "science-7-1-u05-s02-ruler-conscious"
+   ],
+   "sourcePage": 259,
+   "sourceNote": "實驗5-1",
+   "preserveOptionOrder": false,
+   "optionCanonicalIndices": [
+    2,
+    3,
+    0,
+    1
+   ],
+   "reviewStatus": "assistant-reviewed"
+  }
+ ]
+}
