@@ -254,7 +254,7 @@
     {
       key: 'unit-5', number: '單元 5', title: '生物體內的協調作用',
       sections: [
-        { key: 'science-7-1-5-1', code: '5-1', title: '刺激與反應', enabled: false },
+        { key: 'science-7-1-5-1', code: '5-1', title: '刺激與反應', enabled: true, desc: '自編簡易20題、中等20題、困難30題；刺激、受器、動器、感覺疲勞與後像，附詳解及錯題追蹤' },
         { key: 'science-7-1-5-2', code: '5-2', title: '神經系統', enabled: false },
         { key: 'science-7-1-5-3', code: '5-3', title: '內分泌系統', enabled: false },
         { key: 'science-7-1-5-4', code: '5-4', title: '行為與感應', enabled: false },

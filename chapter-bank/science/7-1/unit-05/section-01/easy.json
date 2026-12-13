@@ -1,0 +1,630 @@
+{
+  "schemaVersion": 3,
+  "exam": {
+    "title": "5-1 刺激與反應｜簡易",
+    "difficulty": "science-7-1-u05-s01-easy",
+    "sourceType": "practice-generated",
+    "subject": "science",
+    "subjectLabel": "自然",
+    "semester": "7-1",
+    "semesterLabel": "七年級上學期",
+    "unitGroup": "unit-05",
+    "unitGroupLabel": "單元 5 生物體內的協調作用",
+    "section": "section-01",
+    "unit": "5-1 刺激與反應",
+    "difficultyLabel": "簡易",
+    "scoreMode": "percent",
+    "questionCount": 20,
+    "preserveOptionOrder": false,
+    "analysisEligible": true,
+    "lifecycle": "active",
+    "status": "ready",
+    "sourceMaterial": "biology_7-1_5-1_5-2.md；僅取 5-1，頁247～249；原始來源缺250頁",
+    "sourceNote": "依5-1辨識教材 p.247–249 核對題幹、選項、答案與詳解後啟用；原書 p.250 未提供。AI協助校對，非人工逐題背書。",
+    "targetQuestionCount": 20,
+    "reviewStatus": "assistant-reviewed-against-available-textbook",
+    "answerAuthority": "使用者提供的5-1教材辨識文字 p.247–249（原書 p.250 未提供）"
+  },
+  "questions": [
+    {
+      "questionId": "261213225300000",
+      "revision": 1,
+      "lifecycle": "active",
+      "number": 1,
+      "q": "外在環境或生物體內發生改變，並引起生物反應或行為改變，這種改變稱為什麼？",
+      "o": [
+        "反應",
+        "刺激",
+        "受器",
+        "動器"
+      ],
+      "a": 1,
+      "e": "能引起生物反應的環境或體內改變稱為刺激。",
+      "sourceType": "practice-generated",
+      "answerVerified": true,
+      "conceptIds": [
+        "science-7-1-u05-s01-stimulus-def"
+      ],
+      "sourcePage": 247,
+      "sourceNote": "刺激與反應定義",
+      "preserveOptionOrder": false,
+      "optionCanonicalIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "reviewStatus": "assistant-reviewed"
+    },
+    {
+      "questionId": "261213225300001",
+      "revision": 1,
+      "lifecycle": "active",
+      "number": 2,
+      "q": "生物因環境情況改變而調整自身狀況，例如肌肉收縮、腺體分泌，稱為什麼？",
+      "o": [
+        "反應",
+        "後像",
+        "刺激",
+        "受器"
+      ],
+      "a": 0,
+      "e": "肌肉收縮、腺體分泌等因應改變的表現稱為反應。",
+      "sourceType": "practice-generated",
+      "answerVerified": true,
+      "conceptIds": [
+        "science-7-1-u05-s01-response-def"
+      ],
+      "sourcePage": 247,
+      "sourceNote": "刺激與反應定義",
+      "preserveOptionOrder": false,
+      "optionCanonicalIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "reviewStatus": "assistant-reviewed"
+    },
+    {
+      "questionId": "261213225300002",
+      "revision": 1,
+      "lifecycle": "active",
+      "number": 3,
+      "q": "生物體內接受刺激的部位稱為什麼？",
+      "o": [
+        "腺體",
+        "肌肉",
+        "動器",
+        "受器"
+      ],
+      "a": 3,
+      "e": "接受刺激的部位是受器，如眼、耳、皮膚中的感覺受器。",
+      "sourceType": "practice-generated",
+      "answerVerified": true,
+      "conceptIds": [
+        "science-7-1-u05-s01-receptor-def"
+      ],
+      "sourcePage": 247,
+      "sourceNote": "受器與動器",
+      "preserveOptionOrder": false,
+      "optionCanonicalIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "reviewStatus": "assistant-reviewed"
+    },
+    {
+      "questionId": "261213225300003",
+      "revision": 1,
+      "lifecycle": "active",
+      "number": 4,
+      "q": "生物體發生反應的部位，例如肌肉、腺體，稱為什麼？",
+      "o": [
+        "受器",
+        "刺激",
+        "動器",
+        "神經"
+      ],
+      "a": 2,
+      "e": "執行反應的部位是動器，常見為肌肉與腺體。",
+      "sourceType": "practice-generated",
+      "answerVerified": true,
+      "conceptIds": [
+        "science-7-1-u05-s01-effector-def"
+      ],
+      "sourcePage": 247,
+      "sourceNote": "受器與動器",
+      "preserveOptionOrder": false,
+      "optionCanonicalIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "reviewStatus": "assistant-reviewed"
+    },
+    {
+      "questionId": "261213225300004",
+      "revision": 1,
+      "lifecycle": "active",
+      "number": 5,
+      "q": "眼睛接受光線刺激的受器屬於哪一種？",
+      "o": [
+        "味覺受器",
+        "視覺受器",
+        "聽覺受器",
+        "嗅覺受器"
+      ],
+      "a": 1,
+      "e": "眼睛的受器接受光線，屬視覺受器。",
+      "sourceType": "practice-generated",
+      "answerVerified": true,
+      "conceptIds": [
+        "science-7-1-u05-s01-eye-receptor"
+      ],
+      "sourcePage": 248,
+      "sourceNote": "各器官受器",
+      "preserveOptionOrder": false,
+      "optionCanonicalIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "reviewStatus": "assistant-reviewed"
+    },
+    {
+      "questionId": "261213225300005",
+      "revision": 1,
+      "lifecycle": "active",
+      "number": 6,
+      "q": "耳朵接受聲音刺激，靠的是哪一種受器？",
+      "o": [
+        "聽覺受器",
+        "視覺受器",
+        "味覺受器",
+        "觸覺受器"
+      ],
+      "a": 0,
+      "e": "耳朵以聽覺受器接受聲音刺激。",
+      "sourceType": "practice-generated",
+      "answerVerified": true,
+      "conceptIds": [
+        "science-7-1-u05-s01-ear-receptor"
+      ],
+      "sourcePage": 248,
+      "sourceNote": "各器官受器",
+      "preserveOptionOrder": false,
+      "optionCanonicalIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "reviewStatus": "assistant-reviewed"
+    },
+    {
+      "questionId": "261213225300006",
+      "revision": 1,
+      "lifecycle": "active",
+      "number": 7,
+      "q": "舌頭上的味蕾主要接受哪一種刺激？",
+      "o": [
+        "光線",
+        "聲音",
+        "氣味",
+        "味道"
+      ],
+      "a": 3,
+      "e": "舌頭的味覺受器（味蕾）接受味道刺激。",
+      "sourceType": "practice-generated",
+      "answerVerified": true,
+      "conceptIds": [
+        "science-7-1-u05-s01-tongue-receptor"
+      ],
+      "sourcePage": 248,
+      "sourceNote": "各器官受器",
+      "preserveOptionOrder": false,
+      "optionCanonicalIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "reviewStatus": "assistant-reviewed"
+    },
+    {
+      "questionId": "261213225300007",
+      "revision": 1,
+      "lifecycle": "active",
+      "number": 8,
+      "q": "鼻腔內的嗅覺受器接受的刺激是什麼？",
+      "o": [
+        "冷熱",
+        "壓力",
+        "氣味",
+        "光線"
+      ],
+      "a": 2,
+      "e": "嗅覺受器接受氣味刺激。",
+      "sourceType": "practice-generated",
+      "answerVerified": true,
+      "conceptIds": [
+        "science-7-1-u05-s01-nose-receptor"
+      ],
+      "sourcePage": 248,
+      "sourceNote": "各器官受器",
+      "preserveOptionOrder": false,
+      "optionCanonicalIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "reviewStatus": "assistant-reviewed"
+    },
+    {
+      "questionId": "261213225300008",
+      "revision": 1,
+      "lifecycle": "active",
+      "number": 9,
+      "q": "皮膚中的感覺受器可以感受下列哪一組刺激？",
+      "o": [
+        "氣壓、味道、光線",
+        "冷、熱、觸、壓、痛",
+        "光線、聲音、氣味",
+        "味道、光線、聲音"
+      ],
+      "a": 1,
+      "e": "皮膚具有感受冷、熱、觸、壓、痛的各種感覺受器。",
+      "sourceType": "practice-generated",
+      "answerVerified": true,
+      "conceptIds": [
+        "science-7-1-u05-s01-skin-receptor"
+      ],
+      "sourcePage": 248,
+      "sourceNote": "各器官受器",
+      "preserveOptionOrder": false,
+      "optionCanonicalIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "reviewStatus": "assistant-reviewed"
+    },
+    {
+      "questionId": "261213225300009",
+      "revision": 1,
+      "lifecycle": "active",
+      "number": 10,
+      "q": "蚊子叮咬後用手拍蚊子，此時手部肌肉扮演什麼角色？",
+      "o": [
+        "動器",
+        "感覺疲勞",
+        "受器",
+        "刺激"
+      ],
+      "a": 0,
+      "e": "肌肉執行拍打反應，是動器。",
+      "sourceType": "practice-generated",
+      "answerVerified": true,
+      "conceptIds": [
+        "science-7-1-u05-s01-mosquito-effector"
+      ],
+      "sourcePage": 248,
+      "sourceNote": "受器與動器例子",
+      "preserveOptionOrder": false,
+      "optionCanonicalIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "reviewStatus": "assistant-reviewed"
+    },
+    {
+      "questionId": "261213225300010",
+      "revision": 1,
+      "lifecycle": "active",
+      "number": 11,
+      "q": "聞到食物香味而分泌唾液，唾腺在此扮演什麼角色？",
+      "o": [
+        "刺激",
+        "後像",
+        "受器",
+        "動器"
+      ],
+      "a": 3,
+      "e": "唾腺分泌唾液執行反應，是動器。",
+      "sourceType": "practice-generated",
+      "answerVerified": true,
+      "conceptIds": [
+        "science-7-1-u05-s01-saliva-effector"
+      ],
+      "sourcePage": 248,
+      "sourceNote": "受器與動器例子",
+      "preserveOptionOrder": false,
+      "optionCanonicalIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "reviewStatus": "assistant-reviewed"
+    },
+    {
+      "questionId": "261213225300011",
+      "revision": 1,
+      "lifecycle": "active",
+      "number": 12,
+      "q": "光線變強時瞳孔縮小，這個現象中「光線變強」屬於什麼？",
+      "o": [
+        "反應",
+        "動器",
+        "刺激",
+        "受器"
+      ],
+      "a": 2,
+      "e": "光線強弱改變是引起反應的刺激。",
+      "sourceType": "practice-generated",
+      "answerVerified": true,
+      "conceptIds": [
+        "science-7-1-u05-s01-pupil-stimulus"
+      ],
+      "sourcePage": 247,
+      "sourceNote": "刺激例子",
+      "preserveOptionOrder": false,
+      "optionCanonicalIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "reviewStatus": "assistant-reviewed"
+    },
+    {
+      "questionId": "261213225300012",
+      "revision": 1,
+      "lifecycle": "active",
+      "number": 13,
+      "q": "飢餓時進食補充養分，「進食」屬於什麼？",
+      "o": [
+        "刺激",
+        "反應",
+        "受器",
+        "感覺疲勞"
+      ],
+      "a": 1,
+      "e": "因應體內變化而產生的行為是反應。",
+      "sourceType": "practice-generated",
+      "answerVerified": true,
+      "conceptIds": [
+        "science-7-1-u05-s01-hunger-response"
+      ],
+      "sourcePage": 247,
+      "sourceNote": "反應例子",
+      "preserveOptionOrder": false,
+      "optionCanonicalIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "reviewStatus": "assistant-reviewed"
+    },
+    {
+      "questionId": "261213225300013",
+      "revision": 1,
+      "lifecycle": "active",
+      "number": 14,
+      "q": "刺激持續存在時，感覺或反應程度降低，甚至不再反應，稱為？",
+      "o": [
+        "感覺疲勞",
+        "反射",
+        "後像",
+        "視覺暫留"
+      ],
+      "a": 0,
+      "e": "持續刺激使感覺減弱的現象稱為感覺疲勞。",
+      "sourceType": "practice-generated",
+      "answerVerified": true,
+      "conceptIds": [
+        "science-7-1-u05-s01-sensory-fatigue-def"
+      ],
+      "sourcePage": 248,
+      "sourceNote": "感覺疲勞",
+      "preserveOptionOrder": false,
+      "optionCanonicalIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "reviewStatus": "assistant-reviewed"
+    },
+    {
+      "questionId": "261213225300014",
+      "revision": 1,
+      "lifecycle": "active",
+      "number": 15,
+      "q": "鞋子裡的小砂子起初令人不舒服，過一會兒不適感減弱，這是何種現象？",
+      "o": [
+        "負片後像",
+        "瞳孔反應",
+        "正片後像",
+        "感覺疲勞"
+      ],
+      "a": 3,
+      "e": "刺激持續存在而感覺減弱，是感覺疲勞的例子。",
+      "sourceType": "practice-generated",
+      "answerVerified": true,
+      "conceptIds": [
+        "science-7-1-u05-s01-sand-fatigue"
+      ],
+      "sourcePage": 248,
+      "sourceNote": "感覺疲勞例子",
+      "preserveOptionOrder": false,
+      "optionCanonicalIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "reviewStatus": "assistant-reviewed"
+    },
+    {
+      "questionId": "261213225300015",
+      "revision": 1,
+      "lifecycle": "active",
+      "number": 16,
+      "q": "凝視物體一段時間後移開視線，仍有看見物體影像的感覺，稱為？",
+      "o": [
+        "刺激",
+        "感覺疲勞",
+        "後像",
+        "反應"
+      ],
+      "a": 2,
+      "e": "移開視線後仍感覺影像存在，稱為後像。",
+      "sourceType": "practice-generated",
+      "answerVerified": true,
+      "conceptIds": [
+        "science-7-1-u05-s01-afterimage-def"
+      ],
+      "sourcePage": 249,
+      "sourceNote": "後像",
+      "preserveOptionOrder": false,
+      "optionCanonicalIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "reviewStatus": "assistant-reviewed"
+    },
+    {
+      "questionId": "261213225300016",
+      "revision": 1,
+      "lifecycle": "active",
+      "number": 17,
+      "q": "正片後像的顏色與原物相比如何？",
+      "o": [
+        "變成白色",
+        "相同",
+        "互補色",
+        "變成黑色"
+      ],
+      "a": 1,
+      "e": "正片後像與原物顏色相同，成因是視覺暫留。",
+      "sourceType": "practice-generated",
+      "answerVerified": true,
+      "conceptIds": [
+        "science-7-1-u05-s01-positive-afterimage"
+      ],
+      "sourcePage": 249,
+      "sourceNote": "正負片後像",
+      "preserveOptionOrder": false,
+      "optionCanonicalIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "reviewStatus": "assistant-reviewed"
+    },
+    {
+      "questionId": "261213225300017",
+      "revision": 1,
+      "lifecycle": "active",
+      "number": 18,
+      "q": "負片後像的顏色與原物相比如何？",
+      "o": [
+        "不同（互補色）",
+        "完全透明",
+        "只剩輪廓",
+        "相同"
+      ],
+      "a": 0,
+      "e": "負片後像與原物顏色不同，呈互補色影像。",
+      "sourceType": "practice-generated",
+      "answerVerified": true,
+      "conceptIds": [
+        "science-7-1-u05-s01-negative-afterimage"
+      ],
+      "sourcePage": 249,
+      "sourceNote": "正負片後像",
+      "preserveOptionOrder": false,
+      "optionCanonicalIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "reviewStatus": "assistant-reviewed"
+    },
+    {
+      "questionId": "261213225300018",
+      "revision": 1,
+      "lifecycle": "active",
+      "number": 19,
+      "q": "電影、卡通、煙火的影像連續感，主要是利用哪一種現象？",
+      "o": [
+        "嗅覺適應",
+        "感覺疲勞",
+        "負片後像",
+        "視覺暫留（正片後像）"
+      ],
+      "a": 3,
+      "e": "電影與卡通利用視覺暫留形成的正片後像。",
+      "sourceType": "practice-generated",
+      "answerVerified": true,
+      "conceptIds": [
+        "science-7-1-u05-s01-movie-afterimage"
+      ],
+      "sourcePage": 249,
+      "sourceNote": "後像例子",
+      "preserveOptionOrder": false,
+      "optionCanonicalIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "reviewStatus": "assistant-reviewed"
+    },
+    {
+      "questionId": "261213225300019",
+      "revision": 1,
+      "lifecycle": "active",
+      "number": 20,
+      "q": "紅色的互補色是哪一個？",
+      "o": [
+        "洋紅",
+        "綠",
+        "青",
+        "黃"
+      ],
+      "a": 2,
+      "e": "互補色配對：紅與青、綠與洋紅、藍與黃。",
+      "sourceType": "practice-generated",
+      "answerVerified": true,
+      "conceptIds": [
+        "science-7-1-u05-s01-complementary-red"
+      ],
+      "sourcePage": 249,
+      "sourceNote": "互補色",
+      "preserveOptionOrder": false,
+      "optionCanonicalIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "reviewStatus": "assistant-reviewed"
+    }
+  ]
+}

@@ -1,0 +1,630 @@
+{
+  "schemaVersion": 3,
+  "exam": {
+    "title": "5-1 刺激與反應｜中等",
+    "difficulty": "science-7-1-u05-s01-medium",
+    "sourceType": "practice-generated",
+    "subject": "science",
+    "subjectLabel": "自然",
+    "semester": "7-1",
+    "semesterLabel": "七年級上學期",
+    "unitGroup": "unit-05",
+    "unitGroupLabel": "單元 5 生物體內的協調作用",
+    "section": "section-01",
+    "unit": "5-1 刺激與反應",
+    "difficultyLabel": "中等",
+    "scoreMode": "percent",
+    "questionCount": 20,
+    "preserveOptionOrder": false,
+    "analysisEligible": true,
+    "lifecycle": "active",
+    "status": "ready",
+    "sourceMaterial": "biology_7-1_5-1_5-2.md；僅取 5-1，頁247～249；原始來源缺250頁",
+    "sourceNote": "依5-1辨識教材 p.247–249 核對題幹、選項、答案與詳解後啟用；原書 p.250 未提供。AI協助校對，非人工逐題背書。",
+    "targetQuestionCount": 20,
+    "reviewStatus": "assistant-reviewed-against-available-textbook",
+    "answerAuthority": "使用者提供的5-1教材辨識文字 p.247–249（原書 p.250 未提供）"
+  },
+  "questions": [
+    {
+      "questionId": "261213225300020",
+      "revision": 1,
+      "lifecycle": "active",
+      "number": 1,
+      "q": "小明聽到上課鐘聲後走進教室。「鐘聲」是＿＿，「走進教室」是＿＿。",
+      "o": [
+        "反應；刺激",
+        "刺激；反應",
+        "受器；動器",
+        "動器；受器"
+      ],
+      "a": 1,
+      "e": "鐘聲是引起行為的刺激，走進教室是反應。",
+      "sourceType": "practice-generated",
+      "answerVerified": true,
+      "conceptIds": [
+        "science-7-1-u05-s01-bell-stimulus-response"
+      ],
+      "sourcePage": 247,
+      "sourceNote": "情境判讀",
+      "preserveOptionOrder": false,
+      "optionCanonicalIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "reviewStatus": "assistant-reviewed"
+    },
+    {
+      "questionId": "261213225300021",
+      "revision": 1,
+      "lifecycle": "active",
+      "number": 2,
+      "q": "手碰到冰塊覺得冷，皮膚中的＿＿接受冷的刺激。",
+      "o": [
+        "感覺受器",
+        "肌肉",
+        "動器",
+        "腺體"
+      ],
+      "a": 0,
+      "e": "皮膚的感覺受器接受冷的刺激。",
+      "sourceType": "practice-generated",
+      "answerVerified": true,
+      "conceptIds": [
+        "science-7-1-u05-s01-ice-receptor"
+      ],
+      "sourcePage": 248,
+      "sourceNote": "情境判讀",
+      "preserveOptionOrder": false,
+      "optionCanonicalIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "reviewStatus": "assistant-reviewed"
+    },
+    {
+      "questionId": "261213225300022",
+      "revision": 1,
+      "lifecycle": "active",
+      "number": 3,
+      "q": "看到酸梅圖片就流口水，分泌口水的唾腺是＿＿。",
+      "o": [
+        "後像",
+        "受器",
+        "刺激",
+        "動器"
+      ],
+      "a": 3,
+      "e": "唾腺執行分泌反應，是動器。",
+      "sourceType": "practice-generated",
+      "answerVerified": true,
+      "conceptIds": [
+        "science-7-1-u05-s01-plum-effector"
+      ],
+      "sourcePage": 248,
+      "sourceNote": "情境判讀",
+      "preserveOptionOrder": false,
+      "optionCanonicalIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "reviewStatus": "assistant-reviewed"
+    },
+    {
+      "questionId": "261213225300023",
+      "revision": 1,
+      "lifecycle": "active",
+      "number": 4,
+      "q": "剛走進廚房聞到濃濃的油煙味，待久了卻不太覺得嗆，這是＿＿現象。",
+      "o": [
+        "負片後像",
+        "正片後像",
+        "感覺疲勞",
+        "視覺暫留"
+      ],
+      "a": 2,
+      "e": "氣味刺激持續存在，嗅覺感覺減弱，屬感覺疲勞。",
+      "sourceType": "practice-generated",
+      "answerVerified": true,
+      "conceptIds": [
+        "science-7-1-u05-s01-smell-fatigue"
+      ],
+      "sourcePage": 248,
+      "sourceNote": "感覺疲勞應用",
+      "preserveOptionOrder": false,
+      "optionCanonicalIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "reviewStatus": "assistant-reviewed"
+    },
+    {
+      "questionId": "261213225300024",
+      "revision": 1,
+      "lifecycle": "active",
+      "number": 5,
+      "q": "凝視綠色蘋果圖約20秒，再看白紙，看到洋紅色蘋果影像，這是＿＿。",
+      "o": [
+        "感覺疲勞",
+        "負片後像",
+        "視覺暫留",
+        "正片後像"
+      ],
+      "a": 1,
+      "e": "綠的互補色是洋紅，顏色與原物不同，屬負片後像。",
+      "sourceType": "practice-generated",
+      "answerVerified": true,
+      "conceptIds": [
+        "science-7-1-u05-s01-green-apple-afterimage"
+      ],
+      "sourcePage": 249,
+      "sourceNote": "後像應用",
+      "preserveOptionOrder": false,
+      "optionCanonicalIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "reviewStatus": "assistant-reviewed"
+    },
+    {
+      "questionId": "261213225300025",
+      "revision": 1,
+      "lifecycle": "active",
+      "number": 6,
+      "q": "快速翻動課本頁眉看到兔子連續跳躍的圖樣，這是＿＿造成的。",
+      "o": [
+        "視覺暫留",
+        "感覺疲勞",
+        "嗅覺疲勞",
+        "負片後像"
+      ],
+      "a": 0,
+      "e": "連續圖樣靠視覺暫留形成正片後像。",
+      "sourceType": "practice-generated",
+      "answerVerified": true,
+      "conceptIds": [
+        "science-7-1-u05-s01-flipbook-afterimage"
+      ],
+      "sourcePage": 249,
+      "sourceNote": "後像應用",
+      "preserveOptionOrder": false,
+      "optionCanonicalIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "reviewStatus": "assistant-reviewed"
+    },
+    {
+      "questionId": "261213225300026",
+      "revision": 1,
+      "lifecycle": "active",
+      "number": 7,
+      "q": "右手先泡40°C熱水、左手先泡10°C冷水1分鐘，再同時放入25°C水中，右手感覺＿＿，左手感覺＿＿。",
+      "o": [
+        "都溫",
+        "都冷",
+        "溫；冷",
+        "冷；溫"
+      ],
+      "a": 3,
+      "e": "先適應熱水的右手覺得25°C冷，先適應冷水的左手覺得溫。",
+      "sourceType": "practice-generated",
+      "answerVerified": true,
+      "conceptIds": [
+        "science-7-1-u05-s01-water-temp-activity"
+      ],
+      "sourcePage": 249,
+      "sourceNote": "水溫感覺活動",
+      "preserveOptionOrder": false,
+      "optionCanonicalIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "reviewStatus": "assistant-reviewed"
+    },
+    {
+      "questionId": "261213225300027",
+      "revision": 1,
+      "lifecycle": "active",
+      "number": 8,
+      "q": "水溫感覺活動中，同一盆25°C的水兩手感覺不同，主要原因是＿＿。",
+      "o": [
+        "左手是動器",
+        "兩手受器種類不同",
+        "先前適應的水溫不同",
+        "水溫一直在改變"
+      ],
+      "a": 2,
+      "e": "感覺受先前適應狀態影響，同一刺激可有不同感覺。",
+      "sourceType": "practice-generated",
+      "answerVerified": true,
+      "conceptIds": [
+        "science-7-1-u05-s01-water-temp-reason"
+      ],
+      "sourcePage": 249,
+      "sourceNote": "水溫感覺活動",
+      "preserveOptionOrder": false,
+      "optionCanonicalIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "reviewStatus": "assistant-reviewed"
+    },
+    {
+      "questionId": "261213225300028",
+      "revision": 1,
+      "lifecycle": "active",
+      "number": 9,
+      "q": "下列何者同時包含受器與動器的正確配對？眼看見球飛來，手伸出接球。",
+      "o": [
+        "眼是動器，手部肌肉是受器",
+        "眼是受器，手部肌肉是動器",
+        "眼和手都是受器",
+        "眼和手都是動器"
+      ],
+      "a": 1,
+      "e": "眼接受光線刺激是受器，手部肌肉執行接球是動器。",
+      "sourceType": "practice-generated",
+      "answerVerified": true,
+      "conceptIds": [
+        "science-7-1-u05-s01-catch-pairing"
+      ],
+      "sourcePage": 248,
+      "sourceNote": "受器動器配對",
+      "preserveOptionOrder": false,
+      "optionCanonicalIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "reviewStatus": "assistant-reviewed"
+    },
+    {
+      "questionId": "261213225300029",
+      "revision": 1,
+      "lifecycle": "active",
+      "number": 10,
+      "q": "下列哪一項屬於刺激？",
+      "o": [
+        "溫度改變",
+        "瞳孔縮小",
+        "肌肉收縮",
+        "腺體分泌"
+      ],
+      "a": 0,
+      "e": "溫度改變是環境改變，屬刺激；其餘是反應。",
+      "sourceType": "practice-generated",
+      "answerVerified": true,
+      "conceptIds": [
+        "science-7-1-u05-s01-stimulus-identification"
+      ],
+      "sourcePage": 247,
+      "sourceNote": "刺激判讀",
+      "preserveOptionOrder": false,
+      "optionCanonicalIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "reviewStatus": "assistant-reviewed"
+    },
+    {
+      "questionId": "261213225300030",
+      "revision": 1,
+      "lifecycle": "active",
+      "number": 11,
+      "q": "下列哪一項屬於反應？",
+      "o": [
+        "光線變強",
+        "氣壓改變",
+        "聲音變大",
+        "汗腺分泌汗液"
+      ],
+      "a": 3,
+      "e": "汗腺分泌是腺體執行反應；其餘是刺激。",
+      "sourceType": "practice-generated",
+      "answerVerified": true,
+      "conceptIds": [
+        "science-7-1-u05-s01-response-identification"
+      ],
+      "sourcePage": 247,
+      "sourceNote": "反應判讀",
+      "preserveOptionOrder": false,
+      "optionCanonicalIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "reviewStatus": "assistant-reviewed"
+    },
+    {
+      "questionId": "261213225300031",
+      "revision": 1,
+      "lifecycle": "active",
+      "number": 12,
+      "q": "長時間戴著手錶後幾乎感覺不到它的存在，這是因為＿＿。",
+      "o": [
+        "產生後像",
+        "手錶停止施壓",
+        "皮膚感覺疲勞",
+        "手錶變成動器"
+      ],
+      "a": 2,
+      "e": "持續的觸壓刺激使皮膚感覺減弱，屬感覺疲勞。",
+      "sourceType": "practice-generated",
+      "answerVerified": true,
+      "conceptIds": [
+        "science-7-1-u05-s01-watch-fatigue"
+      ],
+      "sourcePage": 248,
+      "sourceNote": "感覺疲勞應用",
+      "preserveOptionOrder": false,
+      "optionCanonicalIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "reviewStatus": "assistant-reviewed"
+    },
+    {
+      "questionId": "261213225300032",
+      "revision": 1,
+      "lifecycle": "active",
+      "number": 13,
+      "q": "藍色圖案凝視過久後看白紙，出現的負片後像顏色是＿＿。",
+      "o": [
+        "綠色",
+        "黃色",
+        "青色",
+        "紅色"
+      ],
+      "a": 1,
+      "e": "藍與黃互補，負片後像呈黃色。",
+      "sourceType": "practice-generated",
+      "answerVerified": true,
+      "conceptIds": [
+        "science-7-1-u05-s01-blue-afterimage"
+      ],
+      "sourcePage": 249,
+      "sourceNote": "互補色應用",
+      "preserveOptionOrder": false,
+      "optionCanonicalIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "reviewStatus": "assistant-reviewed"
+    },
+    {
+      "questionId": "261213225300033",
+      "revision": 1,
+      "lifecycle": "active",
+      "number": 14,
+      "q": "黑白圖案凝視後移開視線，負片後像呈現＿＿的效果。",
+      "o": [
+        "黑白互換",
+        "顏色不變",
+        "完全消失",
+        "變成彩色"
+      ],
+      "a": 0,
+      "e": "黑與白亦有視覺互補效果，負片後像黑白互換。",
+      "sourceType": "practice-generated",
+      "answerVerified": true,
+      "conceptIds": [
+        "science-7-1-u05-s01-bw-afterimage"
+      ],
+      "sourcePage": 249,
+      "sourceNote": "互補色應用",
+      "preserveOptionOrder": false,
+      "optionCanonicalIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "reviewStatus": "assistant-reviewed"
+    },
+    {
+      "questionId": "261213225300034",
+      "revision": 1,
+      "lifecycle": "active",
+      "number": 15,
+      "q": "味覺受器位於＿＿，嗅覺受器位於＿＿。",
+      "o": [
+        "皮膚；耳朵",
+        "眼睛；皮膚",
+        "鼻腔；舌頭",
+        "舌頭；鼻腔"
+      ],
+      "a": 3,
+      "e": "味覺受器在舌頭（味蕾），嗅覺受器在鼻腔。",
+      "sourceType": "practice-generated",
+      "answerVerified": true,
+      "conceptIds": [
+        "science-7-1-u05-s01-taste-smell-location"
+      ],
+      "sourcePage": 248,
+      "sourceNote": "受器位置",
+      "preserveOptionOrder": false,
+      "optionCanonicalIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "reviewStatus": "assistant-reviewed"
+    },
+    {
+      "questionId": "261213225300035",
+      "revision": 1,
+      "lifecycle": "active",
+      "number": 16,
+      "q": "聽到有人叫自己的名字而轉頭，接受刺激的受器在＿＿，執行轉頭的動器是＿＿。",
+      "o": [
+        "皮膚；腺體",
+        "眼睛；耳朵",
+        "耳朵；頸部肌肉",
+        "頸部肌肉；耳朵"
+      ],
+      "a": 2,
+      "e": "耳朵聽覺受器接受聲音，頸部肌肉執行轉頭反應。",
+      "sourceType": "practice-generated",
+      "answerVerified": true,
+      "conceptIds": [
+        "science-7-1-u05-s01-name-turn"
+      ],
+      "sourcePage": 248,
+      "sourceNote": "情境判讀",
+      "preserveOptionOrder": false,
+      "optionCanonicalIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "reviewStatus": "assistant-reviewed"
+    },
+    {
+      "questionId": "261213225300036",
+      "revision": 1,
+      "lifecycle": "active",
+      "number": 17,
+      "q": "進入電影院時覺得一片漆黑，過一會兒逐漸能看清座位，這與＿＿有關。",
+      "o": [
+        "感覺疲勞使視覺消失",
+        "受器逐漸適應弱光刺激",
+        "產生負片後像",
+        "瞳孔是動器"
+      ],
+      "a": 1,
+      "e": "受器對持續刺激的感覺會調整，逐漸適應弱光環境。",
+      "sourceType": "practice-generated",
+      "answerVerified": true,
+      "conceptIds": [
+        "science-7-1-u05-s01-dark-adaptation"
+      ],
+      "sourcePage": 248,
+      "sourceNote": "感覺適應",
+      "preserveOptionOrder": false,
+      "optionCanonicalIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "reviewStatus": "assistant-reviewed"
+    },
+    {
+      "questionId": "261213225300037",
+      "revision": 1,
+      "lifecycle": "active",
+      "number": 18,
+      "q": "下列敘述何者正確？",
+      "o": [
+        "肌肉和腺體都是常見的動器",
+        "刺激就是生物的反應",
+        "動器負責接受刺激",
+        "受器負責執行反應"
+      ],
+      "a": 0,
+      "e": "肌肉與腺體是執行反應的動器；受器負責接受刺激。",
+      "sourceType": "practice-generated",
+      "answerVerified": true,
+      "conceptIds": [
+        "science-7-1-u05-s01-effector-statement"
+      ],
+      "sourcePage": 247,
+      "sourceNote": "觀念判讀",
+      "preserveOptionOrder": false,
+      "optionCanonicalIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "reviewStatus": "assistant-reviewed"
+    },
+    {
+      "questionId": "261213225300038",
+      "revision": 1,
+      "lifecycle": "active",
+      "number": 19,
+      "q": "煙火在夜空中留下短暫光影軌跡，主要是＿＿現象。",
+      "o": [
+        "感覺疲勞",
+        "嗅覺適應",
+        "負片後像",
+        "正片後像（視覺暫留）"
+      ],
+      "a": 3,
+      "e": "煙火光影靠視覺暫留形成與原物同色的正片後像。",
+      "sourceType": "practice-generated",
+      "answerVerified": true,
+      "conceptIds": [
+        "science-7-1-u05-s01-firework-afterimage"
+      ],
+      "sourcePage": 249,
+      "sourceNote": "後像應用",
+      "preserveOptionOrder": false,
+      "optionCanonicalIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "reviewStatus": "assistant-reviewed"
+    },
+    {
+      "questionId": "261213225300039",
+      "revision": 1,
+      "lifecycle": "active",
+      "number": 20,
+      "q": "體內血糖降低感到飢餓而進食，「血糖降低」屬於＿＿刺激。",
+      "o": [
+        "聲音",
+        "體外環境",
+        "體內生理變化",
+        "光線"
+      ],
+      "a": 2,
+      "e": "刺激也可來自體內生理變化，如飢餓感。",
+      "sourceType": "practice-generated",
+      "answerVerified": true,
+      "conceptIds": [
+        "science-7-1-u05-s01-internal-stimulus"
+      ],
+      "sourcePage": 247,
+      "sourceNote": "刺激來源",
+      "preserveOptionOrder": false,
+      "optionCanonicalIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "reviewStatus": "assistant-reviewed"
+    }
+  ]
+}

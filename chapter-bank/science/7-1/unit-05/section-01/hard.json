@@ -1,0 +1,930 @@
+{
+  "schemaVersion": 3,
+  "exam": {
+    "title": "5-1 刺激與反應｜困難",
+    "difficulty": "science-7-1-u05-s01-hard",
+    "sourceType": "practice-generated",
+    "subject": "science",
+    "subjectLabel": "自然",
+    "semester": "7-1",
+    "semesterLabel": "七年級上學期",
+    "unitGroup": "unit-05",
+    "unitGroupLabel": "單元 5 生物體內的協調作用",
+    "section": "section-01",
+    "unit": "5-1 刺激與反應",
+    "difficultyLabel": "困難",
+    "scoreMode": "percent",
+    "questionCount": 30,
+    "preserveOptionOrder": false,
+    "analysisEligible": true,
+    "lifecycle": "active",
+    "status": "ready",
+    "sourceMaterial": "biology_7-1_5-1_5-2.md；僅取 5-1，頁247～249；原始來源缺250頁",
+    "sourceNote": "依5-1辨識教材 p.247–249 核對題幹、選項、答案與詳解後啟用；原書 p.250 未提供。AI協助校對，非人工逐題背書。",
+    "targetQuestionCount": 30,
+    "reviewStatus": "assistant-reviewed-against-available-textbook",
+    "answerAuthority": "使用者提供的5-1教材辨識文字 p.247–249（原書 p.250 未提供）"
+  },
+  "questions": [
+    {
+      "questionId": "261213225300040",
+      "revision": 1,
+      "lifecycle": "active",
+      "number": 1,
+      "q": "媽媽每天在耳邊碎念，久了孩子「聽而不聞」。下列哪一項最能說明這與教材的感覺疲勞不同？",
+      "o": [
+        "碎念不是刺激",
+        "這是注意力轉移的心理忽略，受器對聲音的敏感度並未因持續刺激而降低",
+        "耳朵沒有受器",
+        "孩子產生了後像"
+      ],
+      "a": 1,
+      "e": "感覺疲勞是受器對持續刺激感覺減弱；碎念聽而不聞是心理忽略，兩者機制不同。",
+      "sourceType": "practice-generated",
+      "answerVerified": true,
+      "conceptIds": [
+        "science-7-1-u05-s01-nagging-vs-fatigue"
+      ],
+      "sourcePage": 248,
+      "sourceNote": "感覺疲勞辨析",
+      "preserveOptionOrder": false,
+      "optionCanonicalIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "reviewStatus": "assistant-reviewed"
+    },
+    {
+      "questionId": "261213225300041",
+      "revision": 1,
+      "lifecycle": "active",
+      "number": 2,
+      "q": "下列何者屬於感覺疲勞？",
+      "o": [
+        "鞋內砂子久了不覺得痛",
+        "快速翻書看到連續動作",
+        "聽到鐘聲走進教室",
+        "凝視紅蘋果後看到青蘋果"
+      ],
+      "a": 0,
+      "e": "持續觸壓刺激感覺減弱是感覺疲勞；其餘為後像或一般反應。",
+      "sourceType": "practice-generated",
+      "answerVerified": true,
+      "conceptIds": [
+        "science-7-1-u05-s01-fatigue-identification"
+      ],
+      "sourcePage": 248,
+      "sourceNote": "感覺疲勞辨析",
+      "preserveOptionOrder": false,
+      "optionCanonicalIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "reviewStatus": "assistant-reviewed"
+    },
+    {
+      "questionId": "261213225300042",
+      "revision": 1,
+      "lifecycle": "active",
+      "number": 3,
+      "q": "某生凝視彩色圖片20秒後看白牆，看到互補色影像。此現象的成因依教材為何？",
+      "o": [
+        "瞳孔放大",
+        "感覺受器增加",
+        "視覺暫留",
+        "凝視過久造成視覺疲勞"
+      ],
+      "a": 3,
+      "e": "負片後像依教材是凝視過久造成視覺疲勞所致。",
+      "sourceType": "practice-generated",
+      "answerVerified": true,
+      "conceptIds": [
+        "science-7-1-u05-s01-negative-cause"
+      ],
+      "sourcePage": 249,
+      "sourceNote": "後像成因",
+      "preserveOptionOrder": false,
+      "optionCanonicalIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "reviewStatus": "assistant-reviewed"
+    },
+    {
+      "questionId": "261213225300043",
+      "revision": 1,
+      "lifecycle": "active",
+      "number": 4,
+      "q": "正片後像與負片後像的主要差別是？",
+      "o": [
+        "負片不需要凝視",
+        "正片是聽覺現象",
+        "正片顏色與原物相同，負片呈互補色",
+        "正片只出現在夜晚"
+      ],
+      "a": 2,
+      "e": "正片同色（視覺暫留），負片互補色（視覺疲勞）。",
+      "sourceType": "practice-generated",
+      "answerVerified": true,
+      "conceptIds": [
+        "science-7-1-u05-s01-afterimage-compare"
+      ],
+      "sourcePage": 249,
+      "sourceNote": "後像比較",
+      "preserveOptionOrder": false,
+      "optionCanonicalIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "reviewStatus": "assistant-reviewed"
+    },
+    {
+      "questionId": "261213225300044",
+      "revision": 1,
+      "lifecycle": "active",
+      "number": 5,
+      "q": "實驗：甲手泡40°C、乙手泡10°C各1分鐘，再同放25°C。結果甲手覺冷、乙手覺溫。此實驗最能支持哪一結論？",
+      "o": [
+        "皮膚能直接測量實際溫度數值",
+        "感覺受先前適應狀態影響，同一刺激感覺可不同",
+        "25°C的水對兩手溫度不同",
+        "冷受器只在左手"
+      ],
+      "a": 1,
+      "e": "同一水溫感覺不同，顯示感覺受先前適應影響。",
+      "sourceType": "practice-generated",
+      "answerVerified": true,
+      "conceptIds": [
+        "science-7-1-u05-s01-water-exp-conclusion"
+      ],
+      "sourcePage": 249,
+      "sourceNote": "實驗判讀",
+      "preserveOptionOrder": false,
+      "optionCanonicalIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "reviewStatus": "assistant-reviewed"
+    },
+    {
+      "questionId": "261213225300045",
+      "revision": 1,
+      "lifecycle": "active",
+      "number": 6,
+      "q": "承上題，若要證明「感覺與先前適應有關」，下列哪一項是必要的對照設計？",
+      "o": [
+        "兩手都先泡25°C再放25°C，感覺應相同",
+        "改用冰水重做",
+        "延長浸泡到10分鐘",
+        "換用腳來做"
+      ],
+      "a": 0,
+      "e": "兩手先適應相同溫度再測，作為對照才能凸顯先前適應的影響。",
+      "sourceType": "practice-generated",
+      "answerVerified": true,
+      "conceptIds": [
+        "science-7-1-u05-s01-water-exp-control"
+      ],
+      "sourcePage": 249,
+      "sourceNote": "實驗設計",
+      "preserveOptionOrder": false,
+      "optionCanonicalIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "reviewStatus": "assistant-reviewed"
+    },
+    {
+      "questionId": "261213225300046",
+      "revision": 1,
+      "lifecycle": "active",
+      "number": 7,
+      "q": "小華說：「皮膚感覺到的冷熱就是實際溫度。」依水溫活動結果，下列評論何者最適當？",
+      "o": [
+        "正確，因為受器在皮膚",
+        "不正確，因為皮膚沒有受器",
+        "正確，感覺等於實際溫度",
+        "不完全正確，感覺是相對的，受先前適應影響"
+      ],
+      "a": 3,
+      "e": "同一25°C兩手感覺不同，顯示感覺是相對而非絕對溫度。",
+      "sourceType": "practice-generated",
+      "answerVerified": true,
+      "conceptIds": [
+        "science-7-1-u05-s01-relative-sensation"
+      ],
+      "sourcePage": 249,
+      "sourceNote": "觀念辨析",
+      "preserveOptionOrder": false,
+      "optionCanonicalIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "reviewStatus": "assistant-reviewed"
+    },
+    {
+      "questionId": "261213225300047",
+      "revision": 1,
+      "lifecycle": "active",
+      "number": 8,
+      "q": "下列情境中，受器與動器的配對何者錯誤？",
+      "o": [
+        "聽到哨音起跑：耳是受器，腿部肌肉是動器",
+        "看到紅燈停車：眼是受器，手腳肌肉是動器",
+        "手摸熱鍋縮回：手部肌肉是受器，皮膚是動器",
+        "聞到香味流口水：鼻是受器，唾腺是動器"
+      ],
+      "a": 2,
+      "e": "皮膚受器接受熱刺激，手部肌肉執行縮回；該選項配對顛倒。",
+      "sourceType": "practice-generated",
+      "answerVerified": true,
+      "conceptIds": [
+        "science-7-1-u05-s01-pairing-error"
+      ],
+      "sourcePage": 248,
+      "sourceNote": "配對辨析",
+      "preserveOptionOrder": false,
+      "optionCanonicalIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "reviewStatus": "assistant-reviewed"
+    },
+    {
+      "questionId": "261213225300048",
+      "revision": 1,
+      "lifecycle": "active",
+      "number": 9,
+      "q": "「刺激→受器→……→動器→反應」中，若受器受損，最可能出現什麼結果？",
+      "o": [
+        "動器自動執行反應",
+        "無法接受該刺激，該反應不易發生",
+        "刺激消失",
+        "反應變快"
+      ],
+      "a": 1,
+      "e": "受器負責接受刺激，受損則訊息無法進入，反應不易發生。",
+      "sourceType": "practice-generated",
+      "answerVerified": true,
+      "conceptIds": [
+        "science-7-1-u05-s01-receptor-damage"
+      ],
+      "sourcePage": 247,
+      "sourceNote": "推論",
+      "preserveOptionOrder": false,
+      "optionCanonicalIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "reviewStatus": "assistant-reviewed"
+    },
+    {
+      "questionId": "261213225300049",
+      "revision": 1,
+      "lifecycle": "active",
+      "number": 10,
+      "q": "若動器（如肌肉）受損但受器正常，下列何者最可能？",
+      "o": [
+        "能感覺刺激但無法執行該反應",
+        "刺激變強",
+        "產生後像",
+        "感覺不到刺激"
+      ],
+      "a": 0,
+      "e": "受器正常可感覺，動器受損則反應無法執行。",
+      "sourceType": "practice-generated",
+      "answerVerified": true,
+      "conceptIds": [
+        "science-7-1-u05-s01-effector-damage"
+      ],
+      "sourcePage": 247,
+      "sourceNote": "推論",
+      "preserveOptionOrder": false,
+      "optionCanonicalIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "reviewStatus": "assistant-reviewed"
+    },
+    {
+      "questionId": "261213225300050",
+      "revision": 1,
+      "lifecycle": "active",
+      "number": 11,
+      "q": "下列哪一組全部屬於「刺激」？",
+      "o": [
+        "肌肉收縮、流汗、流口水",
+        "瞳孔縮小、心跳加快",
+        "進食、轉頭、眨眼",
+        "光線、溫度、氣味、聲音"
+      ],
+      "a": 3,
+      "e": "光線、溫度、氣味、聲音都是環境改變，屬刺激。",
+      "sourceType": "practice-generated",
+      "answerVerified": true,
+      "conceptIds": [
+        "science-7-1-u05-s01-stimulus-group"
+      ],
+      "sourcePage": 247,
+      "sourceNote": "分類判讀",
+      "preserveOptionOrder": false,
+      "optionCanonicalIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "reviewStatus": "assistant-reviewed"
+    },
+    {
+      "questionId": "261213225300051",
+      "revision": 1,
+      "lifecycle": "active",
+      "number": 12,
+      "q": "下列哪一組全部屬於「反應」？",
+      "o": [
+        "聲音、光線、溫度",
+        "氣壓、溼度、光線",
+        "肌肉收縮、腺體分泌、瞳孔縮小",
+        "味道、氣味、冷熱"
+      ],
+      "a": 2,
+      "e": "肌肉收縮、腺體分泌、瞳孔縮小都是生物的反應。",
+      "sourceType": "practice-generated",
+      "answerVerified": true,
+      "conceptIds": [
+        "science-7-1-u05-s01-response-group"
+      ],
+      "sourcePage": 247,
+      "sourceNote": "分類判讀",
+      "preserveOptionOrder": false,
+      "optionCanonicalIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "reviewStatus": "assistant-reviewed"
+    },
+    {
+      "questionId": "261213225300052",
+      "revision": 1,
+      "lifecycle": "active",
+      "number": 13,
+      "q": "凝視綠葉紅花圖後看白紙，依教材示意，負片後像應為？",
+      "o": [
+        "綠葉紅花",
+        "洋紅葉青花",
+        "青葉洋紅花",
+        "黑葉白花"
+      ],
+      "a": 1,
+      "e": "綠的互補色洋紅、紅的互補色青，故洋紅葉青花。",
+      "sourceType": "practice-generated",
+      "answerVerified": true,
+      "conceptIds": [
+        "science-7-1-u05-s01-complementary-image"
+      ],
+      "sourcePage": 249,
+      "sourceNote": "互補色推論",
+      "preserveOptionOrder": false,
+      "optionCanonicalIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "reviewStatus": "assistant-reviewed"
+    },
+    {
+      "questionId": "261213225300053",
+      "revision": 1,
+      "lifecycle": "active",
+      "number": 14,
+      "q": "某圖案負片後像呈現青色蘋果、洋紅色葉片，原圖最可能是？",
+      "o": [
+        "紅蘋果綠葉",
+        "黃蘋果藍葉",
+        "黑蘋果白葉",
+        "青蘋果洋紅葉"
+      ],
+      "a": 0,
+      "e": "青的互補色紅、洋紅的互補色綠，原圖為紅蘋果綠葉。",
+      "sourceType": "practice-generated",
+      "answerVerified": true,
+      "conceptIds": [
+        "science-7-1-u05-s01-reverse-afterimage"
+      ],
+      "sourcePage": 249,
+      "sourceNote": "互補色逆推",
+      "preserveOptionOrder": false,
+      "optionCanonicalIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "reviewStatus": "assistant-reviewed"
+    },
+    {
+      "questionId": "261213225300054",
+      "revision": 1,
+      "lifecycle": "active",
+      "number": 15,
+      "q": "關於感覺疲勞，下列敘述何者錯誤？",
+      "o": [
+        "鞋內砂子久了不痛是例子",
+        "刺激持續存在時感覺程度降低",
+        "可能使人忽略持續存在的刺激",
+        "刺激一出現感覺立刻消失"
+      ],
+      "a": 3,
+      "e": "感覺疲勞是持續刺激後逐漸減弱，不是刺激一出現就消失。",
+      "sourceType": "practice-generated",
+      "answerVerified": true,
+      "conceptIds": [
+        "science-7-1-u05-s01-fatigue-error"
+      ],
+      "sourcePage": 248,
+      "sourceNote": "觀念辨析",
+      "preserveOptionOrder": false,
+      "optionCanonicalIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "reviewStatus": "assistant-reviewed"
+    },
+    {
+      "questionId": "261213225300055",
+      "revision": 1,
+      "lifecycle": "active",
+      "number": 16,
+      "q": "長時間在吵雜工廠工作的人逐漸不覺得吵，這與下列何者原理最接近？",
+      "o": [
+        "視覺暫留",
+        "正片後像",
+        "感覺疲勞",
+        "負片後像"
+      ],
+      "a": 2,
+      "e": "持續聲音刺激使聽覺感覺減弱，屬感覺疲勞。",
+      "sourceType": "practice-generated",
+      "answerVerified": true,
+      "conceptIds": [
+        "science-7-1-u05-s01-noise-fatigue"
+      ],
+      "sourcePage": 248,
+      "sourceNote": "感覺疲勞應用",
+      "preserveOptionOrder": false,
+      "optionCanonicalIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "reviewStatus": "assistant-reviewed"
+    },
+    {
+      "questionId": "261213225300056",
+      "revision": 1,
+      "lifecycle": "active",
+      "number": 17,
+      "q": "下列何者「不是」感覺疲勞的例子？",
+      "o": [
+        "戴眼鏡久了感覺不到鏡框",
+        "凝視燈泡後看到光影",
+        "泡溫泉久了不覺得燙",
+        "久入蘭室不聞其香"
+      ],
+      "a": 1,
+      "e": "凝視後看到光影是後像，不是感覺疲勞。",
+      "sourceType": "practice-generated",
+      "answerVerified": true,
+      "conceptIds": [
+        "science-7-1-u05-s01-not-fatigue"
+      ],
+      "sourcePage": 248,
+      "sourceNote": "感覺疲勞辨析",
+      "preserveOptionOrder": false,
+      "optionCanonicalIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "reviewStatus": "assistant-reviewed"
+    },
+    {
+      "questionId": "261213225300057",
+      "revision": 1,
+      "lifecycle": "active",
+      "number": 18,
+      "q": "電影每秒播放多張靜止畫面，觀眾卻看到連續動作，原因是？",
+      "o": [
+        "視覺暫留使前一畫面影像短暫保留",
+        "感覺疲勞",
+        "瞳孔反應",
+        "負片後像"
+      ],
+      "a": 0,
+      "e": "視覺暫留使影像短暫保留，靜止畫面連成動作。",
+      "sourceType": "practice-generated",
+      "answerVerified": true,
+      "conceptIds": [
+        "science-7-1-u05-s01-movie-principle"
+      ],
+      "sourcePage": 249,
+      "sourceNote": "後像原理",
+      "preserveOptionOrder": false,
+      "optionCanonicalIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "reviewStatus": "assistant-reviewed"
+    },
+    {
+      "questionId": "261213225300058",
+      "revision": 1,
+      "lifecycle": "active",
+      "number": 19,
+      "q": "若後像不存在，下列哪一現象最不可能發生？",
+      "o": [
+        "聞到食物香味",
+        "皮膚感覺冷熱",
+        "聽到聲音",
+        "看到煙火光影軌跡"
+      ],
+      "a": 3,
+      "e": "煙火光影軌跡靠視覺暫留的正片後像。",
+      "sourceType": "practice-generated",
+      "answerVerified": true,
+      "conceptIds": [
+        "science-7-1-u05-s01-afterimage-absence"
+      ],
+      "sourcePage": 249,
+      "sourceNote": "推論",
+      "preserveOptionOrder": false,
+      "optionCanonicalIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "reviewStatus": "assistant-reviewed"
+    },
+    {
+      "questionId": "261213225300059",
+      "revision": 1,
+      "lifecycle": "active",
+      "number": 20,
+      "q": "小明設計實驗驗證感覺疲勞：讓受試者手握粗糙石頭，記錄不適感隨時間變化。下列何者是適當的預測？",
+      "o": [
+        "不適感越來越強且不停止",
+        "完全沒有感覺",
+        "不適感隨時間逐漸減弱",
+        "不適感立刻消失"
+      ],
+      "a": 2,
+      "e": "持續刺激下感覺逐漸減弱，是感覺疲勞的預測。",
+      "sourceType": "practice-generated",
+      "answerVerified": true,
+      "conceptIds": [
+        "science-7-1-u05-s01-fatigue-exp-predict"
+      ],
+      "sourcePage": 248,
+      "sourceNote": "實驗判讀",
+      "preserveOptionOrder": false,
+      "optionCanonicalIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "reviewStatus": "assistant-reviewed"
+    },
+    {
+      "questionId": "261213225300060",
+      "revision": 1,
+      "lifecycle": "active",
+      "number": 21,
+      "q": "承上題，若受試者中途放下石頭休息後再握，不適感重新出現。這支持什麼？",
+      "o": [
+        "感覺疲勞是永久的",
+        "刺激中斷後感覺可恢復，疲勞是暫時的",
+        "石頭變粗糙了",
+        "受器被破壞"
+      ],
+      "a": 1,
+      "e": "休息後感覺恢復，顯示感覺疲勞為暫時現象。",
+      "sourceType": "practice-generated",
+      "answerVerified": true,
+      "conceptIds": [
+        "science-7-1-u05-s01-fatigue-recovery"
+      ],
+      "sourcePage": 248,
+      "sourceNote": "實驗判讀",
+      "preserveOptionOrder": false,
+      "optionCanonicalIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "reviewStatus": "assistant-reviewed"
+    },
+    {
+      "questionId": "261213225300061",
+      "revision": 1,
+      "lifecycle": "active",
+      "number": 22,
+      "q": "下列關於受器的敘述，何者正確？",
+      "o": [
+        "不同器官的受器接受不同種類刺激",
+        "受器就是肌肉",
+        "受器負責分泌激素",
+        "所有受器都接受同一種刺激"
+      ],
+      "a": 0,
+      "e": "眼、耳、鼻、舌、皮膚的受器各接受不同刺激。",
+      "sourceType": "practice-generated",
+      "answerVerified": true,
+      "conceptIds": [
+        "science-7-1-u05-s01-receptor-statement"
+      ],
+      "sourcePage": 248,
+      "sourceNote": "觀念判讀",
+      "preserveOptionOrder": false,
+      "optionCanonicalIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "reviewStatus": "assistant-reviewed"
+    },
+    {
+      "questionId": "261213225300062",
+      "revision": 1,
+      "lifecycle": "active",
+      "number": 23,
+      "q": "皮膚能分辨冷、熱、觸、壓、痛，依教材是因為皮膚具有＿＿。",
+      "o": [
+        "動器",
+        "腺體",
+        "單一萬能受器",
+        "各種不同的感覺受器"
+      ],
+      "a": 3,
+      "e": "皮膚具有多種感覺受器，分別感受不同刺激。",
+      "sourceType": "practice-generated",
+      "answerVerified": true,
+      "conceptIds": [
+        "science-7-1-u05-s01-skin-multi-receptor"
+      ],
+      "sourcePage": 248,
+      "sourceNote": "觀念判讀",
+      "preserveOptionOrder": false,
+      "optionCanonicalIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "reviewStatus": "assistant-reviewed"
+    },
+    {
+      "questionId": "261213225300063",
+      "revision": 1,
+      "lifecycle": "active",
+      "number": 24,
+      "q": "某生主張：「只要刺激夠強，感覺疲勞就不會發生。」下列哪一證據最能反駁？",
+      "o": [
+        "刺激可以是光線",
+        "受器在眼睛",
+        "強光凝視久了仍會產生視覺疲勞與負片後像",
+        "弱刺激也會被感覺"
+      ],
+      "a": 2,
+      "e": "強光凝視仍造成視覺疲勞，顯示強刺激也會疲勞。",
+      "sourceType": "practice-generated",
+      "answerVerified": true,
+      "conceptIds": [
+        "science-7-1-u05-s01-fatigue-counterexample"
+      ],
+      "sourcePage": 249,
+      "sourceNote": "證據判讀",
+      "preserveOptionOrder": false,
+      "optionCanonicalIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "reviewStatus": "assistant-reviewed"
+    },
+    {
+      "questionId": "261213225300064",
+      "revision": 1,
+      "lifecycle": "active",
+      "number": 25,
+      "q": "將「聞到焦味→鼻受器→……→腿部肌肉跑去關火」與「聞到焦味流口水」相比，兩者動器分別是？",
+      "o": [
+        "都是唾腺",
+        "肌肉；唾腺",
+        "唾腺；肌肉",
+        "都是肌肉"
+      ],
+      "a": 1,
+      "e": "跑去關火的動器是肌肉，流口水的動器是唾腺。",
+      "sourceType": "practice-generated",
+      "answerVerified": true,
+      "conceptIds": [
+        "science-7-1-u05-s01-effector-compare"
+      ],
+      "sourcePage": 248,
+      "sourceNote": "情境比較",
+      "preserveOptionOrder": false,
+      "optionCanonicalIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "reviewStatus": "assistant-reviewed"
+    },
+    {
+      "questionId": "261213225300065",
+      "revision": 1,
+      "lifecycle": "active",
+      "number": 26,
+      "q": "下列何者最能說明「反應有助於生存」？",
+      "o": [
+        "光線強時瞳孔縮小保護眼睛",
+        "凝視後產生後像",
+        "鞋內砂子久了不痛",
+        "快速翻書看到動畫"
+      ],
+      "a": 0,
+      "e": "瞳孔縮小減少強光進入，是保護眼睛的反應。",
+      "sourceType": "practice-generated",
+      "answerVerified": true,
+      "conceptIds": [
+        "science-7-1-u05-s01-survival-response"
+      ],
+      "sourcePage": 247,
+      "sourceNote": "觀念應用",
+      "preserveOptionOrder": false,
+      "optionCanonicalIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "reviewStatus": "assistant-reviewed"
+    },
+    {
+      "questionId": "261213225300066",
+      "revision": 1,
+      "lifecycle": "active",
+      "number": 27,
+      "q": "飢餓、口渴等體內變化引起的進食、喝水行為，顯示刺激可以來自＿＿。",
+      "o": [
+        "只有光線",
+        "只有聲音",
+        "只有外界環境",
+        "體內生理變化"
+      ],
+      "a": 3,
+      "e": "刺激包括體內生理變化，如飢餓與口渴。",
+      "sourceType": "practice-generated",
+      "answerVerified": true,
+      "conceptIds": [
+        "science-7-1-u05-s01-internal-stimulus-hard"
+      ],
+      "sourcePage": 247,
+      "sourceNote": "刺激來源",
+      "preserveOptionOrder": false,
+      "optionCanonicalIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "reviewStatus": "assistant-reviewed"
+    },
+    {
+      "questionId": "261213225300067",
+      "revision": 1,
+      "lifecycle": "active",
+      "number": 28,
+      "q": "某實驗讓受試者凝視紅色方塊20秒後看白紙，記錄看到的顏色。若多數人報告青色，最合理的解釋是？",
+      "o": [
+        "瞳孔放大",
+        "正片後像",
+        "負片後像，青為紅的互補色",
+        "感覺疲勞消失"
+      ],
+      "a": 2,
+      "e": "紅的互補色是青，屬負片後像。",
+      "sourceType": "practice-generated",
+      "answerVerified": true,
+      "conceptIds": [
+        "science-7-1-u05-s01-red-square-exp"
+      ],
+      "sourcePage": 249,
+      "sourceNote": "實驗判讀",
+      "preserveOptionOrder": false,
+      "optionCanonicalIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "reviewStatus": "assistant-reviewed"
+    },
+    {
+      "questionId": "261213225300068",
+      "revision": 1,
+      "lifecycle": "active",
+      "number": 29,
+      "q": "承上題，若改凝視2秒就看白紙，後像不明顯。這顯示負片後像的形成需要？",
+      "o": [
+        "腺體分泌",
+        "足夠的凝視時間造成視覺疲勞",
+        "強烈的聲音",
+        "皮膚受器參與"
+      ],
+      "a": 1,
+      "e": "負片後像需凝視過久造成視覺疲勞，時間太短不明顯。",
+      "sourceType": "practice-generated",
+      "answerVerified": true,
+      "conceptIds": [
+        "science-7-1-u05-s01-afterimage-duration"
+      ],
+      "sourcePage": 249,
+      "sourceNote": "實驗判讀",
+      "preserveOptionOrder": false,
+      "optionCanonicalIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "reviewStatus": "assistant-reviewed"
+    },
+    {
+      "questionId": "261213225300069",
+      "revision": 1,
+      "lifecycle": "active",
+      "number": 30,
+      "q": "綜合判斷：下列敘述何者正確？",
+      "o": [
+        "感覺疲勞使持續刺激的感覺減弱，後像使移開視線後仍感覺影像",
+        "正片後像呈互補色，負片後像與原物同色",
+        "刺激只能來自外界環境",
+        "受器執行反應，動器接受刺激"
+      ],
+      "a": 0,
+      "e": "感覺疲勞與後像的定義正確；其餘選項敘述顛倒或錯誤。",
+      "sourceType": "practice-generated",
+      "answerVerified": true,
+      "conceptIds": [
+        "science-7-1-u05-s01-comprehensive"
+      ],
+      "sourcePage": 249,
+      "sourceNote": "綜合判讀",
+      "preserveOptionOrder": false,
+      "optionCanonicalIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "reviewStatus": "assistant-reviewed"
+    }
+  ]
+}
