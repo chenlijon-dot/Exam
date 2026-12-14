@@ -1,0 +1,930 @@
+{
+ "schemaVersion": 3,
+ "exam": {
+  "title": "5-3 內分泌系統｜困難",
+  "difficulty": "science-7-1-u05-s03-hard",
+  "sourceType": "practice-generated",
+  "subject": "science",
+  "subjectLabel": "自然",
+  "semester": "7-1",
+  "semesterLabel": "七年級上學期",
+  "unitGroup": "unit-05",
+  "unitGroupLabel": "單元 5 生物體內的協調作用",
+  "section": "section-03",
+  "unit": "5-3 內分泌系統",
+  "difficultyLabel": "困難",
+  "scoreMode": "percent",
+  "questionCount": 30,
+  "preserveOptionOrder": false,
+  "analysisEligible": true,
+  "lifecycle": "active",
+  "status": "ready",
+  "sourceMaterial": "biology_7-1_5-3.md；頁270～274、284；原始來源缺275～283頁",
+  "sourceNote": "依5-3辨識教材 p.270–274、284 核對題幹、選項、答案與詳解後啟用；原書 p.275–283 未提供，未據此補題。AI協助校對，非人工逐題背書。",
+  "targetQuestionCount": 30,
+  "reviewStatus": "assistant-reviewed-against-available-textbook",
+  "answerAuthority": "使用者提供的5-3教材辨識文字 p.270–274、284（原書 p.275–283 未提供）"
+ },
+ "questions": [
+  {
+   "questionId": "261214081000040",
+   "revision": 1,
+   "lifecycle": "active",
+   "number": 1,
+   "q": "下列關於激素的敘述，何者錯誤？",
+   "o": [
+    "對全身所有細胞都產生作用",
+    "作用速度比神經傳導慢",
+    "由內分泌腺分泌",
+    "隨血液運送到全身"
+   ],
+   "a": 0,
+   "e": "激素僅對目標細胞作用，不是所有細胞。",
+   "sourceType": "practice-generated",
+   "answerVerified": true,
+   "conceptIds": [
+    "science-7-1-u05-s03-hormone-statement-error"
+   ],
+   "sourcePage": 272,
+   "sourceNote": "觀念判讀",
+   "preserveOptionOrder": false,
+   "optionCanonicalIndices": [
+    2,
+    3,
+    0,
+    1
+   ],
+   "reviewStatus": "assistant-reviewed"
+  },
+  {
+   "questionId": "261214081000041",
+   "revision": 1,
+   "lifecycle": "active",
+   "number": 2,
+   "q": "下列關於神經與內分泌系統的比較，何者錯誤？",
+   "o": [
+    "神經作用快速短暫，內分泌緩慢持久",
+    "內分泌影響範圍較神經小",
+    "部分激素與生長發育有關",
+    "神經由神經元組成，內分泌由內分泌腺組成"
+   ],
+   "a": 1,
+   "e": "內分泌影響範圍較廣，神經較局部。",
+   "sourceType": "practice-generated",
+   "answerVerified": true,
+   "conceptIds": [
+    "science-7-1-u05-s03-compare-error"
+   ],
+   "sourcePage": 271,
+   "sourceNote": "系統比較",
+   "preserveOptionOrder": false,
+   "optionCanonicalIndices": [
+    1,
+    2,
+    3,
+    0
+   ],
+   "reviewStatus": "assistant-reviewed"
+  },
+  {
+   "questionId": "261214081000042",
+   "revision": 1,
+   "lifecycle": "active",
+   "number": 3,
+   "q": "汗腺不屬於內分泌系統，原因是？",
+   "o": [
+    "汗液不是液體",
+    "汗腺不分泌物質",
+    "汗腺有導管將汗液排到體表，屬外分泌腺",
+    "汗腺位於皮膚"
+   ],
+   "a": 2,
+   "e": "有導管、排放到體表者屬外分泌腺。",
+   "sourceType": "practice-generated",
+   "answerVerified": true,
+   "conceptIds": [
+    "science-7-1-u05-s03-sweat-gland-reason"
+   ],
+   "sourcePage": 271,
+   "sourceNote": "內外分泌辨析",
+   "preserveOptionOrder": false,
+   "optionCanonicalIndices": [
+    3,
+    0,
+    1,
+    2
+   ],
+   "reviewStatus": "assistant-reviewed"
+  },
+  {
+   "questionId": "261214081000043",
+   "revision": 1,
+   "lifecycle": "active",
+   "number": 4,
+   "q": "某生飯後血糖居高不下、尿中有葡萄糖，最可能是哪種激素分泌不足？",
+   "o": [
+    "腎上腺素",
+    "甲狀腺素",
+    "升糖素",
+    "胰島素"
+   ],
+   "a": 3,
+   "e": "胰島素不足使血糖無法進入細胞，多餘葡萄糖隨尿排出，屬糖尿病。",
+   "sourceType": "practice-generated",
+   "answerVerified": true,
+   "conceptIds": [
+    "science-7-1-u05-s03-diabetes-case"
+   ],
+   "sourcePage": 273,
+   "sourceNote": "病例推論",
+   "preserveOptionOrder": false,
+   "optionCanonicalIndices": [
+    2,
+    3,
+    0,
+    1
+   ],
+   "reviewStatus": "assistant-reviewed"
+  },
+  {
+   "questionId": "261214081000044",
+   "revision": 1,
+   "lifecycle": "active",
+   "number": 5,
+   "q": "某兒童身高遠低於同齡、智力發展也受影響，最可能與哪種激素在發育期分泌不足有關？",
+   "o": [
+    "甲狀腺素",
+    "雄性激素",
+    "升糖素",
+    "腎上腺素"
+   ],
+   "a": 0,
+   "e": "發育期甲狀腺素不足影響生長與智力，稱呆小症。",
+   "sourceType": "practice-generated",
+   "answerVerified": true,
+   "conceptIds": [
+    "science-7-1-u05-s03-cretinism-case"
+   ],
+   "sourcePage": 273,
+   "sourceNote": "病例推論",
+   "preserveOptionOrder": false,
+   "optionCanonicalIndices": [
+    1,
+    2,
+    3,
+    0
+   ],
+   "reviewStatus": "assistant-reviewed"
+  },
+  {
+   "questionId": "261214081000045",
+   "revision": 1,
+   "lifecycle": "active",
+   "number": 6,
+   "q": "某人代謝旺盛、心跳快、體重持續下降，最可能是？",
+   "o": [
+    "副甲狀腺素分泌過少",
+    "甲狀腺素分泌過多",
+    "胰島素分泌過多",
+    "生長激素分泌過少"
+   ],
+   "a": 1,
+   "e": "甲狀腺素過多造成代謝過度、心跳加快、體重下降。",
+   "sourceType": "practice-generated",
+   "answerVerified": true,
+   "conceptIds": [
+    "science-7-1-u05-s03-hyperthyroid-case"
+   ],
+   "sourcePage": 273,
+   "sourceNote": "病例推論",
+   "preserveOptionOrder": false,
+   "optionCanonicalIndices": [
+    3,
+    0,
+    1,
+    2
+   ],
+   "reviewStatus": "assistant-reviewed"
+  },
+  {
+   "questionId": "261214081000046",
+   "revision": 1,
+   "lifecycle": "active",
+   "number": 7,
+   "q": "某人肌肉常抽搐、血液中鈣含量太低，最可能是？",
+   "o": [
+    "胰島素分泌過少",
+    "腎上腺素分泌過多",
+    "副甲狀腺素分泌過少",
+    "甲狀腺素分泌過多"
+   ],
+   "a": 2,
+   "e": "副甲狀腺素過少血鈣太低，產生肌肉抽搐。",
+   "sourceType": "practice-generated",
+   "answerVerified": true,
+   "conceptIds": [
+    "science-7-1-u05-s03-hypocalcemia-case"
+   ],
+   "sourcePage": 273,
+   "sourceNote": "病例推論",
+   "preserveOptionOrder": false,
+   "optionCanonicalIndices": [
+    2,
+    3,
+    0,
+    1
+   ],
+   "reviewStatus": "assistant-reviewed"
+  },
+  {
+   "questionId": "261214081000047",
+   "revision": 1,
+   "lifecycle": "active",
+   "number": 8,
+   "q": "副甲狀腺素分泌過多時，最可能出現？",
+   "o": [
+    "血糖過低",
+    "代謝減慢",
+    "體型矮小",
+    "血鈣過高、骨質易疏鬆"
+   ],
+   "a": 3,
+   "e": "副甲狀腺素過多造成血鈣症，骨質易疏鬆。",
+   "sourceType": "practice-generated",
+   "answerVerified": true,
+   "conceptIds": [
+    "science-7-1-u05-s03-hyperparathyroid"
+   ],
+   "sourcePage": 273,
+   "sourceNote": "異常推論",
+   "preserveOptionOrder": false,
+   "optionCanonicalIndices": [
+    1,
+    2,
+    3,
+    0
+   ],
+   "reviewStatus": "assistant-reviewed"
+  },
+  {
+   "questionId": "261214081000048",
+   "revision": 1,
+   "lifecycle": "active",
+   "number": 9,
+   "q": "腦垂腺被稱為主宰，下列哪一項最能支持這個說法？",
+   "o": [
+    "它分泌激素調控其他內分泌腺的分泌",
+    "它體積最大",
+    "它分泌生長激素",
+    "它位於大腦下方"
+   ],
+   "a": 0,
+   "e": "腦垂腺分泌促進素調控其他腺體，故稱主宰。",
+   "sourceType": "practice-generated",
+   "answerVerified": true,
+   "conceptIds": [
+    "science-7-1-u05-s03-master-reason"
+   ],
+   "sourcePage": 273,
+   "sourceNote": "觀念判讀",
+   "preserveOptionOrder": false,
+   "optionCanonicalIndices": [
+    1,
+    2,
+    3,
+    0
+   ],
+   "reviewStatus": "assistant-reviewed"
+  },
+  {
+   "questionId": "261214081000049",
+   "revision": 1,
+   "lifecycle": "active",
+   "number": 10,
+   "q": "甲狀腺素分泌過多時，會抑制腦垂腺分泌TSH，TSH減少又使甲狀腺素分泌減少。這種調節稱為什麼？",
+   "o": [
+    "正回饋",
+    "負回饋",
+    "反射作用",
+    "感覺疲勞"
+   ],
+   "a": 1,
+   "e": "產物過多抑制上游分泌，屬負回饋調節。",
+   "sourceType": "practice-generated",
+   "answerVerified": true,
+   "conceptIds": [
+    "science-7-1-u05-s03-negative-feedback"
+   ],
+   "sourcePage": 284,
+   "sourceNote": "甲狀腺素養",
+   "preserveOptionOrder": false,
+   "optionCanonicalIndices": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "reviewStatus": "assistant-reviewed"
+  },
+  {
+   "questionId": "261214081000050",
+   "revision": 1,
+   "lifecycle": "active",
+   "number": 11,
+   "q": "缺碘性甲狀腺腫的成因，下列何者正確？",
+   "o": [
+    "甲狀腺素過多抑制TSH",
+    "碘過多使甲狀腺腫大",
+    "碘不足無法製造足夠甲狀腺素，TSH大量分泌促使腺體增大",
+    "TSH被破壞"
+   ],
+   "a": 2,
+   "e": "缺碘使甲狀腺素不足、抑制消失，TSH促使腺體增大。",
+   "sourceType": "practice-generated",
+   "answerVerified": true,
+   "conceptIds": [
+    "science-7-1-u05-s03-goiter-cause"
+   ],
+   "sourcePage": 284,
+   "sourceNote": "甲狀腺素養",
+   "preserveOptionOrder": false,
+   "optionCanonicalIndices": [
+    3,
+    0,
+    1,
+    2
+   ],
+   "reviewStatus": "assistant-reviewed"
+  },
+  {
+   "questionId": "261214081000051",
+   "revision": 1,
+   "lifecycle": "active",
+   "number": 12,
+   "q": "關於T3與T4，下列敘述何者正確？",
+   "o": [
+    "T3與T4功能完全不同",
+    "T3由腦垂腺分泌",
+    "T4含三個碘，量較少",
+    "T4的量為T3的四倍，但T3作用強度為T4的四倍"
+   ],
+   "a": 3,
+   "e": "T4量多、T3作用強，兩者功能相同，維持基礎代謝率。",
+   "sourceType": "practice-generated",
+   "answerVerified": true,
+   "conceptIds": [
+    "science-7-1-u05-s03-t3-t4"
+   ],
+   "sourcePage": 284,
+   "sourceNote": "甲狀腺素養",
+   "preserveOptionOrder": false,
+   "optionCanonicalIndices": [
+    2,
+    3,
+    0,
+    1
+   ],
+   "reviewStatus": "assistant-reviewed"
+  },
+  {
+   "questionId": "261214081000052",
+   "revision": 1,
+   "lifecycle": "active",
+   "number": 13,
+   "q": "TSH（促甲狀腺素）由哪個腺體分泌？作用在哪裡？",
+   "o": [
+    "腦垂腺分泌，作用於甲狀腺",
+    "腎上腺分泌，作用於甲狀腺",
+    "甲狀腺分泌，作用於全身",
+    "甲狀腺分泌，作用於腦垂腺"
+   ],
+   "a": 0,
+   "e": "TSH由腦垂腺分泌，作用在甲狀腺促進甲狀腺素分泌。",
+   "sourceType": "practice-generated",
+   "answerVerified": true,
+   "conceptIds": [
+    "science-7-1-u05-s03-tsh-source"
+   ],
+   "sourcePage": 284,
+   "sourceNote": "甲狀腺素養",
+   "preserveOptionOrder": false,
+   "optionCanonicalIndices": [
+    1,
+    2,
+    3,
+    0
+   ],
+   "reviewStatus": "assistant-reviewed"
+  },
+  {
+   "questionId": "261214081000053",
+   "revision": 1,
+   "lifecycle": "active",
+   "number": 14,
+   "q": "下列哪一組激素與作用配對錯誤？",
+   "o": [
+    "升糖素：升高血糖",
+    "腎上腺素：降低心跳與血壓",
+    "甲狀腺素：影響代謝",
+    "胰島素：降低血糖"
+   ],
+   "a": 1,
+   "e": "腎上腺素使心跳加快、血壓增加。",
+   "sourceType": "practice-generated",
+   "answerVerified": true,
+   "conceptIds": [
+    "science-7-1-u05-s03-pairing-error-53"
+   ],
+   "sourcePage": 273,
+   "sourceNote": "配對辨析",
+   "preserveOptionOrder": false,
+   "optionCanonicalIndices": [
+    1,
+    2,
+    3,
+    0
+   ],
+   "reviewStatus": "assistant-reviewed"
+  },
+  {
+   "questionId": "261214081000054",
+   "revision": 1,
+   "lifecycle": "active",
+   "number": 15,
+   "q": "下列哪一組腺體與位置配對錯誤？",
+   "o": [
+    "腦垂腺：大腦下方",
+    "甲狀腺：氣管兩旁",
+    "腎上腺：腎臟下方",
+    "副甲狀腺：甲狀腺背側"
+   ],
+   "a": 2,
+   "e": "腎上腺位於腎臟上方，不是下方。",
+   "sourceType": "practice-generated",
+   "answerVerified": true,
+   "conceptIds": [
+    "science-7-1-u05-s03-location-pairing-error"
+   ],
+   "sourcePage": 272,
+   "sourceNote": "配對辨析",
+   "preserveOptionOrder": false,
+   "optionCanonicalIndices": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "reviewStatus": "assistant-reviewed"
+  },
+  {
+   "questionId": "261214081000055",
+   "revision": 1,
+   "lifecycle": "active",
+   "number": 16,
+   "q": "胰臟同時是內分泌與外分泌器官，下列敘述何者正確？",
+   "o": [
+    "胰臟只分泌胰島素",
+    "胰液進入血液屬內分泌",
+    "胰島素經導管進入小腸屬外分泌",
+    "胰液經導管入小腸屬外分泌，胰島素入血液屬內分泌"
+   ],
+   "a": 3,
+   "e": "胰液外分泌、胰島激素內分泌，胰臟具雙重功能。",
+   "sourceType": "practice-generated",
+   "answerVerified": true,
+   "conceptIds": [
+    "science-7-1-u05-s03-pancreas-statement"
+   ],
+   "sourcePage": 274,
+   "sourceNote": "雙重功能判讀",
+   "preserveOptionOrder": false,
+   "optionCanonicalIndices": [
+    3,
+    0,
+    1,
+    2
+   ],
+   "reviewStatus": "assistant-reviewed"
+  },
+  {
+   "questionId": "261214081000056",
+   "revision": 1,
+   "lifecycle": "active",
+   "number": 17,
+   "q": "緊急逃生時心跳加速、血糖上升、腸胃運動減慢，主要是哪種激素的作用？",
+   "o": [
+    "腎上腺素",
+    "甲狀腺素",
+    "生長激素",
+    "胰島素"
+   ],
+   "a": 0,
+   "e": "腎上腺素使心跳血壓上升、血糖增加、腸胃運動減慢。",
+   "sourceType": "practice-generated",
+   "answerVerified": true,
+   "conceptIds": [
+    "science-7-1-u05-s03-emergency-hormone"
+   ],
+   "sourcePage": 273,
+   "sourceNote": "情境推論",
+   "preserveOptionOrder": false,
+   "optionCanonicalIndices": [
+    1,
+    2,
+    3,
+    0
+   ],
+   "reviewStatus": "assistant-reviewed"
+  },
+  {
+   "questionId": "261214081000057",
+   "revision": 1,
+   "lifecycle": "active",
+   "number": 18,
+   "q": "生長激素除了促進骨骼生長，還影響哪些代謝？（依教材補充）",
+   "o": [
+    "只影響水代謝",
+    "醣類、蛋白質、脂質代謝",
+    "只影響鈣代謝",
+    "不影響代謝"
+   ],
+   "a": 1,
+   "e": "生長激素影響醣類、蛋白質、脂質代謝。",
+   "sourceType": "practice-generated",
+   "answerVerified": true,
+   "conceptIds": [
+    "science-7-1-u05-s03-gh-metabolism"
+   ],
+   "sourcePage": 274,
+   "sourceNote": "腦垂腺",
+   "preserveOptionOrder": false,
+   "optionCanonicalIndices": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "reviewStatus": "assistant-reviewed"
+  },
+  {
+   "questionId": "261214081000058",
+   "revision": 1,
+   "lifecycle": "active",
+   "number": 19,
+   "q": "腦垂腺後葉的敘述，下列何者正確？",
+   "o": [
+    "分泌胰島素",
+    "直接分泌生長激素",
+    "無直接分泌作用，儲存釋放催產素與抗利尿激素",
+    "分泌甲狀腺素"
+   ],
+   "a": 2,
+   "e": "後葉儲存釋放來自別處的催產素與ADH。",
+   "sourceType": "practice-generated",
+   "answerVerified": true,
+   "conceptIds": [
+    "science-7-1-u05-s03-posterior-pituitary"
+   ],
+   "sourcePage": 274,
+   "sourceNote": "腦垂腺",
+   "preserveOptionOrder": false,
+   "optionCanonicalIndices": [
+    3,
+    0,
+    1,
+    2
+   ],
+   "reviewStatus": "assistant-reviewed"
+  },
+  {
+   "questionId": "261214081000059",
+   "revision": 1,
+   "lifecycle": "active",
+   "number": 20,
+   "q": "腎上腺皮質分泌的類固醇激素，下列何者正確？",
+   "o": [
+    "全部使血糖下降",
+    "由髓質分泌",
+    "只有腎上腺素一種",
+    "50種以上，含調節代謝與礦物質濃度者"
+   ],
+   "a": 3,
+   "e": "皮質分泌50種以上類固醇激素，調節代謝與礦物質。",
+   "sourceType": "practice-generated",
+   "answerVerified": true,
+   "conceptIds": [
+    "science-7-1-u05-s03-adrenal-cortex"
+   ],
+   "sourcePage": 274,
+   "sourceNote": "腎上腺",
+   "preserveOptionOrder": false,
+   "optionCanonicalIndices": [
+    2,
+    3,
+    0,
+    1
+   ],
+   "reviewStatus": "assistant-reviewed"
+  },
+  {
+   "questionId": "261214081000060",
+   "revision": 1,
+   "lifecycle": "active",
+   "number": 21,
+   "q": "庫欣氏症（向心性肥胖、水牛肩、滿月臉）與哪個腺體分泌過多有關？",
+   "o": [
+    "腎上腺",
+    "胰島",
+    "副甲狀腺",
+    "甲狀腺"
+   ],
+   "a": 0,
+   "e": "腎上腺激素過多可能造成庫欣氏症。",
+   "sourceType": "practice-generated",
+   "answerVerified": true,
+   "conceptIds": [
+    "science-7-1-u05-s03-cushing"
+   ],
+   "sourcePage": 273,
+   "sourceNote": "異常判讀",
+   "preserveOptionOrder": false,
+   "optionCanonicalIndices": [
+    1,
+    2,
+    3,
+    0
+   ],
+   "reviewStatus": "assistant-reviewed"
+  },
+  {
+   "questionId": "261214081000061",
+   "revision": 1,
+   "lifecycle": "active",
+   "number": 22,
+   "q": "艾迪森氏症（精神無力、低血壓、皮膚色素沉著）與哪個腺體分泌過少有關？",
+   "o": [
+    "甲狀腺",
+    "腎上腺",
+    "腦垂腺",
+    "性腺"
+   ],
+   "a": 1,
+   "e": "腎上腺激素過少造成艾迪森氏症。",
+   "sourceType": "practice-generated",
+   "answerVerified": true,
+   "conceptIds": [
+    "science-7-1-u05-s03-addison"
+   ],
+   "sourcePage": 273,
+   "sourceNote": "異常判讀",
+   "preserveOptionOrder": false,
+   "optionCanonicalIndices": [
+    3,
+    0,
+    1,
+    2
+   ],
+   "reviewStatus": "assistant-reviewed"
+  },
+  {
+   "questionId": "261214081000062",
+   "revision": 1,
+   "lifecycle": "active",
+   "number": 23,
+   "q": "下列何者不是糖尿病可能的相關因素？（依教材補充）",
+   "o": [
+    "肥胖",
+    "情緒壓力",
+    "缺碘",
+    "遺傳"
+   ],
+   "a": 2,
+   "e": "糖尿病與遺傳、體質、肥胖、情緒壓力有關；缺碘與甲狀腺腫有關。",
+   "sourceType": "practice-generated",
+   "answerVerified": true,
+   "conceptIds": [
+    "science-7-1-u05-s03-diabetes-factors"
+   ],
+   "sourcePage": 274,
+   "sourceNote": "糖尿病",
+   "preserveOptionOrder": false,
+   "optionCanonicalIndices": [
+    1,
+    2,
+    3,
+    0
+   ],
+   "reviewStatus": "assistant-reviewed"
+  },
+  {
+   "questionId": "261214081000063",
+   "revision": 1,
+   "lifecycle": "active",
+   "number": 24,
+   "q": "激素隨血液到全身卻只影響特定部位，關鍵原因是？",
+   "o": [
+    "激素量太少",
+    "導管只通往目標",
+    "血液只流到特定部位",
+    "只有目標細胞會對該激素產生反應"
+   ],
+   "a": 3,
+   "e": "僅目標細胞或目標組織對激素發生影響。",
+   "sourceType": "practice-generated",
+   "answerVerified": true,
+   "conceptIds": [
+    "science-7-1-u05-s03-target-reason"
+   ],
+   "sourcePage": 272,
+   "sourceNote": "觀念判讀",
+   "preserveOptionOrder": false,
+   "optionCanonicalIndices": [
+    2,
+    3,
+    0,
+    1
+   ],
+   "reviewStatus": "assistant-reviewed"
+  },
+  {
+   "questionId": "261214081000064",
+   "revision": 1,
+   "lifecycle": "active",
+   "number": 25,
+   "q": "下列情境中，何者主要由內分泌系統調節？",
+   "o": [
+    "青春期第二性徵出現",
+    "看到球伸手接",
+    "手碰熱鍋縮回",
+    "聽到鐘聲進教室"
+   ],
+   "a": 0,
+   "e": "第二性徵由性激素長期調節；其餘屬神經快速反應。",
+   "sourceType": "practice-generated",
+   "answerVerified": true,
+   "conceptIds": [
+    "science-7-1-u05-s03-endocrine-scenario"
+   ],
+   "sourcePage": 270,
+   "sourceNote": "情境辨析",
+   "preserveOptionOrder": false,
+   "optionCanonicalIndices": [
+    2,
+    3,
+    0,
+    1
+   ],
+   "reviewStatus": "assistant-reviewed"
+  },
+  {
+   "questionId": "261214081000065",
+   "revision": 1,
+   "lifecycle": "active",
+   "number": 26,
+   "q": "某激素分泌後數小時才見效、效果持續數天，最符合哪種調節方式？",
+   "o": [
+    "神經傳導",
+    "激素調節",
+    "反射作用",
+    "感覺疲勞"
+   ],
+   "a": 1,
+   "e": "激素作用緩慢而持久。",
+   "sourceType": "practice-generated",
+   "answerVerified": true,
+   "conceptIds": [
+    "science-7-1-u05-s03-slow-lasting"
+   ],
+   "sourcePage": 271,
+   "sourceNote": "特點推論",
+   "preserveOptionOrder": false,
+   "optionCanonicalIndices": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "reviewStatus": "assistant-reviewed"
+  },
+  {
+   "questionId": "261214081000066",
+   "revision": 1,
+   "lifecycle": "active",
+   "number": 27,
+   "q": "若腦垂腺功能低下，下列推論何者最合理？",
+   "o": [
+    "血糖立刻歸零",
+    "所有反射消失",
+    "其他內分泌腺分泌也可能受影響，生長發育受阻",
+    "心跳立刻停止"
+   ],
+   "a": 2,
+   "e": "腦垂腺調控其他腺體並分泌生長激素，功能低下影響廣泛。",
+   "sourceType": "practice-generated",
+   "answerVerified": true,
+   "conceptIds": [
+    "science-7-1-u05-s03-pituitary-low"
+   ],
+   "sourcePage": 273,
+   "sourceNote": "推論",
+   "preserveOptionOrder": false,
+   "optionCanonicalIndices": [
+    2,
+    3,
+    0,
+    1
+   ],
+   "reviewStatus": "assistant-reviewed"
+  },
+  {
+   "questionId": "261214081000067",
+   "revision": 1,
+   "lifecycle": "active",
+   "number": 28,
+   "q": "關於性腺激素與外型差異，下列敘述何者正確？",
+   "o": [
+    "雄性激素使聲音高尖",
+    "動情素使鬍鬚濃密",
+    "雌雄外型差異與性腺無關",
+    "其他動物的雌雄個體也因性腺造成外型差異"
+   ],
+   "a": 3,
+   "e": "性腺激素造成雌雄外型與第二性徵差異。",
+   "sourceType": "practice-generated",
+   "answerVerified": true,
+   "conceptIds": [
+    "science-7-1-u05-s03-sex-traits-statement"
+   ],
+   "sourcePage": 273,
+   "sourceNote": "性腺",
+   "preserveOptionOrder": false,
+   "optionCanonicalIndices": [
+    2,
+    3,
+    0,
+    1
+   ],
+   "reviewStatus": "assistant-reviewed"
+  },
+  {
+   "questionId": "261214081000068",
+   "revision": 1,
+   "lifecycle": "active",
+   "number": 29,
+   "q": "甲狀腺素含量低到某一程度時，腦垂腺TSH分泌會如何變化？結果是？",
+   "o": [
+    "TSH增加，促使甲狀腺素增加、腺體可能加大",
+    "TSH不變",
+    "TSH改由甲狀腺分泌",
+    "TSH減少，甲狀腺縮小"
+   ],
+   "a": 0,
+   "e": "抑制力降低使TSH增加，促進甲狀腺素分泌與腺體增大。",
+   "sourceType": "practice-generated",
+   "answerVerified": true,
+   "conceptIds": [
+    "science-7-1-u05-s03-tsh-feedback-low"
+   ],
+   "sourcePage": 284,
+   "sourceNote": "甲狀腺素養",
+   "preserveOptionOrder": false,
+   "optionCanonicalIndices": [
+    1,
+    2,
+    3,
+    0
+   ],
+   "reviewStatus": "assistant-reviewed"
+  },
+  {
+   "questionId": "261214081000069",
+   "revision": 1,
+   "lifecycle": "active",
+   "number": 30,
+   "q": "下列哪一項最能說明激素量「適中」的重要性？",
+   "o": [
+    "激素越多生長越快越好",
+    "同一激素過多與過少都可能造成不同病症",
+    "激素量與健康無關",
+    "激素只在生病時分泌"
+   ],
+   "a": 1,
+   "e": "如生長激素過多巨人症、過少侏儒症，量須適中。",
+   "sourceType": "practice-generated",
+   "answerVerified": true,
+   "conceptIds": [
+    "science-7-1-u05-s03-amount-importance"
+   ],
+   "sourcePage": 271,
+   "sourceNote": "觀念判讀",
+   "preserveOptionOrder": false,
+   "optionCanonicalIndices": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "reviewStatus": "assistant-reviewed"
+  }
+ ]
+}

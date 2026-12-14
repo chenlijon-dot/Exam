@@ -1,0 +1,630 @@
+{
+ "schemaVersion": 3,
+ "exam": {
+  "title": "5-3 內分泌系統｜簡易",
+  "difficulty": "science-7-1-u05-s03-easy",
+  "sourceType": "practice-generated",
+  "subject": "science",
+  "subjectLabel": "自然",
+  "semester": "7-1",
+  "semesterLabel": "七年級上學期",
+  "unitGroup": "unit-05",
+  "unitGroupLabel": "單元 5 生物體內的協調作用",
+  "section": "section-03",
+  "unit": "5-3 內分泌系統",
+  "difficultyLabel": "簡易",
+  "scoreMode": "percent",
+  "questionCount": 20,
+  "preserveOptionOrder": false,
+  "analysisEligible": true,
+  "lifecycle": "active",
+  "status": "ready",
+  "sourceMaterial": "biology_7-1_5-3.md；頁270～274、284；原始來源缺275～283頁",
+  "sourceNote": "依5-3辨識教材 p.270–274、284 核對題幹、選項、答案與詳解後啟用；原書 p.275–283 未提供，未據此補題。AI協助校對，非人工逐題背書。",
+  "targetQuestionCount": 20,
+  "reviewStatus": "assistant-reviewed-against-available-textbook",
+  "answerAuthority": "使用者提供的5-3教材辨識文字 p.270–274、284（原書 p.275–283 未提供）"
+ },
+ "questions": [
+  {
+   "questionId": "261214081000000",
+   "revision": 1,
+   "lifecycle": "active",
+   "number": 1,
+   "q": "內分泌腺分泌、調節生理機能的物質稱為什麼？",
+   "o": [
+    "激素（荷爾蒙）",
+    "抗體",
+    "養分",
+    "酵素"
+   ],
+   "a": 0,
+   "e": "內分泌腺分泌的物質稱激素，又稱荷爾蒙。",
+   "sourceType": "practice-generated",
+   "answerVerified": true,
+   "conceptIds": [
+    "science-7-1-u05-s03-hormone-def"
+   ],
+   "sourcePage": 270,
+   "sourceNote": "激素定義",
+   "preserveOptionOrder": false,
+   "optionCanonicalIndices": [
+    1,
+    2,
+    3,
+    0
+   ],
+   "reviewStatus": "assistant-reviewed"
+  },
+  {
+   "questionId": "261214081000001",
+   "revision": 1,
+   "lifecycle": "active",
+   "number": 2,
+   "q": "激素在體內主要靠什麼運送到作用部位？",
+   "o": [
+    "專門導管",
+    "血液",
+    "淋巴管",
+    "神經纖維"
+   ],
+   "a": 1,
+   "e": "激素無專門導管，由血液（血漿）輸送到全身。",
+   "sourceType": "practice-generated",
+   "answerVerified": true,
+   "conceptIds": [
+    "science-7-1-u05-s03-hormone-transport"
+   ],
+   "sourcePage": 270,
+   "sourceNote": "激素運送",
+   "preserveOptionOrder": false,
+   "optionCanonicalIndices": [
+    1,
+    2,
+    3,
+    0
+   ],
+   "reviewStatus": "assistant-reviewed"
+  },
+  {
+   "questionId": "261214081000002",
+   "revision": 1,
+   "lifecycle": "active",
+   "number": 3,
+   "q": "下列哪一個腺體屬於內分泌腺？",
+   "o": [
+    "唾腺",
+    "汗腺",
+    "甲狀腺",
+    "淚腺"
+   ],
+   "a": 2,
+   "e": "甲狀腺是內分泌腺；唾腺、汗腺有導管，屬外分泌腺。",
+   "sourceType": "practice-generated",
+   "answerVerified": true,
+   "conceptIds": [
+    "science-7-1-u05-s03-endocrine-example"
+   ],
+   "sourcePage": 271,
+   "sourceNote": "內外分泌腺",
+   "preserveOptionOrder": false,
+   "optionCanonicalIndices": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "reviewStatus": "assistant-reviewed"
+  },
+  {
+   "questionId": "261214081000003",
+   "revision": 1,
+   "lifecycle": "active",
+   "number": 4,
+   "q": "下列哪一個腺體屬於外分泌腺？",
+   "o": [
+    "腎上腺",
+    "胰島",
+    "腦垂腺",
+    "汗腺"
+   ],
+   "a": 3,
+   "e": "汗腺有導管將分泌物排到體表，屬外分泌腺。",
+   "sourceType": "practice-generated",
+   "answerVerified": true,
+   "conceptIds": [
+    "science-7-1-u05-s03-exocrine-example"
+   ],
+   "sourcePage": 271,
+   "sourceNote": "內外分泌腺",
+   "preserveOptionOrder": false,
+   "optionCanonicalIndices": [
+    2,
+    3,
+    0,
+    1
+   ],
+   "reviewStatus": "assistant-reviewed"
+  },
+  {
+   "questionId": "261214081000004",
+   "revision": 1,
+   "lifecycle": "active",
+   "number": 5,
+   "q": "與神經傳導相比，激素作用的速率與持續時間如何？",
+   "o": [
+    "慢而持久",
+    "快而持久",
+    "慢而短暫",
+    "快而短暫"
+   ],
+   "a": 0,
+   "e": "激素作用較神經慢，影響較持久。",
+   "sourceType": "practice-generated",
+   "answerVerified": true,
+   "conceptIds": [
+    "science-7-1-u05-s03-hormone-speed"
+   ],
+   "sourcePage": 271,
+   "sourceNote": "激素特點",
+   "preserveOptionOrder": false,
+   "optionCanonicalIndices": [
+    1,
+    2,
+    3,
+    0
+   ],
+   "reviewStatus": "assistant-reviewed"
+  },
+  {
+   "questionId": "261214081000005",
+   "revision": 1,
+   "lifecycle": "active",
+   "number": 6,
+   "q": "激素只對哪一類細胞發生作用？",
+   "o": [
+    "全身所有細胞",
+    "目標細胞",
+    "血球細胞",
+    "皮膚細胞"
+   ],
+   "a": 1,
+   "e": "激素隨血液運行全身，僅對目標細胞或目標組織作用。",
+   "sourceType": "practice-generated",
+   "answerVerified": true,
+   "conceptIds": [
+    "science-7-1-u05-s03-target-cells"
+   ],
+   "sourcePage": 272,
+   "sourceNote": "目標細胞",
+   "preserveOptionOrder": false,
+   "optionCanonicalIndices": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "reviewStatus": "assistant-reviewed"
+  },
+  {
+   "questionId": "261214081000006",
+   "revision": 1,
+   "lifecycle": "active",
+   "number": 7,
+   "q": "被稱為內分泌系統主宰、能調控其他內分泌腺分泌的是？",
+   "o": [
+    "甲狀腺",
+    "腎上腺",
+    "腦垂腺",
+    "胰島"
+   ],
+   "a": 2,
+   "e": "腦垂腺分泌激素調控其他內分泌腺，是內分泌系統主宰。",
+   "sourceType": "practice-generated",
+   "answerVerified": true,
+   "conceptIds": [
+    "science-7-1-u05-s03-pituitary-master"
+   ],
+   "sourcePage": 273,
+   "sourceNote": "腦垂腺",
+   "preserveOptionOrder": false,
+   "optionCanonicalIndices": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "reviewStatus": "assistant-reviewed"
+  },
+  {
+   "questionId": "261214081000007",
+   "revision": 1,
+   "lifecycle": "active",
+   "number": 8,
+   "q": "生長激素由哪一個腺體分泌？",
+   "o": [
+    "副甲狀腺",
+    "性腺",
+    "甲狀腺",
+    "腦垂腺"
+   ],
+   "a": 3,
+   "e": "腦垂腺分泌生長激素等多種激素。",
+   "sourceType": "practice-generated",
+   "answerVerified": true,
+   "conceptIds": [
+    "science-7-1-u05-s03-growth-hormone-source"
+   ],
+   "sourcePage": 272,
+   "sourceNote": "腦垂腺",
+   "preserveOptionOrder": false,
+   "optionCanonicalIndices": [
+    2,
+    3,
+    0,
+    1
+   ],
+   "reviewStatus": "assistant-reviewed"
+  },
+  {
+   "questionId": "261214081000008",
+   "revision": 1,
+   "lifecycle": "active",
+   "number": 9,
+   "q": "位於頸部氣管兩側、分泌甲狀腺素的腺體是？",
+   "o": [
+    "甲狀腺",
+    "腎上腺",
+    "腦垂腺",
+    "副甲狀腺"
+   ],
+   "a": 0,
+   "e": "甲狀腺位於喉部氣管兩旁，呈蝶狀，分泌甲狀腺素。",
+   "sourceType": "practice-generated",
+   "answerVerified": true,
+   "conceptIds": [
+    "science-7-1-u05-s03-thyroid-location"
+   ],
+   "sourcePage": 273,
+   "sourceNote": "甲狀腺",
+   "preserveOptionOrder": false,
+   "optionCanonicalIndices": [
+    1,
+    2,
+    3,
+    0
+   ],
+   "reviewStatus": "assistant-reviewed"
+  },
+  {
+   "questionId": "261214081000009",
+   "revision": 1,
+   "lifecycle": "active",
+   "number": 10,
+   "q": "甲狀腺素的主要作用是影響什麼？",
+   "o": [
+    "血鈣濃度",
+    "代謝作用",
+    "血糖濃度",
+    "第二性徵"
+   ],
+   "a": 1,
+   "e": "甲狀腺素影響代謝作用，維持基礎代謝率。",
+   "sourceType": "practice-generated",
+   "answerVerified": true,
+   "conceptIds": [
+    "science-7-1-u05-s03-thyroxine-function"
+   ],
+   "sourcePage": 273,
+   "sourceNote": "甲狀腺",
+   "preserveOptionOrder": false,
+   "optionCanonicalIndices": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "reviewStatus": "assistant-reviewed"
+  },
+  {
+   "questionId": "261214081000010",
+   "revision": 1,
+   "lifecycle": "active",
+   "number": 11,
+   "q": "調節體內鈣濃度的激素是？",
+   "o": [
+    "腎上腺素",
+    "甲狀腺素",
+    "副甲狀腺素",
+    "胰島素"
+   ],
+   "a": 2,
+   "e": "副甲狀腺分泌副甲狀腺素，調節體內鈣濃度。",
+   "sourceType": "practice-generated",
+   "answerVerified": true,
+   "conceptIds": [
+    "science-7-1-u05-s03-parathyroid-function"
+   ],
+   "sourcePage": 273,
+   "sourceNote": "副甲狀腺",
+   "preserveOptionOrder": false,
+   "optionCanonicalIndices": [
+    3,
+    0,
+    1,
+    2
+   ],
+   "reviewStatus": "assistant-reviewed"
+  },
+  {
+   "questionId": "261214081000011",
+   "revision": 1,
+   "lifecycle": "active",
+   "number": 12,
+   "q": "副甲狀腺位於何處？共有幾顆？",
+   "o": [
+    "大腦下方，1顆",
+    "胰臟內，許多顆",
+    "腎臟上方，2顆",
+    "甲狀腺背側，4顆"
+   ],
+   "a": 3,
+   "e": "副甲狀腺包埋在甲狀腺背側，呈豆狀，共四顆。",
+   "sourceType": "practice-generated",
+   "answerVerified": true,
+   "conceptIds": [
+    "science-7-1-u05-s03-parathyroid-location"
+   ],
+   "sourcePage": 273,
+   "sourceNote": "副甲狀腺",
+   "preserveOptionOrder": false,
+   "optionCanonicalIndices": [
+    2,
+    3,
+    0,
+    1
+   ],
+   "reviewStatus": "assistant-reviewed"
+  },
+  {
+   "questionId": "261214081000012",
+   "revision": 1,
+   "lifecycle": "active",
+   "number": 13,
+   "q": "腎上腺位於何處？",
+   "o": [
+    "腎臟上方",
+    "氣管兩旁",
+    "大腦下方",
+    "胰臟內"
+   ],
+   "a": 0,
+   "e": "腎上腺位於腎臟上方，分泌腎上腺素等多種激素。",
+   "sourceType": "practice-generated",
+   "answerVerified": true,
+   "conceptIds": [
+    "science-7-1-u05-s03-adrenal-location"
+   ],
+   "sourcePage": 272,
+   "sourceNote": "腎上腺",
+   "preserveOptionOrder": false,
+   "optionCanonicalIndices": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "reviewStatus": "assistant-reviewed"
+  },
+  {
+   "questionId": "261214081000013",
+   "revision": 1,
+   "lifecycle": "active",
+   "number": 14,
+   "q": "能降低血糖濃度的激素是？",
+   "o": [
+    "腎上腺素",
+    "胰島素",
+    "甲狀腺素",
+    "升糖素"
+   ],
+   "a": 1,
+   "e": "胰島素促使血糖進入細胞或形成肝糖，降低血糖。",
+   "sourceType": "practice-generated",
+   "answerVerified": true,
+   "conceptIds": [
+    "science-7-1-u05-s03-insulin-function"
+   ],
+   "sourcePage": 273,
+   "sourceNote": "胰島",
+   "preserveOptionOrder": false,
+   "optionCanonicalIndices": [
+    1,
+    2,
+    3,
+    0
+   ],
+   "reviewStatus": "assistant-reviewed"
+  },
+  {
+   "questionId": "261214081000014",
+   "revision": 1,
+   "lifecycle": "active",
+   "number": 15,
+   "q": "能使血糖濃度上升的胰島激素是？",
+   "o": [
+    "動情素",
+    "胰島素",
+    "升糖素",
+    "胰液"
+   ],
+   "a": 2,
+   "e": "升糖素促使肝糖轉變為葡萄糖釋入血液，使血糖上升。",
+   "sourceType": "practice-generated",
+   "answerVerified": true,
+   "conceptIds": [
+    "science-7-1-u05-s03-glucagon-function"
+   ],
+   "sourcePage": 273,
+   "sourceNote": "胰島",
+   "preserveOptionOrder": false,
+   "optionCanonicalIndices": [
+    3,
+    0,
+    1,
+    2
+   ],
+   "reviewStatus": "assistant-reviewed"
+  },
+  {
+   "questionId": "261214081000015",
+   "revision": 1,
+   "lifecycle": "active",
+   "number": 16,
+   "q": "胰島散布在哪一個器官內？",
+   "o": [
+    "腎臟",
+    "脾臟",
+    "肝臟",
+    "胰臟"
+   ],
+   "a": 3,
+   "e": "胰島散布在胰臟內，分泌胰島素與升糖素。",
+   "sourceType": "practice-generated",
+   "answerVerified": true,
+   "conceptIds": [
+    "science-7-1-u05-s03-islet-location"
+   ],
+   "sourcePage": 272,
+   "sourceNote": "胰島",
+   "preserveOptionOrder": false,
+   "optionCanonicalIndices": [
+    2,
+    3,
+    0,
+    1
+   ],
+   "reviewStatus": "assistant-reviewed"
+  },
+  {
+   "questionId": "261214081000016",
+   "revision": 1,
+   "lifecycle": "active",
+   "number": 17,
+   "q": "男性睪丸分泌的性激素是？",
+   "o": [
+    "雄性激素",
+    "生長激素",
+    "動情素",
+    "黃體素"
+   ],
+   "a": 0,
+   "e": "睪丸製造精子並分泌雄性激素。",
+   "sourceType": "practice-generated",
+   "answerVerified": true,
+   "conceptIds": [
+    "science-7-1-u05-s03-androgen"
+   ],
+   "sourcePage": 273,
+   "sourceNote": "性腺",
+   "preserveOptionOrder": false,
+   "optionCanonicalIndices": [
+    2,
+    3,
+    0,
+    1
+   ],
+   "reviewStatus": "assistant-reviewed"
+  },
+  {
+   "questionId": "261214081000017",
+   "revision": 1,
+   "lifecycle": "active",
+   "number": 18,
+   "q": "女性卵巢分泌、促進乳房發育與月經週期的激素是？",
+   "o": [
+    "雄性激素",
+    "動情素",
+    "胰島素",
+    "腎上腺素"
+   ],
+   "a": 1,
+   "e": "動情素促進乳房發育、產生月經週期。",
+   "sourceType": "practice-generated",
+   "answerVerified": true,
+   "conceptIds": [
+    "science-7-1-u05-s03-estrogen"
+   ],
+   "sourcePage": 273,
+   "sourceNote": "性腺",
+   "preserveOptionOrder": false,
+   "optionCanonicalIndices": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "reviewStatus": "assistant-reviewed"
+  },
+  {
+   "questionId": "261214081000018",
+   "revision": 1,
+   "lifecycle": "active",
+   "number": 19,
+   "q": "蝌蚪變成青蛙、毛毛蟲蛻變成蝴蝶，主要由哪個系統控制？",
+   "o": [
+    "循環系統",
+    "神經系統",
+    "內分泌系統",
+    "消化系統"
+   ],
+   "a": 2,
+   "e": "變態發育由內分泌系統的激素控制。",
+   "sourceType": "practice-generated",
+   "answerVerified": true,
+   "conceptIds": [
+    "science-7-1-u05-s03-metamorphosis-control"
+   ],
+   "sourcePage": 270,
+   "sourceNote": "內分泌功能",
+   "preserveOptionOrder": false,
+   "optionCanonicalIndices": [
+    3,
+    0,
+    1,
+    2
+   ],
+   "reviewStatus": "assistant-reviewed"
+  },
+  {
+   "questionId": "261214081000019",
+   "revision": 1,
+   "lifecycle": "active",
+   "number": 20,
+   "q": "激素分泌量必須如何，否則可能引起病症？",
+   "o": [
+    "與健康無關",
+    "越多越好",
+    "越少越好",
+    "必須適中"
+   ],
+   "a": 3,
+   "e": "激素量須適中，過多或過少都可能引起嚴重病症。",
+   "sourceType": "practice-generated",
+   "answerVerified": true,
+   "conceptIds": [
+    "science-7-1-u05-s03-hormone-amount"
+   ],
+   "sourcePage": 271,
+   "sourceNote": "激素特點",
+   "preserveOptionOrder": false,
+   "optionCanonicalIndices": [
+    3,
+    0,
+    1,
+    2
+   ],
+   "reviewStatus": "assistant-reviewed"
+  }
+ ]
+}

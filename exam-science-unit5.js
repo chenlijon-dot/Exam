@@ -20,6 +20,16 @@
         hard:{label:'困難',icon:'🌳',count:30,desc:'傳導路徑、反射與意識行為、反應時間與接尺實驗推論。'}
       },
       sub:'簡易 20 題、中等 20 題（情境挖空選擇題）、困難 30 題；百分比計分，保留錯題歷程。'
+    },
+    'science-7-1-5-3': {
+      code:'5-3', title:'內分泌系統', section:'section-03',
+      root:'chapter-bank/science/7-1/unit-05/section-03',
+      levels:{
+        easy:{label:'簡易',icon:'🌱',count:20,desc:'激素、內外分泌腺與各內分泌腺位置功能等基本概念。'},
+        medium:{label:'中等',icon:'🌿',count:20,desc:'情境與挖空題幹，全部以四選一呈現。'},
+        hard:{label:'困難',icon:'🌳',count:30,desc:'激素異常病例推論、血糖調節、甲狀腺負回饋與系統比較。'}
+      },
+      sub:'簡易 20 題、中等 20 題（情境挖空選擇題）、困難 30 題；百分比計分，保留錯題歷程。'
     }
   };
   let current = null;

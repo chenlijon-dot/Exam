@@ -1,0 +1,630 @@
+{
+ "schemaVersion": 3,
+ "exam": {
+  "title": "5-3 內分泌系統｜中等",
+  "difficulty": "science-7-1-u05-s03-medium",
+  "sourceType": "practice-generated",
+  "subject": "science",
+  "subjectLabel": "自然",
+  "semester": "7-1",
+  "semesterLabel": "七年級上學期",
+  "unitGroup": "unit-05",
+  "unitGroupLabel": "單元 5 生物體內的協調作用",
+  "section": "section-03",
+  "unit": "5-3 內分泌系統",
+  "difficultyLabel": "中等",
+  "scoreMode": "percent",
+  "questionCount": 20,
+  "preserveOptionOrder": false,
+  "analysisEligible": true,
+  "lifecycle": "active",
+  "status": "ready",
+  "sourceMaterial": "biology_7-1_5-3.md；頁270～274、284；原始來源缺275～283頁",
+  "sourceNote": "依5-3辨識教材 p.270–274、284 核對題幹、選項、答案與詳解後啟用；原書 p.275–283 未提供，未據此補題。AI協助校對，非人工逐題背書。",
+  "targetQuestionCount": 20,
+  "reviewStatus": "assistant-reviewed-against-available-textbook",
+  "answerAuthority": "使用者提供的5-3教材辨識文字 p.270–274、284（原書 p.275–283 未提供）"
+ },
+ "questions": [
+  {
+   "questionId": "261214081000020",
+   "revision": 1,
+   "lifecycle": "active",
+   "number": 1,
+   "q": "成長期生長激素分泌過多，可能造成＿＿；分泌過少則可能造成＿＿。",
+   "o": [
+    "巨人症；侏儒症",
+    "糖尿病；低血糖",
+    "呆小症；巨人症",
+    "侏儒症；巨人症"
+   ],
+   "a": 0,
+   "e": "生長激素過多骨骼過度增長成巨人症，過少體型矮小成侏儒症。",
+   "sourceType": "practice-generated",
+   "answerVerified": true,
+   "conceptIds": [
+    "science-7-1-u05-s03-growth-disorders"
+   ],
+   "sourcePage": 273,
+   "sourceNote": "腦垂腺異常",
+   "preserveOptionOrder": false,
+   "optionCanonicalIndices": [
+    1,
+    2,
+    3,
+    0
+   ],
+   "reviewStatus": "assistant-reviewed"
+  },
+  {
+   "questionId": "261214081000021",
+   "revision": 1,
+   "lifecycle": "active",
+   "number": 2,
+   "q": "甲狀腺素分泌過多時，常見＿＿、心跳加快、體重下降。",
+   "o": [
+    "代謝減慢",
+    "代謝過度、神經興奮",
+    "血鈣上升",
+    "血糖下降"
+   ],
+   "a": 1,
+   "e": "甲狀腺素過多使代謝過度、神經興奮、心跳加快、體重下降。",
+   "sourceType": "practice-generated",
+   "answerVerified": true,
+   "conceptIds": [
+    "science-7-1-u05-s03-thyroid-excess"
+   ],
+   "sourcePage": 273,
+   "sourceNote": "甲狀腺異常",
+   "preserveOptionOrder": false,
+   "optionCanonicalIndices": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "reviewStatus": "assistant-reviewed"
+  },
+  {
+   "questionId": "261214081000022",
+   "revision": 1,
+   "lifecycle": "active",
+   "number": 3,
+   "q": "發育期甲狀腺素分泌不足，可能影響生長發育與智力，稱為＿＿。",
+   "o": [
+    "庫欣氏症",
+    "巨人症",
+    "呆小症",
+    "糖尿病"
+   ],
+   "a": 2,
+   "e": "發育期甲狀腺素不足影響生長與智力，稱呆小症。",
+   "sourceType": "practice-generated",
+   "answerVerified": true,
+   "conceptIds": [
+    "science-7-1-u05-s03-cretinism"
+   ],
+   "sourcePage": 273,
+   "sourceNote": "甲狀腺異常",
+   "preserveOptionOrder": false,
+   "optionCanonicalIndices": [
+    3,
+    0,
+    1,
+    2
+   ],
+   "reviewStatus": "assistant-reviewed"
+  },
+  {
+   "questionId": "261214081000023",
+   "revision": 1,
+   "lifecycle": "active",
+   "number": 4,
+   "q": "副甲狀腺素分泌過少，血液中鈣含量太低，可能產生＿＿現象。",
+   "o": [
+    "心跳加快",
+    "體重下降",
+    "性徵早熟",
+    "肌肉抽搐"
+   ],
+   "a": 3,
+   "e": "副甲狀腺素過少血鈣太低，影響骨骼發育、產生肌肉抽搐。",
+   "sourceType": "practice-generated",
+   "answerVerified": true,
+   "conceptIds": [
+    "science-7-1-u05-s03-parathyroid-low"
+   ],
+   "sourcePage": 273,
+   "sourceNote": "副甲狀腺異常",
+   "preserveOptionOrder": false,
+   "optionCanonicalIndices": [
+    1,
+    2,
+    3,
+    0
+   ],
+   "reviewStatus": "assistant-reviewed"
+  },
+  {
+   "questionId": "261214081000024",
+   "revision": 1,
+   "lifecycle": "active",
+   "number": 5,
+   "q": "遇到緊急狀況時腎上腺素分泌增加，會使心跳＿＿、血壓＿＿、血糖＿＿。",
+   "o": [
+    "加快；增加；增加",
+    "加快；下降；下降",
+    "減慢；增加；增加",
+    "減慢；下降；下降"
+   ],
+   "a": 0,
+   "e": "腎上腺素使心跳加快、血壓增加、肝糖分解使血糖增加。",
+   "sourceType": "practice-generated",
+   "answerVerified": true,
+   "conceptIds": [
+    "science-7-1-u05-s03-adrenaline-effects"
+   ],
+   "sourcePage": 273,
+   "sourceNote": "腎上腺",
+   "preserveOptionOrder": false,
+   "optionCanonicalIndices": [
+    1,
+    2,
+    3,
+    0
+   ],
+   "reviewStatus": "assistant-reviewed"
+  },
+  {
+   "questionId": "261214081000025",
+   "revision": 1,
+   "lifecycle": "active",
+   "number": 6,
+   "q": "胰島素分泌過少，多餘葡萄糖隨尿液排出，稱為＿＿；分泌過多則造成＿＿。",
+   "o": [
+    "低血糖症；糖尿病",
+    "糖尿病；低血糖症",
+    "巨人症；侏儒症",
+    "呆小症；糖尿病"
+   ],
+   "a": 1,
+   "e": "胰島素過少造成糖尿病，過多造成低血糖症。",
+   "sourceType": "practice-generated",
+   "answerVerified": true,
+   "conceptIds": [
+    "science-7-1-u05-s03-insulin-disorders"
+   ],
+   "sourcePage": 273,
+   "sourceNote": "胰島異常",
+   "preserveOptionOrder": false,
+   "optionCanonicalIndices": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "reviewStatus": "assistant-reviewed"
+  },
+  {
+   "questionId": "261214081000026",
+   "revision": 1,
+   "lifecycle": "active",
+   "number": 7,
+   "q": "飯後血糖上升，＿＿促使血糖進入細胞或形成肝糖儲存；空腹血糖下降時，＿＿促使肝糖轉成葡萄糖釋出。",
+   "o": [
+    "甲狀腺素；升糖素",
+    "升糖素；胰島素",
+    "胰島素；升糖素",
+    "腎上腺素；胰島素"
+   ],
+   "a": 2,
+   "e": "胰島素降血糖，升糖素升血糖，兩者共同調節。",
+   "sourceType": "practice-generated",
+   "answerVerified": true,
+   "conceptIds": [
+    "science-7-1-u05-s03-glucose-regulation"
+   ],
+   "sourcePage": 273,
+   "sourceNote": "血糖調節",
+   "preserveOptionOrder": false,
+   "optionCanonicalIndices": [
+    3,
+    0,
+    1,
+    2
+   ],
+   "reviewStatus": "assistant-reviewed"
+  },
+  {
+   "questionId": "261214081000027",
+   "revision": 1,
+   "lifecycle": "active",
+   "number": 8,
+   "q": "胰臟分泌胰液經導管進入小腸，屬＿＿分泌；胰島分泌胰島素進入血液，屬＿＿分泌。",
+   "o": [
+    "外；外",
+    "內；內",
+    "內；外",
+    "外；內"
+   ],
+   "a": 3,
+   "e": "胰液有導管屬外分泌，胰島素入血液屬內分泌。",
+   "sourceType": "practice-generated",
+   "answerVerified": true,
+   "conceptIds": [
+    "science-7-1-u05-s03-pancreas-dual"
+   ],
+   "sourcePage": 274,
+   "sourceNote": "雙重功能",
+   "preserveOptionOrder": false,
+   "optionCanonicalIndices": [
+    2,
+    3,
+    0,
+    1
+   ],
+   "reviewStatus": "assistant-reviewed"
+  },
+  {
+   "questionId": "261214081000028",
+   "revision": 1,
+   "lifecycle": "active",
+   "number": 9,
+   "q": "睪丸與卵巢除了分泌性激素，還分別製造＿＿與＿＿，具雙重功能。",
+   "o": [
+    "精子；卵",
+    "卵；精子",
+    "胰液；膽汁",
+    "激素；酵素"
+   ],
+   "a": 0,
+   "e": "睪丸製造精子、卵巢製造卵，同時分泌性激素。",
+   "sourceType": "practice-generated",
+   "answerVerified": true,
+   "conceptIds": [
+    "science-7-1-u05-s03-gonad-dual"
+   ],
+   "sourcePage": 274,
+   "sourceNote": "雙重功能",
+   "preserveOptionOrder": false,
+   "optionCanonicalIndices": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "reviewStatus": "assistant-reviewed"
+  },
+  {
+   "questionId": "261214081000029",
+   "revision": 1,
+   "lifecycle": "active",
+   "number": 10,
+   "q": "神經系統作用＿＿而短暫、範圍較小；內分泌系統作用＿＿而持久、範圍較廣。",
+   "o": [
+    "緩慢；快速",
+    "快速；緩慢",
+    "快速；快速",
+    "緩慢；緩慢"
+   ],
+   "a": 1,
+   "e": "神經快速短暫，內分泌緩慢持久。",
+   "sourceType": "practice-generated",
+   "answerVerified": true,
+   "conceptIds": [
+    "science-7-1-u05-s03-system-compare"
+   ],
+   "sourcePage": 271,
+   "sourceNote": "系統比較",
+   "preserveOptionOrder": false,
+   "optionCanonicalIndices": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "reviewStatus": "assistant-reviewed"
+  },
+  {
+   "questionId": "261214081000030",
+   "revision": 1,
+   "lifecycle": "active",
+   "number": 11,
+   "q": "昆蟲前胸腺分泌＿＿激素引起脫皮與變態；咽喉側腺分泌＿＿激素參與調節。",
+   "o": [
+    "胰島；升糖",
+    "青春；蛻皮",
+    "蛻皮；青春",
+    "生長；甲狀腺"
+   ],
+   "a": 2,
+   "e": "前胸腺分泌蛻皮激素，咽喉側腺分泌青春激素。",
+   "sourceType": "practice-generated",
+   "answerVerified": true,
+   "conceptIds": [
+    "science-7-1-u05-s03-insect-hormones"
+   ],
+   "sourcePage": 270,
+   "sourceNote": "昆蟲激素",
+   "preserveOptionOrder": false,
+   "optionCanonicalIndices": [
+    3,
+    0,
+    1,
+    2
+   ],
+   "reviewStatus": "assistant-reviewed"
+  },
+  {
+   "questionId": "261214081000031",
+   "revision": 1,
+   "lifecycle": "active",
+   "number": 12,
+   "q": "蠶吐絲結繭後變成蛾，是體內＿＿作用的結果。",
+   "o": [
+    "酵素消化",
+    "血液凝固",
+    "神經傳導",
+    "激素"
+   ],
+   "a": 3,
+   "e": "昆蟲變態由激素調節。",
+   "sourceType": "practice-generated",
+   "answerVerified": true,
+   "conceptIds": [
+    "science-7-1-u05-s03-silkworm-metamorphosis"
+   ],
+   "sourcePage": 270,
+   "sourceNote": "昆蟲激素",
+   "preserveOptionOrder": false,
+   "optionCanonicalIndices": [
+    2,
+    3,
+    0,
+    1
+   ],
+   "reviewStatus": "assistant-reviewed"
+  },
+  {
+   "questionId": "261214081000032",
+   "revision": 1,
+   "lifecycle": "active",
+   "number": 13,
+   "q": "依組成成分，雌性激素、雄性激素屬＿＿類激素；甲狀腺素屬＿＿類激素。",
+   "o": [
+    "類固醇；胺",
+    "胜肽；胺",
+    "類固醇；胜肽",
+    "胺；類固醇"
+   ],
+   "a": 0,
+   "e": "性激素是類固醇類，甲狀腺素是胺類。",
+   "sourceType": "practice-generated",
+   "answerVerified": true,
+   "conceptIds": [
+    "science-7-1-u05-s03-hormone-classes"
+   ],
+   "sourcePage": 271,
+   "sourceNote": "激素分類",
+   "preserveOptionOrder": false,
+   "optionCanonicalIndices": [
+    1,
+    2,
+    3,
+    0
+   ],
+   "reviewStatus": "assistant-reviewed"
+  },
+  {
+   "questionId": "261214081000033",
+   "revision": 1,
+   "lifecycle": "active",
+   "number": 14,
+   "q": "種類最多、由胺基酸單元組成的激素類別是＿＿類。",
+   "o": [
+    "胺",
+    "胜肽",
+    "脂質",
+    "類固醇"
+   ],
+   "a": 1,
+   "e": "胜肽類激素種類最多，大小不一。",
+   "sourceType": "practice-generated",
+   "answerVerified": true,
+   "conceptIds": [
+    "science-7-1-u05-s03-peptide-hormones"
+   ],
+   "sourcePage": 271,
+   "sourceNote": "激素分類",
+   "preserveOptionOrder": false,
+   "optionCanonicalIndices": [
+    1,
+    2,
+    3,
+    0
+   ],
+   "reviewStatus": "assistant-reviewed"
+  },
+  {
+   "questionId": "261214081000034",
+   "revision": 1,
+   "lifecycle": "active",
+   "number": 15,
+   "q": "腦垂腺前葉分泌生長激素與各種＿＿，後葉則儲存釋放催產素與＿＿。",
+   "o": [
+    "甲狀腺素；副甲狀腺素",
+    "腎上腺素；動情素",
+    "內分泌腺促進素；抗利尿激素",
+    "胰島素；升糖素"
+   ],
+   "a": 2,
+   "e": "前葉分泌促進素等，後葉釋放催產素與抗利尿激素（ADH）。",
+   "sourceType": "practice-generated",
+   "answerVerified": true,
+   "conceptIds": [
+    "science-7-1-u05-s03-pituitary-lobes"
+   ],
+   "sourcePage": 274,
+   "sourceNote": "腦垂腺",
+   "preserveOptionOrder": false,
+   "optionCanonicalIndices": [
+    2,
+    3,
+    0,
+    1
+   ],
+   "reviewStatus": "assistant-reviewed"
+  },
+  {
+   "questionId": "261214081000035",
+   "revision": 1,
+   "lifecycle": "active",
+   "number": 16,
+   "q": "腎上腺中央為＿＿、外圍為＿＿；腎上腺素產生於＿＿。",
+   "o": [
+    "髓質；皮質；皮質",
+    "皮質；髓質；髓質",
+    "皮質；髓質；皮質",
+    "髓質；皮質；髓質"
+   ],
+   "a": 3,
+   "e": "腎上腺中央髓質、外圍皮質，腎上腺素由髓質產生。",
+   "sourceType": "practice-generated",
+   "answerVerified": true,
+   "conceptIds": [
+    "science-7-1-u05-s03-adrenal-structure"
+   ],
+   "sourcePage": 274,
+   "sourceNote": "腎上腺",
+   "preserveOptionOrder": false,
+   "optionCanonicalIndices": [
+    2,
+    3,
+    0,
+    1
+   ],
+   "reviewStatus": "assistant-reviewed"
+  },
+  {
+   "questionId": "261214081000036",
+   "revision": 1,
+   "lifecycle": "active",
+   "number": 17,
+   "q": "男性第二性徵如喉頭突出、鬍鬚濃密、聲音低沉，與＿＿有關。",
+   "o": [
+    "雄性激素",
+    "黃體素",
+    "生長激素",
+    "動情素"
+   ],
+   "a": 0,
+   "e": "雄性激素造成男性第二性徵。",
+   "sourceType": "practice-generated",
+   "answerVerified": true,
+   "conceptIds": [
+    "science-7-1-u05-s03-male-traits"
+   ],
+   "sourcePage": 273,
+   "sourceNote": "性腺",
+   "preserveOptionOrder": false,
+   "optionCanonicalIndices": [
+    1,
+    2,
+    3,
+    0
+   ],
+   "reviewStatus": "assistant-reviewed"
+  },
+  {
+   "questionId": "261214081000037",
+   "revision": 1,
+   "lifecycle": "active",
+   "number": 18,
+   "q": "與受精卵著床、分泌乳汁有關的卵巢激素是＿＿。",
+   "o": [
+    "動情素",
+    "黃體素",
+    "雄性激素",
+    "催乳激素"
+   ],
+   "a": 1,
+   "e": "黃體素與受精卵著床、分泌乳汁有關。",
+   "sourceType": "practice-generated",
+   "answerVerified": true,
+   "conceptIds": [
+    "science-7-1-u05-s03-progesterone"
+   ],
+   "sourcePage": 273,
+   "sourceNote": "性腺",
+   "preserveOptionOrder": false,
+   "optionCanonicalIndices": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "reviewStatus": "assistant-reviewed"
+  },
+  {
+   "questionId": "261214081000038",
+   "revision": 1,
+   "lifecycle": "active",
+   "number": 19,
+   "q": "糖尿病初期症狀不明顯，血糖升高後可能出現口渴、尿多、＿＿、傷口不易癒合等症狀。",
+   "o": [
+    "肌肉抽搐",
+    "心跳減慢",
+    "易飢餓、體重減輕",
+    "體溫上升"
+   ],
+   "a": 2,
+   "e": "糖尿病症狀含口渴、尿多、疲勞、易飢餓、視力模糊、體重減輕。",
+   "sourceType": "practice-generated",
+   "answerVerified": true,
+   "conceptIds": [
+    "science-7-1-u05-s03-diabetes-symptoms"
+   ],
+   "sourcePage": 274,
+   "sourceNote": "糖尿病",
+   "preserveOptionOrder": false,
+   "optionCanonicalIndices": [
+    3,
+    0,
+    1,
+    2
+   ],
+   "reviewStatus": "assistant-reviewed"
+  },
+  {
+   "questionId": "261214081000039",
+   "revision": 1,
+   "lifecycle": "active",
+   "number": 20,
+   "q": "甲狀腺濾泡內充滿含＿＿的膠樣物質，是未釋放的甲狀腺素。",
+   "o": [
+    "鐵",
+    "鋅",
+    "鈣",
+    "碘"
+   ],
+   "a": 3,
+   "e": "濾泡膠樣物質含碘，是未釋放的甲狀腺素。",
+   "sourceType": "practice-generated",
+   "answerVerified": true,
+   "conceptIds": [
+    "science-7-1-u05-s03-thyroid-iodine"
+   ],
+   "sourcePage": 284,
+   "sourceNote": "甲狀腺素養",
+   "preserveOptionOrder": false,
+   "optionCanonicalIndices": [
+    2,
+    3,
+    0,
+    1
+   ],
+   "reviewStatus": "assistant-reviewed"
+  }
+ ]
+}

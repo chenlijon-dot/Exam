@@ -256,7 +256,7 @@
       sections: [
         { key: 'science-7-1-5-1', code: '5-1', title: '刺激與反應', enabled: true, desc: '自編簡易20題、中等20題、困難30題；刺激、受器、動器、感覺疲勞與後像，附詳解及錯題追蹤' },
         { key: 'science-7-1-5-2', code: '5-2', title: '神經系統', enabled: true, desc: '自編簡易20題、中等20題、困難30題；神經元、中樞與周圍神經、傳導路徑、反射與反應時間，附詳解及錯題追蹤' },
-        { key: 'science-7-1-5-3', code: '5-3', title: '內分泌系統', enabled: false },
+        { key: 'science-7-1-5-3', code: '5-3', title: '內分泌系統', enabled: true, desc: '自編簡易20題、中等20題、困難30題；激素與各內分泌腺、血糖調節、甲狀腺負回饋，附詳解及錯題追蹤' },
         { key: 'science-7-1-5-4', code: '5-4', title: '行為與感應', enabled: false },
         { key: 'science-7-1-core-5', code: '核心素養', title: '動物印痕', enabled: false, type: 'literacy' }
       ]
