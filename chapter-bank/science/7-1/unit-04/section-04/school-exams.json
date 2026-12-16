@@ -1,0 +1,399 @@
+{
+  "schemaVersion": 3,
+  "exam": {
+    "title": "4-4 人體的循環系統｜各校題庫",
+    "difficulty": "science-7-1-u04-s04-school",
+    "sourceType": "school-exam",
+    "subject": "science",
+    "subjectLabel": "自然",
+    "semester": "7-1",
+    "semesterLabel": "七年級上學期",
+    "unitGroup": "unit-04",
+    "unitGroupLabel": "單元 4 生物體內的運輸作用",
+    "section": "section-04",
+    "unit": "4-4 人體的循環系統",
+    "difficultyLabel": "各校題庫",
+    "scoreMode": "percent",
+    "preserveOptionOrder": true,
+    "analysisEligible": true,
+    "lifecycle": "active",
+    "status": "ready",
+    "questionCount": 9,
+    "answerableQuestionCount": 9,
+    "classifiedQuestionCount": 9,
+    "pendingImageQuestionNumbers": [],
+    "sourceNote": "依設計只收錄學生在 4-4 精選25題紙本作答中答錯的 9 題，供錯誤回溯重練；來源為右昌、大灣、大有、板橋、大業、文昌第二次段考原題，答案均經官方答案卷核對。每題 wrongRecord 記錄原作答選項。",
+    "answerAuthority": "各校官方答案卷"
+  },
+  "questions": [
+    {
+      "questionId": "261216201700001",
+      "revision": 1,
+      "lifecycle": "active",
+      "number": 1,
+      "school": "高雄市右昌國中",
+      "schoolYear": "114",
+      "year": "114",
+      "semester": "第一學期",
+      "examName": "七年級第二次段考",
+      "originalQuestionNumber": "29",
+      "sourceFile": "114-高雄市右昌國中第一學期七年級第二次段考自然科評量試題.pdf",
+      "sourceType": "school-exam",
+      "answerVerified": true,
+      "conceptIds": [
+        "science-7-1-u04-s04-lymph-return-vein"
+      ],
+      "q": "有關淋巴循環系統的敘述，下列何者錯誤？",
+      "o": [
+        "血漿滲出微血管形成組織液，進入淋巴管後稱為淋巴",
+        "淋巴最後由淋巴管送回動脈，重新回到血液循環",
+        "淋巴結內有白血球能清除病原體",
+        "膨大的淋巴結具有過濾淋巴的功能"
+      ],
+      "a": 1,
+      "e": "官方答案 B。淋巴最後注入靜脈回到血液循環，不會送回動脈；膨大的淋巴結具有過濾淋巴的功能。學生原選 D，錯在淋巴回流方向。",
+      "wrongRecord": {
+        "selectedFrom": "4-4 精選25題紙本作答（2026-12-16）",
+        "selectedQuestionNumber": 4,
+        "studentSelectedLetter": "D",
+        "correctLetter": "B"
+      },
+      "preserveOptionOrder": true,
+      "optionCanonicalIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "reviewStatus": "official-answer-verified"
+    },
+    {
+      "questionId": "261216201700002",
+      "revision": 1,
+      "lifecycle": "active",
+      "number": 2,
+      "school": "高雄市大灣國中",
+      "schoolYear": "114",
+      "year": "114",
+      "semester": "第一學期",
+      "examName": "七年級第二次段考",
+      "originalQuestionNumber": "31",
+      "sourceFile": "114-高雄市大灣國中第一學期七年級第二次段考自然科評量試題.pdf",
+      "sourceType": "school-exam",
+      "answerVerified": true,
+      "conceptIds": [
+        "science-7-1-u04-s04-venous-return-atrium"
+      ],
+      "q": "※下圖為人體心臟示意圖，根據此圖回答第29~31題：\n腦細胞的代謝廢物進入血液循環後，會最先到達心臟的哪一腔室？",
+      "o": [
+        "甲",
+        "乙",
+        "丙",
+        "丁"
+      ],
+      "a": 3,
+      "e": "官方答案 D。腦部靜脈血回流心臟，最先進入接收回流血的心房；心室是送出血的腔室。學生原選 A。",
+      "wrongRecord": {
+        "selectedFrom": "4-4 精選25題紙本作答（2026-12-16）",
+        "selectedQuestionNumber": 6,
+        "studentSelectedLetter": "A",
+        "correctLetter": "D"
+      },
+      "preserveOptionOrder": true,
+      "optionCanonicalIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "reviewStatus": "official-answer-verified"
+    },
+    {
+      "questionId": "261216201700003",
+      "revision": 1,
+      "lifecycle": "active",
+      "number": 3,
+      "school": "桃園市大有國中",
+      "schoolYear": "114",
+      "year": "114",
+      "semester": "第一學期",
+      "examName": "七年級第二次段考",
+      "originalQuestionNumber": "36",
+      "sourceFile": "114-桃園市大有國中第一學期七年級第二次段考自然科評量試題.pdf",
+      "sourceType": "school-exam",
+      "answerVerified": true,
+      "conceptIds": [
+        "science-7-1-u04-s04-systemic-pulmonary-simultaneous"
+      ],
+      "q": "人體心血管循環途徑中，體循環與肺循環兩者如何進行？",
+      "o": [
+        "先進行肺循環再進行體循環",
+        "先進行體循環再進行肺循環",
+        "體循環與肺循環兩者會同時進行",
+        "體循環與肺循環兩者為獨立各自進行循環。"
+      ],
+      "a": 2,
+      "e": "官方答案 C。體循環與肺循環同時進行，左心送體循環、右心送肺循環，同一個心跳一起出發。學生原選 A，以為有先後。",
+      "wrongRecord": {
+        "selectedFrom": "4-4 精選25題紙本作答（2026-12-16）",
+        "selectedQuestionNumber": 10,
+        "studentSelectedLetter": "A",
+        "correctLetter": "C"
+      },
+      "preserveOptionOrder": true,
+      "optionCanonicalIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "reviewStatus": "official-answer-verified"
+    },
+    {
+      "questionId": "261216201700004",
+      "revision": 1,
+      "lifecycle": "active",
+      "number": 4,
+      "school": "新北市板橋國中",
+      "schoolYear": "113",
+      "year": "113",
+      "semester": "第一學期",
+      "examName": "七年級第二次段考",
+      "originalQuestionNumber": "38",
+      "sourceFile": "113-新北市板橋國中第一學期七年級第二次段考自然科評量試題.pdf",
+      "sourceType": "school-exam",
+      "answerVerified": true,
+      "conceptIds": [
+        "science-7-1-u04-s04-circulation-function-transport"
+      ],
+      "q": "循環系統的主要功能是?",
+      "o": [
+        "運輸物質",
+        "獲得養分",
+        "促進生長",
+        "促進代謝"
+      ],
+      "a": 0,
+      "e": "官方答案 A。循環系統主要功能是運輸物質；獲得養分是消化系統的工作。學生原選 B。",
+      "wrongRecord": {
+        "selectedFrom": "4-4 精選25題紙本作答（2026-12-16）",
+        "selectedQuestionNumber": 15,
+        "studentSelectedLetter": "B",
+        "correctLetter": "A"
+      },
+      "preserveOptionOrder": true,
+      "optionCanonicalIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "reviewStatus": "official-answer-verified"
+    },
+    {
+      "questionId": "261216201700005",
+      "revision": 1,
+      "lifecycle": "active",
+      "number": 5,
+      "school": "新北市板橋國中",
+      "schoolYear": "113",
+      "year": "113",
+      "semester": "第一學期",
+      "examName": "七年級第二次段考",
+      "originalQuestionNumber": "39",
+      "sourceFile": "113-新北市板橋國中第一學期七年級第二次段考自然科評量試題.pdf",
+      "sourceType": "school-exam",
+      "answerVerified": true,
+      "conceptIds": [
+        "science-7-1-u04-s04-systemic-pulmonary-simultaneous"
+      ],
+      "q": "關於「體循環」和「肺循環」，下列敘述何者錯誤?",
+      "o": [
+        "兩者是同時進行的",
+        "兩者一定都會經過心臟",
+        "體循環比肺循環經過更多的器官",
+        "兩者的路徑長度大致相同"
+      ],
+      "a": 3,
+      "e": "官方答案 D。體循環與肺循環同時進行是正確敘述；兩者路徑長度大致相同才是錯誤，體循環路徑遠較長。學生原選 A。",
+      "wrongRecord": {
+        "selectedFrom": "4-4 精選25題紙本作答（2026-12-16）",
+        "selectedQuestionNumber": 16,
+        "studentSelectedLetter": "A",
+        "correctLetter": "D"
+      },
+      "preserveOptionOrder": true,
+      "optionCanonicalIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "reviewStatus": "official-answer-verified"
+    },
+    {
+      "questionId": "261216201700006",
+      "revision": 1,
+      "lifecycle": "active",
+      "number": 6,
+      "school": "台中市大業國中",
+      "schoolYear": "113",
+      "year": "113",
+      "semester": "第一學期",
+      "examName": "七年級第二次段考",
+      "originalQuestionNumber": "10",
+      "sourceFile": "113-台中市大業國中第一學期七年級第二次段考自然科評量試題.pdf",
+      "sourceType": "school-exam",
+      "answerVerified": true,
+      "conceptIds": [
+        "science-7-1-u04-s04-lymph-homeostasis"
+      ],
+      "q": "有關淋巴循環的敘述，下列何者正確？",
+      "o": [
+        "病菌入侵時，可能引發淋巴管腫大增進免疫效果",
+        "淋巴回收組織液後，透過動脈重新進入血液循環",
+        "透過淋巴循環維持血液成分穩定",
+        "滲入淋巴管內的物質稱為血漿"
+      ],
+      "a": 2,
+      "e": "官方答案 C。淋巴循環回收組織液、維持血液成分穩定；病菌入侵時腫大的是淋巴結不是淋巴管。學生原選 A。",
+      "wrongRecord": {
+        "selectedFrom": "4-4 精選25題紙本作答（2026-12-16）",
+        "selectedQuestionNumber": 20,
+        "studentSelectedLetter": "A",
+        "correctLetter": "C"
+      },
+      "preserveOptionOrder": true,
+      "optionCanonicalIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "reviewStatus": "official-answer-verified"
+    },
+    {
+      "questionId": "261216201700007",
+      "revision": 1,
+      "lifecycle": "active",
+      "number": 7,
+      "school": "台中市大業國中",
+      "schoolYear": "113",
+      "year": "113",
+      "semester": "第一學期",
+      "examName": "七年級第二次段考",
+      "originalQuestionNumber": "30",
+      "sourceFile": "113-台中市大業國中第一學期七年級第二次段考自然科評量試題.pdf",
+      "sourceType": "school-exam",
+      "answerVerified": true,
+      "conceptIds": [
+        "science-7-1-u04-s04-specific-defense-lymphocyte"
+      ],
+      "q": "專一性防禦是人體的防線，請從以下敘述中，選出正確選項。",
+      "o": [
+        "透過血小板的凝血作用阻擋病原體入侵",
+        "在此階段傷口會出現紅、熱、腫、痛的反應",
+        "透過淋巴球的記憶性，提升反應速度",
+        "透過白血球吞噬病原體，修復受感染的細胞"
+      ],
+      "a": 2,
+      "e": "官方答案 C。專一性防禦靠淋巴球產生抗體且有記憶性；白血球吞噬與發炎屬第二道非專一性防線。學生原選 D。",
+      "wrongRecord": {
+        "selectedFrom": "4-4 精選25題紙本作答（2026-12-16）",
+        "selectedQuestionNumber": 21,
+        "studentSelectedLetter": "D",
+        "correctLetter": "C"
+      },
+      "preserveOptionOrder": true,
+      "optionCanonicalIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "reviewStatus": "official-answer-verified"
+    },
+    {
+      "questionId": "261216201700008",
+      "revision": 1,
+      "lifecycle": "active",
+      "number": 8,
+      "school": "桃園市文昌國中",
+      "schoolYear": "112",
+      "year": "112",
+      "semester": "第一學期",
+      "examName": "七年級第二次段考",
+      "originalQuestionNumber": "35",
+      "sourceFile": "112-桃園市文昌國中第一學期七年級第二次段考自然科評量試題.pdf",
+      "sourceType": "school-exam",
+      "answerVerified": true,
+      "conceptIds": [
+        "science-7-1-u04-s04-pulse-equals-heartbeat"
+      ],
+      "q": "【題組六】探測人體的心音與脈搏：表列運動前脈搏a、心搏b，運動後脈搏c、心搏d，測量時間皆為一分鐘；手腕圖甲乙為手背側兩點、丙丁為手掌側兩點。\n在同一個時間下，同一個人所測得的心搏與脈搏次數的關係，下列敘述何者正確？",
+      "o": [
+        "當人在平靜時，心搏次數是脈搏次數的一半",
+        "當人在運動時，心搏次數是脈搏次數的兩倍",
+        "不管在做什麼事情，心搏與脈搏次數皆相等",
+        "心搏次數與脈搏次數之間沒有相關性"
+      ],
+      "a": 2,
+      "e": "官方答案 C。心臟跳一下動脈壁搏動一下，同一時間心搏次數與脈搏次數相等。學生原選 B。",
+      "wrongRecord": {
+        "selectedFrom": "4-4 精選25題紙本作答（2026-12-16）",
+        "selectedQuestionNumber": 23,
+        "studentSelectedLetter": "B",
+        "correctLetter": "C"
+      },
+      "preserveOptionOrder": true,
+      "optionCanonicalIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "reviewStatus": "official-answer-verified"
+    },
+    {
+      "questionId": "261216201700009",
+      "revision": 1,
+      "lifecycle": "active",
+      "number": 9,
+      "school": "桃園市文昌國中",
+      "schoolYear": "112",
+      "year": "112",
+      "semester": "第一學期",
+      "examName": "七年級第二次段考",
+      "originalQuestionNumber": "39",
+      "sourceFile": "112-桃園市文昌國中第一學期七年級第二次段考自然科評量試題.pdf",
+      "sourceType": "school-exam",
+      "answerVerified": true,
+      "conceptIds": [
+        "science-7-1-u04-s04-alveolar-gas-exchange"
+      ],
+      "q": "【題組七】漫畫家清水茜用擬人方式描繪了細胞在人體內工作的樣子，將科學知識包裝成生動故事。故事中的主角是一直在迷路的紅血球(右)，與白血球(中)和血小板(左)間的互動。\n當紅血球走到肺部微血管的時候，她應該會看到什麼現象？",
+      "o": [
+        "氧氣交給肺泡",
+        "從肺泡那拿走二氧化碳",
+        "從肺泡那拿走養分",
+        "從肺泡那拿走廢物"
+      ],
+      "a": 3,
+      "e": "官方答案 D。紅血球在肺部微血管把二氧化碳交給肺泡、從肺泡拿走氧氣；官方選項敘述不嚴謹，D 為相對最接近者。學生原選 C。",
+      "wrongRecord": {
+        "selectedFrom": "4-4 精選25題紙本作答（2026-12-16）",
+        "selectedQuestionNumber": 25,
+        "studentSelectedLetter": "C",
+        "correctLetter": "D"
+      },
+      "preserveOptionOrder": true,
+      "optionCanonicalIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "reviewStatus": "official-answer-verified"
+    }
+  ]
+}

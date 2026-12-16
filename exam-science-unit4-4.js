@@ -5,7 +5,8 @@
   const LEVELS = {
     easy: { label:'簡易', icon:'🌱', count:20, desc:'體循環、肺循環、淋巴系統與免疫防線基礎。' },
     medium: { label:'中等', icon:'🌿', count:30, desc:'挖空四選一，涵蓋循環路徑、淋巴、吞噬與免疫名詞。' },
-    hard: { label:'困難', icon:'🌳', count:50, desc:'循環路徑、淋巴回流、發炎機制、抗體與免疫記憶推理。' }
+    hard: { label:'困難', icon:'🌳', count:50, desc:'循環路徑、淋巴回流、發炎機制、抗體與免疫記憶推理。' },
+    school: { label:'各校題庫', icon:'🏫', count:9, file:'school-exams', desc:'只收錄紙本作答答錯的各校真實段考題，供錯誤回溯重練。' }
   };
   const $ = (selector) => document.querySelector(selector);
   let savedView = null;
@@ -41,7 +42,7 @@
     showCatalog();
   }
   async function fetchBank(level) {
-    const response = await fetch(ROOT + '/' + level + '.json', {cache:'no-store'});
+    const response = await fetch(ROOT + '/' + (LEVELS[level].file || level) + '.json', {cache:'no-store'});
     if (!response.ok) throw new Error('HTTP ' + response.status);
     const data = await response.json();
     if (!Array.isArray(data.questions)) throw new Error('題庫格式錯誤');
@@ -74,7 +75,7 @@
       difficultyLabel:config.label,
       scoreMode:'percent',
       analysisEligible:true,
-      preserveOptionOrder:false,
+      preserveOptionOrder:level === 'school',
       backLabel:'返回 4-4 題庫',
       onBack:renderMenu
     };
@@ -138,7 +139,6 @@
       '<h2 class="catalog-title">4-4　人體的循環系統</h2>' +
       '<p class="catalog-sub">簡易 20 題、中等 30 題（挖空選擇題）、困難 50 題；百分比計分，保留錯題歷程。</p>' +
       '<div class="catalog-grid">' + options +
-      '<button class="catalog-card" disabled><span class="top"><strong>🏫 各校題庫</strong><span class="catalog-badge soon">待建立</span></span><span class="desc">4-4 真實段考題後續獨立匯入。</span></button>' +
       '<button class="catalog-card" disabled><span class="top"><strong>📘 自修題庫</strong><span class="catalog-badge soon">待建立</span></span><span class="desc">參考書原題獨立保存。</span></button></div>';
     $('#backScienceUnit4Btn')?.addEventListener('click', restoreUnitView);
     Object.keys(LEVELS).forEach(level => {
