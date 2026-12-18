@@ -95,8 +95,18 @@
     {
       key: 'english-7-1-lesson-05', code: 'Lesson 5', title: 'What Are You Doing?', page: 71,
       type: 'lesson', referenceReady: false, bankMenuReady: false,
+      selfStudyReady: true, selfStudyQuestionCount: 77,
+      selfStudyPath: 'chapter-bank/english/7-1/lesson-05/self-study.json',
+      selfStudyGroups: [
+        { key: 'vocabulary', icon: '🔤', label: '字彙加油站', count: 11, desc: '中翻英 6 題＋字彙選擇 5 題（自修 p.196–197）。' },
+        { key: 'dialogue', icon: '💬', label: '對話加油站', count: 5, desc: '綜合測驗 5 題（自修 p.201）。' },
+        { key: 'reading', icon: '📖', label: '閱讀加油站', count: 5, desc: '綜合測驗 5 題（自修 p.204）。' },
+        { key: 'grammar', icon: '✏️', label: '文法加油站', count: 13, desc: '語法測驗 8 題＋依提示作答 5 題（自修 p.208–209）。' },
+        { key: 'exam', icon: '📝', label: '自我挑戰｜段考篇', count: 43, desc: '文意字彙、語法、完成句子、依提示、翻譯、克漏字、閱讀（自修 p.214–218）。' },
+        { key: 'all', icon: '📘', label: '全部自修原題', count: 77, desc: '加油站＋段考篇一次做完；聽力題（Track 38–41）跳過未收錄。' }
+      ],
       detail: '你那裡現在幾點？｜我的白天是你的黑夜', readingSkill: 'Using Context Clues 上下文線索',
-      desc: '時間、星期、視訊交流；現在進行式、What time / day 問答。'
+      desc: '時間、星期、視訊交流；現在進行式、What time / day 問答；自修原題 77 題已建立。'
     },
     {
       key: 'english-7-1-lesson-06', code: 'Lesson 6', title: 'Are There Any Shelves Outside the Door?', page: 85,
@@ -683,6 +693,7 @@
 
   function englishBadge(lesson) {
     if (lesson.bankMenuReady) return '<span class="catalog-badge reference">題庫架構已建</span>';
+    if (lesson.selfStudyReady) return `<span class="catalog-badge school">自修題庫 ${lesson.selfStudyQuestionCount || ''} 題</span>`;
     if (lesson.referenceReady) return '<span class="catalog-badge reference">教材已收錄</span>';
     return '<span class="catalog-badge soon">目錄已確認</span>';
   }
@@ -736,6 +747,11 @@
           <span class="top"><strong>🏫 真實考題</strong><span class="catalog-badge school">24 題</span></span>
           <span class="desc">高雄楷模書院提供｜適康版 Get Ready 第一份練習卷；保留原題號、原選項與手寫題型。</span>
         </button>` : ''}
+        ${lesson.selfStudyReady && lesson.selfStudyPath ? `
+        <button class="catalog-card chapter-card" id="englishSelfStudyBtn">
+          <span class="top"><strong>📘 自修題庫</strong><span class="catalog-badge school">${lesson.selfStudyQuestionCount || ''} 題</span></span>
+          <span class="desc">自修原題：加油站＋自我挑戰段考篇；保留原題號與原選項順序，答案依原書 Answers 核對。需要聽音檔的題目跳過未收錄。</span>
+        </button>` : ''}
       </div>`;
     $('#backEnglish71LessonsBtn')?.addEventListener('click', showEnglish71Lessons);
     if (lesson.referenceReady && lesson.referencePath) {
@@ -748,6 +764,9 @@
       $('#englishSchoolExamBtn')?.addEventListener('click', event => {
         openEnglishSchoolExam(lessonKey, event.currentTarget);
       });
+    }
+    if (lesson.selfStudyReady && lesson.selfStudyPath) {
+      $('#englishSelfStudyBtn')?.addEventListener('click', () => showEnglishSelfStudyBanks(lessonKey));
     }
   }
 
@@ -885,6 +904,86 @@
     } catch (error) {
       console.error('[english-lesson-bank] load failed', error);
       alert(`題庫載入失敗：${error.message}`);
+      button.disabled = false;
+      button.innerHTML = oldHtml;
+    }
+  }
+
+  function showEnglishSelfStudyBanks(lessonKey) {
+    const lesson = ENGLISH_7_1_LESSONS.find(item => item.key === lessonKey);
+    if (!lesson?.selfStudyPath || !Array.isArray(lesson.selfStudyGroups)) return;
+
+    setHeader(`${lesson.code}｜自修題庫`, lesson.title);
+    document.title = `${lesson.code} 自修題庫｜英文第一冊`;
+
+    $('#catalogContent').innerHTML = `
+      <button class="catalog-back" id="backEnglishLessonBtn">← 返回 ${lesson.code}</button>
+      <div class="catalog-path">英文　›　七年級上學期（一上）　›　第一冊　›　${lesson.code}　›　自修題庫</div>
+      <h2 class="catalog-title">${lesson.code}　${lesson.title}｜自修原題</h2>
+      <p class="catalog-sub">自修加油站與自我挑戰段考篇原題，保留原題號與原選項順序；答案依原書 Answers 核對。需要聽音檔的題目（發音加油站 Track 38、聽力篇 Track 39–41）跳過未收錄。</p>
+      <div class="catalog-grid">
+        ${lesson.selfStudyGroups.map(group => `
+          <button class="catalog-card" data-english-self-study-group="${group.key}">
+            <span class="top"><span class="icon">${group.icon}</span><strong>${group.label}</strong><span class="catalog-badge school">${group.count} 題</span></span>
+            <span class="desc">${group.desc}</span>
+          </button>`).join('')}
+      </div>`;
+
+    $('#backEnglishLessonBtn')?.addEventListener('click', () => showEnglish71Lesson(lessonKey));
+    lesson.selfStudyGroups.forEach(group => {
+      $(`[data-english-self-study-group="${group.key}"]`)?.addEventListener('click', event => {
+        openEnglishSelfStudyBank(lessonKey, group.key, event.currentTarget);
+      });
+    });
+  }
+
+  async function openEnglishSelfStudyBank(lessonKey, groupKey, button) {
+    const lesson = ENGLISH_7_1_LESSONS.find(item => item.key === lessonKey);
+    const group = lesson?.selfStudyGroups?.find(item => item.key === groupKey);
+    if (!lesson?.selfStudyPath || !group || !button) return;
+
+    const oldHtml = button.innerHTML;
+    button.disabled = true;
+    button.innerHTML = '<span class="top"><span class="icon">⏳</span><strong>準備題目…</strong></span><span class="desc">正在載入自修原題</span>';
+
+    try {
+      const response = await fetch(lesson.selfStudyPath, { cache:'no-store' });
+      if (!response.ok) throw new Error(`HTTP ${response.status}`);
+      const data = await response.json();
+      const all = Array.isArray(data.questions) ? data.questions : [];
+      const selected = (groupKey === 'all' ? all : all.filter(q => q.bankGroup === groupKey))
+        .map((question, index) => ({ ...question, number: index + 1, subject: 'english' }));
+      if (selected.length !== group.count) throw new Error(`題數異常：${selected.length}/${group.count}`);
+      if (typeof banks === 'undefined' || typeof window.startExam !== 'function') throw new Error('題庫引擎尚未就緒');
+
+      const exam = data.exam || {};
+      const key = `${lessonKey}-self-study-${groupKey}`;
+      banks[key] = selected;
+      window.examContexts = window.examContexts || {};
+      window.examContexts[key] = {
+        ...exam,
+        key,
+        difficulty: key,
+        title: `${lesson.code}｜${group.label}｜自修原題`,
+        subtitle: `${group.count} 題｜${group.desc}`,
+        subject: 'english',
+        subjectLabel: '英文',
+        semester: '7-1',
+        semesterLabel: '七年級上學期',
+        unit: lesson.code,
+        examType: 'english-self-study',
+        sourceType: 'supplemental-workbook',
+        scoreMode: 'percent',
+        preserveOptionOrder: true,
+        analysisEligible: true,
+        backLabel: `返回 ${lesson.code} 自修題庫`,
+        onBack: () => showEnglishSelfStudyBanks(lessonKey)
+      };
+
+      window.startExam(key);
+    } catch (error) {
+      console.error('[english-self-study] load failed', error);
+      alert(`自修題庫載入失敗：${error.message}`);
       button.disabled = false;
       button.innerHTML = oldHtml;
     }
