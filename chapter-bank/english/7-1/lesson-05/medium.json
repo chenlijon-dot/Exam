@@ -1,0 +1,621 @@
+{
+  "schemaVersion": 1,
+  "exam": {
+    "key": "english-7-1-lesson-05-medium",
+    "examType": "english-school-lesson-practice",
+    "examTypeLabel": "英文七上 Lesson 5",
+    "subject": "english",
+    "subjectLabel": "英文",
+    "title": "Lesson 5｜What Are You Doing?｜中等",
+    "subtitle": "30 題｜字彙、文法、情境與閱讀",
+    "unit": "英文七上｜Lesson 5",
+    "difficulty": "english-7-1-lesson-05-medium",
+    "difficultyLabel": "中等",
+    "scoreMode": "percent",
+    "preserveOptionOrder": false,
+    "analysisEligible": true,
+    "sourceNote": "依國中英文自修七年級上學期第五課 p.189–220（字彙、對話、閱讀、文法、發音、English Club、On Target）自編；非官方試題，自修原題另見自修題庫。"
+  },
+  "questions": [
+    {
+      "questionId": "26121908070101",
+      "revision": 1,
+      "number": 1,
+      "q": "Let's join the English _____. It's fun.",
+      "o": [
+        "club",
+        "dinner",
+        "noon",
+        "sun"
+      ],
+      "a": 0,
+      "fixedOptions": false,
+      "conceptIds": [
+        "english-7-1-l5-vocabulary"
+      ],
+      "e": "join a club 參加社團。",
+      "sourceType": "practice-generated",
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "26121908070102",
+      "revision": 1,
+      "number": 2,
+      "q": "Can I join you _____ lunch?",
+      "o": [
+        "for",
+        "on",
+        "with",
+        "at"
+      ],
+      "a": 0,
+      "fixedOptions": false,
+      "conceptIds": [
+        "english-7-1-l5-vocabulary"
+      ],
+      "e": "join＋人＋for＋名詞：與某人一起吃午餐。",
+      "sourceType": "practice-generated",
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "26121908070103",
+      "revision": 1,
+      "number": 3,
+      "q": "There is a _____ of kids in the park.",
+      "o": [
+        "life",
+        "city",
+        "group",
+        "chat"
+      ],
+      "a": 2,
+      "fixedOptions": false,
+      "conceptIds": [
+        "english-7-1-l5-vocabulary"
+      ],
+      "e": "a group of... 一群……。",
+      "sourceType": "practice-generated",
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "26121908070104",
+      "revision": 1,
+      "number": 4,
+      "q": "Let's _____ about your history report.",
+      "o": [
+        "rise",
+        "say",
+        "chat",
+        "join"
+      ],
+      "a": 2,
+      "fixedOptions": false,
+      "conceptIds": [
+        "english-7-1-l5-vocabulary"
+      ],
+      "e": "chat about... 談論……。",
+      "sourceType": "practice-generated",
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "26121908070105",
+      "revision": 1,
+      "number": 5,
+      "q": "What's the meeting _____? — It's about our school life.",
+      "o": [
+        "for",
+        "with",
+        "about",
+        "at"
+      ],
+      "a": 2,
+      "fixedOptions": false,
+      "conceptIds": [
+        "english-7-1-l5-vocabulary"
+      ],
+      "e": "What's the meeting about? 問會議主題。",
+      "sourceType": "practice-generated",
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "26121908070106",
+      "revision": 1,
+      "number": 6,
+      "q": "Gina is preparing _____ her test tomorrow.",
+      "o": [
+        "for",
+        "at",
+        "with",
+        "to"
+      ],
+      "a": 0,
+      "fixedOptions": false,
+      "conceptIds": [
+        "english-7-1-l5-vocabulary"
+      ],
+      "e": "prepare for＋名詞：準備某事。",
+      "sourceType": "practice-generated",
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "26121908070107",
+      "revision": 1,
+      "number": 7,
+      "q": "_____ is having a good time at the party.",
+      "o": [
+        "All student",
+        "They",
+        "Everyone",
+        "Everyones"
+      ],
+      "a": 2,
+      "fixedOptions": false,
+      "conceptIds": [
+        "english-7-1-l5-vocabulary"
+      ],
+      "e": "everyone 視為單數，動詞用 is。",
+      "sourceType": "practice-generated",
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "26121908070108",
+      "revision": 1,
+      "number": 8,
+      "q": "Taipei is a big _____.",
+      "o": [
+        "group",
+        "city",
+        "cities",
+        "life"
+      ],
+      "a": 1,
+      "fixedOptions": false,
+      "conceptIds": [
+        "english-7-1-l5-vocabulary"
+      ],
+      "e": "city 城市，單數形。",
+      "sourceType": "practice-generated",
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "26121908070109",
+      "revision": 1,
+      "number": 9,
+      "q": "Anna and her sisters _____ on the bed now.",
+      "o": [
+        "is sitting",
+        "are sitting",
+        "am sitting",
+        "are siting"
+      ],
+      "a": 1,
+      "fixedOptions": false,
+      "conceptIds": [
+        "english-7-1-l5-present-continuous"
+      ],
+      "e": "複數主詞用 are；sit 重複字尾 t 再加 -ing。",
+      "sourceType": "practice-generated",
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "26121908070110",
+      "revision": 1,
+      "number": 10,
+      "q": "John is _____ the door.",
+      "o": [
+        "closing",
+        "closes",
+        "close",
+        "closeing"
+      ],
+      "a": 0,
+      "fixedOptions": false,
+      "conceptIds": [
+        "english-7-1-l5-present-continuous"
+      ],
+      "e": "close 去字尾 e 再加 -ing。",
+      "sourceType": "practice-generated",
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "26121908070111",
+      "revision": 1,
+      "number": 11,
+      "q": "Eric is not _____ dinner now.",
+      "o": [
+        "eating",
+        "eated",
+        "eat",
+        "eats"
+      ],
+      "a": 0,
+      "fixedOptions": false,
+      "conceptIds": [
+        "english-7-1-l5-present-continuous"
+      ],
+      "e": "現在進行式否定：be＋not＋V-ing。",
+      "sourceType": "practice-generated",
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "26121908070112",
+      "revision": 1,
+      "number": 12,
+      "q": "A: Are you sleeping? B: No, _____.",
+      "o": [
+        "I don't",
+        "I'm not",
+        "I amn't",
+        "you aren't"
+      ],
+      "a": 1,
+      "fixedOptions": false,
+      "conceptIds": [
+        "english-7-1-l5-present-continuous"
+      ],
+      "e": "第一人稱否定簡答：No, I'm not.（am not 無縮寫）",
+      "sourceType": "practice-generated",
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "26121908070113",
+      "revision": 1,
+      "number": 13,
+      "q": "A: Is he writing? B: Yes, _____.",
+      "o": [
+        "he's",
+        "he is",
+        "he does",
+        "he writing"
+      ],
+      "a": 1,
+      "fixedOptions": false,
+      "conceptIds": [
+        "english-7-1-l5-present-continuous"
+      ],
+      "e": "肯定簡答的主詞＋be 動詞不可縮寫。",
+      "sourceType": "practice-generated",
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "26121908070114",
+      "revision": 1,
+      "number": 14,
+      "q": "What _____ she doing now? — She is reading a newspaper.",
+      "o": [
+        "is",
+        "do",
+        "does",
+        "are"
+      ],
+      "a": 0,
+      "fixedOptions": false,
+      "conceptIds": [
+        "english-7-1-l5-present-continuous"
+      ],
+      "e": "What is she doing now? 她現在正在做什麼？",
+      "sourceType": "practice-generated",
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "26121908070115",
+      "revision": 1,
+      "number": 15,
+      "q": "We are drawing pictures _____.",
+      "o": [
+        "tomorrow",
+        "last night",
+        "now",
+        "yesterday"
+      ],
+      "a": 2,
+      "fixedOptions": false,
+      "conceptIds": [
+        "english-7-1-l5-present-continuous"
+      ],
+      "e": "現在進行式搭配 now。",
+      "sourceType": "practice-generated",
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "26121908070116",
+      "revision": 1,
+      "number": 16,
+      "q": "Choose the correct sentence.",
+      "o": [
+        "They be cooking.",
+        "They is cooking.",
+        "They are cooking.",
+        "They cooking are."
+      ],
+      "a": 2,
+      "fixedOptions": false,
+      "conceptIds": [
+        "english-7-1-l5-present-continuous"
+      ],
+      "e": "They 用 are＋V-ing。",
+      "sourceType": "practice-generated",
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "26121908070117",
+      "revision": 1,
+      "number": 17,
+      "q": "Mary _____ to her teacher now.",
+      "o": [
+        "talk",
+        "talks",
+        "is talking",
+        "are talking"
+      ],
+      "a": 2,
+      "fixedOptions": false,
+      "conceptIds": [
+        "english-7-1-l5-present-continuous"
+      ],
+      "e": "Mary 單數，is talking。",
+      "sourceType": "practice-generated",
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "26121908070118",
+      "revision": 1,
+      "number": 18,
+      "q": "_____ they playing with a ball? — No, they aren't.",
+      "o": [
+        "Are",
+        "Am",
+        "Do",
+        "Is"
+      ],
+      "a": 0,
+      "fixedOptions": false,
+      "conceptIds": [
+        "english-7-1-l5-present-continuous"
+      ],
+      "e": "主詞 they 的問句用 Are。",
+      "sourceType": "practice-generated",
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "26121908070119",
+      "revision": 1,
+      "number": 19,
+      "q": "The two men _____ washing the car.",
+      "o": [
+        "are",
+        "be",
+        "is",
+        "am"
+      ],
+      "a": 0,
+      "fixedOptions": false,
+      "conceptIds": [
+        "english-7-1-l5-present-continuous"
+      ],
+      "e": "the two men 複數，用 are。",
+      "sourceType": "practice-generated",
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "26121908070120",
+      "revision": 1,
+      "number": 20,
+      "q": "He is _____ pictures with his friends.",
+      "o": [
+        "drawed",
+        "draw",
+        "drawing",
+        "draws"
+      ],
+      "a": 2,
+      "fixedOptions": false,
+      "conceptIds": [
+        "english-7-1-l5-present-continuous"
+      ],
+      "e": "draw 直接加 -ing。",
+      "sourceType": "practice-generated",
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "26121908070121",
+      "revision": 1,
+      "number": 21,
+      "q": "A: What time is the English class? B: It's _____ ten o'clock.",
+      "o": [
+        "on",
+        "at",
+        "in",
+        "for"
+      ],
+      "a": 1,
+      "fixedOptions": false,
+      "conceptIds": [
+        "english-7-1-l5-what-time-day"
+      ],
+      "e": "活動幾點用 at＋時間。",
+      "sourceType": "practice-generated",
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "26121908070122",
+      "revision": 1,
+      "number": 22,
+      "q": "A: What day is the group chat? B: It is _____ Tuesday.",
+      "o": [
+        "in",
+        "on",
+        "to",
+        "at"
+      ],
+      "a": 1,
+      "fixedOptions": false,
+      "conceptIds": [
+        "english-7-1-l5-what-time-day"
+      ],
+      "e": "活動星期幾用 on＋星期。",
+      "sourceType": "practice-generated",
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "26121908070123",
+      "revision": 1,
+      "number": 23,
+      "q": "It's five _____. Let's watch the basketball game.",
+      "o": [
+        "thirty o'clock",
+        "clock",
+        "o'clock",
+        "p.m. o'clock"
+      ],
+      "a": 2,
+      "fixedOptions": false,
+      "conceptIds": [
+        "english-7-1-l5-what-time-day"
+      ],
+      "e": "整點用數字＋o'clock。",
+      "sourceType": "practice-generated",
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "26121908070124",
+      "revision": 1,
+      "number": 24,
+      "q": "We like to eat out _____ weekends.",
+      "o": [
+        "to",
+        "at",
+        "in",
+        "on"
+      ],
+      "a": 3,
+      "fixedOptions": false,
+      "conceptIds": [
+        "english-7-1-l5-what-time-day"
+      ],
+      "e": "on weekends＝every weekend。",
+      "sourceType": "practice-generated",
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "26121908070125",
+      "revision": 1,
+      "number": 25,
+      "q": "In the Dialogue, the group chat is a meeting with students from _____.",
+      "o": [
+        "Japan",
+        "the USA",
+        "France",
+        "Canada"
+      ],
+      "a": 1,
+      "fixedOptions": false,
+      "conceptIds": [
+        "english-7-1-l5-dialogue"
+      ],
+      "e": "與美國學生的會議。",
+      "sourceType": "practice-generated",
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "26121908070126",
+      "revision": 1,
+      "number": 26,
+      "q": "In the Dialogue, it is Thursday morning in Taiwan. In New York, it is _____.",
+      "o": [
+        "Wednesday evening",
+        "Friday evening",
+        "Wednesday morning",
+        "Thursday morning"
+      ],
+      "a": 0,
+      "fixedOptions": false,
+      "conceptIds": [
+        "english-7-1-l5-dialogue"
+      ],
+      "e": "台灣週四早上，紐約是週三晚上。",
+      "sourceType": "practice-generated",
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "26121908070127",
+      "revision": 1,
+      "number": 27,
+      "q": "In the Reading, Eric from Paris is _____.",
+      "o": [
+        "going to school",
+        "chatting",
+        "making dinner",
+        "sleeping"
+      ],
+      "a": 3,
+      "fixedOptions": false,
+      "conceptIds": [
+        "english-7-1-l5-reading"
+      ],
+      "e": "巴黎凌晨十二點，Eric 正在睡覺。",
+      "sourceType": "practice-generated",
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "26121908070128",
+      "revision": 1,
+      "number": 28,
+      "q": "In the Reading, Miako is on her way to _____.",
+      "o": [
+        "Paris",
+        "home",
+        "school",
+        "the park"
+      ],
+      "a": 2,
+      "fixedOptions": false,
+      "conceptIds": [
+        "english-7-1-l5-reading"
+      ],
+      "e": "Miako 在上學途中。",
+      "sourceType": "practice-generated",
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "26121908070129",
+      "revision": 1,
+      "number": 29,
+      "q": "Which word has the /aɪ/ sound?",
+      "o": [
+        "sit",
+        "his",
+        "time",
+        "it"
+      ],
+      "a": 2,
+      "fixedOptions": false,
+      "conceptIds": [
+        "english-7-1-l5-pronunciation"
+      ],
+      "e": "time 的 i_e 發 /aɪ/。",
+      "sourceType": "practice-generated",
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "26121908070130",
+      "revision": 1,
+      "number": 30,
+      "q": "It's 8:15. We can also say, \"It's fifteen _____ eight.\"",
+      "o": [
+        "past",
+        "at",
+        "on",
+        "to"
+      ],
+      "a": 0,
+      "fixedOptions": false,
+      "conceptIds": [
+        "english-7-1-l5-what-time-day"
+      ],
+      "e": "小於30分：fifteen past eight。",
+      "sourceType": "practice-generated",
+      "lifecycle": "active"
+    }
+  ]
+}

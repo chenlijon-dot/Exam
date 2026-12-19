@@ -94,8 +94,14 @@
     },
     {
       key: 'english-7-1-lesson-05', code: 'Lesson 5', title: 'What Are You Doing?', page: 71,
-      type: 'lesson', referenceReady: true, bankMenuReady: false,
+      type: 'lesson', referenceReady: true, bankMenuReady: true,
+      bankQuestionCounts: { easy: 20, medium: 30, hard: 40 },
       referencePath: 'chapter-bank/english/7-1/lesson-05/reference.json',
+      banks: {
+        easy: 'chapter-bank/english/7-1/lesson-05/easy.json',
+        medium: 'chapter-bank/english/7-1/lesson-05/medium.json',
+        hard: 'chapter-bank/english/7-1/lesson-05/hard.json'
+      },
       selfStudyReady: true, selfStudyQuestionCount: 77,
       selfStudyPath: 'chapter-bank/english/7-1/lesson-05/self-study.json',
       selfStudyGroups: [
@@ -107,7 +113,7 @@
         { key: 'all', icon: '📘', label: '全部自修原題', count: 77, desc: '加油站＋段考篇一次做完；聽力題（Track 38–41）跳過未收錄。' }
       ],
       detail: '你那裡現在幾點？｜我的白天是你的黑夜', readingSkill: 'Using Context Clues 上下文線索',
-      desc: '時間、星期、視訊交流；現在進行式、What time / day 問答；自修教材參考資料與原題 77 題已建立。'
+      desc: '時間、星期、視訊交流；現在進行式、What time / day 問答；教材參考資料、自編 20/30/40 與自修原題 77 題已建立。'
     },
     {
       key: 'english-7-1-lesson-06', code: 'Lesson 6', title: 'Are There Any Shelves Outside the Door?', page: 85,
@@ -693,6 +699,7 @@
   }
 
   function englishBadge(lesson) {
+    if (lesson.bankMenuReady && lesson.selfStudyReady) return `<span class="catalog-badge reference">自編 20/30/40＋自修 ${lesson.selfStudyQuestionCount || ''} 題</span>`;
     if (lesson.bankMenuReady) return '<span class="catalog-badge reference">題庫架構已建</span>';
     if (lesson.selfStudyReady) return `<span class="catalog-badge school">自修題庫 ${lesson.selfStudyQuestionCount || ''} 題</span>`;
     if (lesson.referenceReady) return '<span class="catalog-badge reference">教材已收錄</span>';

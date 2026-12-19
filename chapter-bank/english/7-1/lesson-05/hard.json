@@ -1,0 +1,821 @@
+{
+  "schemaVersion": 1,
+  "exam": {
+    "key": "english-7-1-lesson-05-hard",
+    "examType": "english-school-lesson-practice",
+    "examTypeLabel": "英文七上 Lesson 5",
+    "subject": "english",
+    "subjectLabel": "英文",
+    "title": "Lesson 5｜What Are You Doing?｜困難",
+    "subtitle": "40 題｜字彙、文法、情境與閱讀",
+    "unit": "英文七上｜Lesson 5",
+    "difficulty": "english-7-1-lesson-05-hard",
+    "difficultyLabel": "困難",
+    "scoreMode": "percent",
+    "preserveOptionOrder": false,
+    "analysisEligible": true,
+    "sourceNote": "依國中英文自修七年級上學期第五課 p.189–220（字彙、對話、閱讀、文法、發音、English Club、On Target）自編；非官方試題，自修原題另見自修題庫。"
+  },
+  "questions": [
+    {
+      "questionId": "26121908070201",
+      "revision": 1,
+      "number": 1,
+      "q": "The doctor is trying to save the young man's _____.",
+      "o": [
+        "life",
+        "lives",
+        "live",
+        "living"
+      ],
+      "a": 0,
+      "fixedOptions": false,
+      "conceptIds": [
+        "english-7-1-l5-vocabulary"
+      ],
+      "e": "save one's life 救某人一命；life 單數。",
+      "sourceType": "practice-generated",
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "26121908070202",
+      "revision": 1,
+      "number": 2,
+      "q": "Mrs. Taylor and her family live a happy _____.",
+      "o": [
+        "life",
+        "city",
+        "group",
+        "lives"
+      ],
+      "a": 0,
+      "fixedOptions": false,
+      "conceptIds": [
+        "english-7-1-l5-vocabulary"
+      ],
+      "e": "live a...life 過著……的生活。",
+      "sourceType": "practice-generated",
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "26121908070203",
+      "revision": 1,
+      "number": 3,
+      "q": "Mr. and Mrs. Clark are preparing _____ go on holiday.",
+      "o": [
+        "at",
+        "with",
+        "for",
+        "to"
+      ],
+      "a": 3,
+      "fixedOptions": false,
+      "conceptIds": [
+        "english-7-1-l5-vocabulary"
+      ],
+      "e": "prepare to＋原形動詞：準備去做某事。",
+      "sourceType": "practice-generated",
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "26121908070204",
+      "revision": 1,
+      "number": 4,
+      "q": "Paul is preparing dinner _____ his children.",
+      "o": [
+        "on",
+        "to",
+        "at",
+        "for"
+      ],
+      "a": 3,
+      "fixedOptions": false,
+      "conceptIds": [
+        "english-7-1-l5-vocabulary"
+      ],
+      "e": "prepare B for A：為 A 準備 B。",
+      "sourceType": "practice-generated",
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "26121908070205",
+      "revision": 1,
+      "number": 5,
+      "q": "Let's say good-bye _____ those students from New York City.",
+      "o": [
+        "for",
+        "to",
+        "at",
+        "with"
+      ],
+      "a": 1,
+      "fixedOptions": false,
+      "conceptIds": [
+        "english-7-1-l5-vocabulary"
+      ],
+      "e": "say...to＋人：向某人說……。",
+      "sourceType": "practice-generated",
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "26121908070206",
+      "revision": 1,
+      "number": 6,
+      "q": "She is looking for her brother _____ Mia's birthday party.",
+      "o": [
+        "on",
+        "to",
+        "for",
+        "at"
+      ],
+      "a": 3,
+      "fixedOptions": false,
+      "conceptIds": [
+        "english-7-1-l5-vocabulary"
+      ],
+      "e": "at the party 在派對上；look for 尋找。",
+      "sourceType": "practice-generated",
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "26121908070207",
+      "revision": 1,
+      "number": 7,
+      "q": "They are my good friends from different _____.",
+      "o": [
+        "citys",
+        "life",
+        "city",
+        "cities"
+      ],
+      "a": 3,
+      "fixedOptions": false,
+      "conceptIds": [
+        "english-7-1-l5-vocabulary"
+      ],
+      "e": "city 的複數是 cities。",
+      "sourceType": "practice-generated",
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "26121908070208",
+      "revision": 1,
+      "number": 8,
+      "q": "_____ the way, there's a meeting this afternoon.",
+      "o": [
+        "At",
+        "On",
+        "In",
+        "By"
+      ],
+      "a": 3,
+      "fixedOptions": false,
+      "conceptIds": [
+        "english-7-1-l5-vocabulary"
+      ],
+      "e": "by the way 順帶一提。",
+      "sourceType": "practice-generated",
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "26121908070209",
+      "revision": 1,
+      "number": 9,
+      "q": "The sun is up. Rise and _____!",
+      "o": [
+        "shine",
+        "sleep",
+        "chat",
+        "join"
+      ],
+      "a": 0,
+      "fixedOptions": false,
+      "conceptIds": [
+        "english-7-1-l5-vocabulary"
+      ],
+      "e": "rise and shine 快起床。",
+      "sourceType": "practice-generated",
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "26121908070210",
+      "revision": 1,
+      "number": 10,
+      "q": "Grandma and Grandpa go hiking every _____.",
+      "o": [
+        "weekends",
+        "noon",
+        "tonight",
+        "weekend"
+      ],
+      "a": 3,
+      "fixedOptions": false,
+      "conceptIds": [
+        "english-7-1-l5-vocabulary"
+      ],
+      "e": "every＋單數名詞：every weekend。",
+      "sourceType": "practice-generated",
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "26121908070211",
+      "revision": 1,
+      "number": 11,
+      "q": "Choose the correct sentence.",
+      "o": [
+        "What Jeff is doing?",
+        "What does Jeff doing?",
+        "What is Jeff do?",
+        "What is Jeff doing?"
+      ],
+      "a": 3,
+      "fixedOptions": false,
+      "conceptIds": [
+        "english-7-1-l5-present-continuous"
+      ],
+      "e": "What＋be 動詞＋主詞＋doing?",
+      "sourceType": "practice-generated",
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "26121908070212",
+      "revision": 1,
+      "number": 12,
+      "q": "_____ Amber reading? — She is reading a storybook.",
+      "o": [
+        "What does",
+        "What is",
+        "What are",
+        "Is what"
+      ],
+      "a": 1,
+      "fixedOptions": false,
+      "conceptIds": [
+        "english-7-1-l5-present-continuous"
+      ],
+      "e": "問正在讀什麼：What is Amber reading?",
+      "sourceType": "practice-generated",
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "26121908070213",
+      "revision": 1,
+      "number": 13,
+      "q": "A: Is she making dinner? B: No, she _____ making dinner.",
+      "o": [
+        "isn't",
+        "aren't",
+        "don't",
+        "not is"
+      ],
+      "a": 0,
+      "fixedOptions": false,
+      "conceptIds": [
+        "english-7-1-l5-present-continuous"
+      ],
+      "e": "否定簡答：No, she isn't.",
+      "sourceType": "practice-generated",
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "26121908070214",
+      "revision": 1,
+      "number": 14,
+      "q": "They _____ on the bed now. (sit)",
+      "o": [
+        "are sitting",
+        "are siting",
+        "sitting are",
+        "is sitting"
+      ],
+      "a": 0,
+      "fixedOptions": false,
+      "conceptIds": [
+        "english-7-1-l5-present-continuous"
+      ],
+      "e": "複數 are；sit→sitting。",
+      "sourceType": "practice-generated",
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "26121908070215",
+      "revision": 1,
+      "number": 15,
+      "q": "A: _____ he having lunch? B: Yes, he is.",
+      "o": [
+        "Am",
+        "Does",
+        "Are",
+        "Is"
+      ],
+      "a": 3,
+      "fixedOptions": false,
+      "conceptIds": [
+        "english-7-1-l5-present-continuous"
+      ],
+      "e": "主詞 he 用 Is 開頭。",
+      "sourceType": "practice-generated",
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "26121908070216",
+      "revision": 1,
+      "number": 16,
+      "q": "Everyone _____ preparing for the group chat.",
+      "o": [
+        "be",
+        "are",
+        "is",
+        "am"
+      ],
+      "a": 2,
+      "fixedOptions": false,
+      "conceptIds": [
+        "english-7-1-l5-present-continuous"
+      ],
+      "e": "everyone 視為單數，用 is。",
+      "sourceType": "practice-generated",
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "26121908070217",
+      "revision": 1,
+      "number": 17,
+      "q": "Choose the correct sentence.",
+      "o": [
+        "I am not reading.",
+        "I not am reading.",
+        "I am reading not.",
+        "Not I am reading."
+      ],
+      "a": 0,
+      "fixedOptions": false,
+      "conceptIds": [
+        "english-7-1-l5-present-continuous"
+      ],
+      "e": "否定句在 be 動詞後加 not。",
+      "sourceType": "practice-generated",
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "26121908070218",
+      "revision": 1,
+      "number": 18,
+      "q": "What are the students _____? — They are chatting in groups.",
+      "o": [
+        "does",
+        "doing",
+        "done",
+        "do"
+      ],
+      "a": 1,
+      "fixedOptions": false,
+      "conceptIds": [
+        "english-7-1-l5-present-continuous"
+      ],
+      "e": "What are...doing? 問正在做什麼。",
+      "sourceType": "practice-generated",
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "26121908070219",
+      "revision": 1,
+      "number": 19,
+      "q": "He _____ TV in the living room now.",
+      "o": [
+        "is watching",
+        "are watching",
+        "watch",
+        "watchs"
+      ],
+      "a": 0,
+      "fixedOptions": false,
+      "conceptIds": [
+        "english-7-1-l5-present-continuous"
+      ],
+      "e": "He 單數，is watching。",
+      "sourceType": "practice-generated",
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "26121908070220",
+      "revision": 1,
+      "number": 20,
+      "q": "A: Are you having some juice? B: Yes, _____.",
+      "o": [
+        "I do",
+        "I am",
+        "I'm",
+        "you are"
+      ],
+      "a": 1,
+      "fixedOptions": false,
+      "conceptIds": [
+        "english-7-1-l5-present-continuous"
+      ],
+      "e": "肯定簡答不可縮寫：Yes, I am.",
+      "sourceType": "practice-generated",
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "26121908070221",
+      "revision": 1,
+      "number": 21,
+      "q": "The boys are _____ in the playground.",
+      "o": [
+        "runing",
+        "running",
+        "runs",
+        "run"
+      ],
+      "a": 1,
+      "fixedOptions": false,
+      "conceptIds": [
+        "english-7-1-l5-present-continuous"
+      ],
+      "e": "run 重複字尾 n 再加 -ing。",
+      "sourceType": "practice-generated",
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "26121908070222",
+      "revision": 1,
+      "number": 22,
+      "q": "She is _____ a cake for her mom.",
+      "o": [
+        "making",
+        "makes",
+        "make",
+        "makeing"
+      ],
+      "a": 0,
+      "fixedOptions": false,
+      "conceptIds": [
+        "english-7-1-l5-present-continuous"
+      ],
+      "e": "make 去 e 加 -ing。",
+      "sourceType": "practice-generated",
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "26121908070223",
+      "revision": 1,
+      "number": 23,
+      "q": "Choose the correct question.",
+      "o": [
+        "What time does the meeting?",
+        "What time meeting is?",
+        "What time the meeting is?",
+        "What time is the meeting?"
+      ],
+      "a": 3,
+      "fixedOptions": false,
+      "conceptIds": [
+        "english-7-1-l5-what-time-day"
+      ],
+      "e": "What time is＋主詞?",
+      "sourceType": "practice-generated",
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "26121908070224",
+      "revision": 1,
+      "number": 24,
+      "q": "A: What day is Mother's Day? B: It's _____ Sunday.",
+      "o": [
+        "to",
+        "at",
+        "in",
+        "on"
+      ],
+      "a": 3,
+      "fixedOptions": false,
+      "conceptIds": [
+        "english-7-1-l5-what-time-day"
+      ],
+      "e": "星期前用 on。",
+      "sourceType": "practice-generated",
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "26121908070225",
+      "revision": 1,
+      "number": 25,
+      "q": "The class is at _____.",
+      "o": [
+        "2 p.m.",
+        "2 o'clock p.m.",
+        "two thirty o'clock",
+        "p.m. two"
+      ],
+      "a": 0,
+      "fixedOptions": false,
+      "conceptIds": [
+        "english-7-1-l5-what-time-day"
+      ],
+      "e": "a.m./p.m. 與非整點都不加 o'clock。",
+      "sourceType": "practice-generated",
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "26121908070226",
+      "revision": 1,
+      "number": 26,
+      "q": "It's 8:50. We can also say, \"It's ten _____ nine.\"",
+      "o": [
+        "to",
+        "at",
+        "after",
+        "past"
+      ],
+      "a": 0,
+      "fixedOptions": false,
+      "conceptIds": [
+        "english-7-1-l5-what-time-day"
+      ],
+      "e": "大於30分：ten to nine 差十分鐘九點。",
+      "sourceType": "practice-generated",
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "26121908070227",
+      "revision": 1,
+      "number": 27,
+      "q": "Which is correct for 7:20?",
+      "o": [
+        "seven o'clock twenty",
+        "twenty past seven thirty",
+        "seven twenty",
+        "twenty to seven"
+      ],
+      "a": 2,
+      "fixedOptions": false,
+      "conceptIds": [
+        "english-7-1-l5-what-time-day"
+      ],
+      "e": "7:20 基本說法 seven twenty。",
+      "sourceType": "practice-generated",
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "26121908070228",
+      "revision": 1,
+      "number": 28,
+      "q": "We have a meeting _____ Monday morning.",
+      "o": [
+        "to",
+        "at",
+        "on",
+        "in"
+      ],
+      "a": 2,
+      "fixedOptions": false,
+      "conceptIds": [
+        "english-7-1-l5-what-time-day"
+      ],
+      "e": "星期＋morning 前用 on。",
+      "sourceType": "practice-generated",
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "26121908070229",
+      "revision": 1,
+      "number": 29,
+      "q": "In the Dialogue, Nick can join the group chat _____.",
+      "o": [
+        "this morning",
+        "tonight",
+        "tomorrow",
+        "on weekends"
+      ],
+      "a": 1,
+      "fixedOptions": false,
+      "conceptIds": [
+        "english-7-1-l5-dialogue"
+      ],
+      "e": "Nick 今晚參加團體談話。",
+      "sourceType": "practice-generated",
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "26121908070230",
+      "revision": 1,
+      "number": 30,
+      "q": "In the Dialogue, the meeting is about _____.",
+      "o": [
+        "a birthday party",
+        "the weather",
+        "a basketball game",
+        "their school life"
+      ],
+      "a": 3,
+      "fixedOptions": false,
+      "conceptIds": [
+        "english-7-1-l5-dialogue"
+      ],
+      "e": "會議主題是校園生活。",
+      "sourceType": "practice-generated",
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "26121908070231",
+      "revision": 1,
+      "number": 31,
+      "q": "In the Dialogue, Nick is preparing for the group chat _____.",
+      "o": [
+        "in New York",
+        "at the party",
+        "at home",
+        "in the classroom"
+      ],
+      "a": 3,
+      "fixedOptions": false,
+      "conceptIds": [
+        "english-7-1-l5-dialogue"
+      ],
+      "e": "在教室裡準備。",
+      "sourceType": "practice-generated",
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "26121908070232",
+      "revision": 1,
+      "number": 32,
+      "q": "Bella says, \"Let's say good morning to our friends.\" The friends in New York say, \"_____\"",
+      "o": [
+        "Wake up",
+        "Good morning",
+        "Good evening",
+        "Good night"
+      ],
+      "a": 2,
+      "fixedOptions": false,
+      "conceptIds": [
+        "english-7-1-l5-dialogue"
+      ],
+      "e": "台灣早上、紐約晚上，對方回 Good evening。",
+      "sourceType": "practice-generated",
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "26121908070233",
+      "revision": 1,
+      "number": 33,
+      "q": "In the Reading, it is seven o'clock in the morning in Taipei, and _____ in Tokyo.",
+      "o": [
+        "7 a.m.",
+        "8 a.m.",
+        "12 a.m.",
+        "Sunday evening"
+      ],
+      "a": 1,
+      "fixedOptions": false,
+      "conceptIds": [
+        "english-7-1-l5-reading"
+      ],
+      "e": "東京早上八點。",
+      "sourceType": "practice-generated",
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "26121908070234",
+      "revision": 1,
+      "number": 34,
+      "q": "In the Reading, it's Sunday evening in New York City, but _____ in Taipei.",
+      "o": [
+        "Monday morning",
+        "Monday evening",
+        "Saturday morning",
+        "Sunday evening"
+      ],
+      "a": 0,
+      "fixedOptions": false,
+      "conceptIds": [
+        "english-7-1-l5-reading"
+      ],
+      "e": "紐約週日傍晚，台北週一早上。",
+      "sourceType": "practice-generated",
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "26121908070235",
+      "revision": 1,
+      "number": 35,
+      "q": "\"She is on her way to school.\" means Miako is _____.",
+      "o": [
+        "leaving school",
+        "sleeping at home",
+        "at school now",
+        "going to school"
+      ],
+      "a": 3,
+      "fixedOptions": false,
+      "conceptIds": [
+        "english-7-1-l5-reading"
+      ],
+      "e": "on her way to school 在上學途中。",
+      "sourceType": "practice-generated",
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "26121908070236",
+      "revision": 1,
+      "number": 36,
+      "q": "In Taichung City, Sharon is having lunch _____ her classmates.",
+      "o": [
+        "at",
+        "for",
+        "with",
+        "to"
+      ],
+      "a": 2,
+      "fixedOptions": false,
+      "conceptIds": [
+        "english-7-1-l5-reading"
+      ],
+      "e": "with＋人：與……一起。",
+      "sourceType": "practice-generated",
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "26121908070237",
+      "revision": 1,
+      "number": 37,
+      "q": "Which word does NOT have the /aɪ/ sound?",
+      "o": [
+        "night",
+        "fly",
+        "sit",
+        "bike"
+      ],
+      "a": 2,
+      "fixedOptions": false,
+      "conceptIds": [
+        "english-7-1-l5-pronunciation"
+      ],
+      "e": "sit 的 i 發 /ɪ/，其餘發 /aɪ/。",
+      "sourceType": "practice-generated",
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "26121908070238",
+      "revision": 1,
+      "number": 38,
+      "q": "Which pair has the same vowel sound?",
+      "o": [
+        "his / night",
+        "fly / my",
+        "it / bike",
+        "sit / time"
+      ],
+      "a": 1,
+      "fixedOptions": false,
+      "conceptIds": [
+        "english-7-1-l5-pronunciation"
+      ],
+      "e": "fly 與 my 字尾 y 都發 /aɪ/。",
+      "sourceType": "practice-generated",
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "26121908070239",
+      "revision": 1,
+      "number": 39,
+      "q": "Which word has the /ɪ/ sound?",
+      "o": [
+        "ride",
+        "high",
+        "five",
+        "his"
+      ],
+      "a": 3,
+      "fixedOptions": false,
+      "conceptIds": [
+        "english-7-1-l5-pronunciation"
+      ],
+      "e": "his 的 i 發 /ɪ/。",
+      "sourceType": "practice-generated",
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "26121908070240",
+      "revision": 1,
+      "number": 40,
+      "q": "Choose the correct sentence.",
+      "o": [
+        "Everyone be chatting tonight.",
+        "Everyone are chatting tonight.",
+        "Everyone is chatting tonight.",
+        "Everyone chatting is tonight."
+      ],
+      "a": 2,
+      "fixedOptions": false,
+      "conceptIds": [
+        "english-7-1-l5-present-continuous"
+      ],
+      "e": "everyone 單數＋is＋V-ing。",
+      "sourceType": "practice-generated",
+      "lifecycle": "active"
+    }
+  ]
+}

@@ -164,7 +164,7 @@ The text says... + I already know...
 - [ ] 各 Lesson canonical 教材知識庫
 - [ ] 各 Lesson 可作答題庫
   - Get Ready：教材 reference＋楷模練習卷；Lesson 1–2：reference＋自編 15/15/15；Lesson 3：reference＋自編 20/30/40
-  - Lesson 5：自修原題題庫 77 題（加油站＋段考篇，聽力題跳過）已建於 `chapter-bank/english/7-1/lesson-05/self-study.json`；自修教材參考資料已建於同目錄 `reference.json`（字彙 25、對話、閱讀、文法、發音、English Club、On Target、考點）；自編分級題庫待建
+  - Lesson 5：自修原題題庫 77 題（加油站＋段考篇，聽力題跳過）已建於 `chapter-bank/english/7-1/lesson-05/self-study.json`；自修教材參考資料已建於同目錄 `reference.json`（字彙 25、對話、閱讀、文法、發音、English Club、On Target、考點）；自編分級題庫簡易 20／中等 30／困難 40 已建（依自修內容自編、非官方）
   - Review 1–3、Lesson 4、Lesson 6：待建
 
 ## 維護規則
