@@ -94,7 +94,8 @@
     },
     {
       key: 'english-7-1-lesson-05', code: 'Lesson 5', title: 'What Are You Doing?', page: 71,
-      type: 'lesson', referenceReady: false, bankMenuReady: false,
+      type: 'lesson', referenceReady: true, bankMenuReady: false,
+      referencePath: 'chapter-bank/english/7-1/lesson-05/reference.json',
       selfStudyReady: true, selfStudyQuestionCount: 77,
       selfStudyPath: 'chapter-bank/english/7-1/lesson-05/self-study.json',
       selfStudyGroups: [
@@ -106,7 +107,7 @@
         { key: 'all', icon: '📘', label: '全部自修原題', count: 77, desc: '加油站＋段考篇一次做完；聽力題（Track 38–41）跳過未收錄。' }
       ],
       detail: '你那裡現在幾點？｜我的白天是你的黑夜', readingSkill: 'Using Context Clues 上下文線索',
-      desc: '時間、星期、視訊交流；現在進行式、What time / day 問答；自修原題 77 題已建立。'
+      desc: '時間、星期、視訊交流；現在進行式、What time / day 問答；自修教材參考資料與原題 77 題已建立。'
     },
     {
       key: 'english-7-1-lesson-06', code: 'Lesson 6', title: 'Are There Any Shelves Outside the Door?', page: 85,

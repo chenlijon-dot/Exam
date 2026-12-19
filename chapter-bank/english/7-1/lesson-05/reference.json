@@ -1,0 +1,517 @@
+{
+  "schemaVersion": 1,
+  "key": "english-7-1-lesson-05-reference",
+  "lessonKey": "english-7-1-lesson-05",
+  "subject": "english",
+  "grade": 7,
+  "semester": 1,
+  "volume": "第一冊",
+  "publisher": "康軒",
+  "schoolYear": "115 學年度",
+  "lessonCode": "Lesson 5",
+  "title": "What Are You Doing?",
+  "pageRange": "自修 p.189–220",
+  "theme": [
+    "時間與星期",
+    "現在進行式",
+    "跨時區視訊交流",
+    "我的白天是你的黑夜"
+  ],
+  "learningGoals": [
+    "熟悉時間、星期與日常活動相關字彙。",
+    "正確使用現在進行式（be 動詞＋V-ing）描述正在進行的動作。",
+    "能用 Yes/No 問句與 What 問句詢問正在進行的活動。",
+    "能用 What time / day 問答時間與星期，並正確搭配 at / on。",
+    "能理解 Dialogue 與 Reading 中不同城市的時間差與活動。",
+    "能分辨 /ɪ/ 與 /aɪ/ 的拼字與發音，並用 past / to 表達時間。"
+  ],
+  "sections": [
+    {
+      "id": "word-bank",
+      "title": "字彙解析｜25 個單字",
+      "page": "自修 p.189–196",
+      "type": "table",
+      "columns": [
+        "單字",
+        "音標・詞性",
+        "中文",
+        "重點用法"
+      ],
+      "rows": [
+        [
+          "1. week",
+          "[wik] 名",
+          "星期",
+          "可數，複數 weeks；in a week 一星期內"
+        ],
+        [
+          "2. Monday",
+          "[ˋmʌnde] 名",
+          "星期一",
+          "星期名稱首字母大寫；on Monday；on Mondays＝every Monday"
+        ],
+        [
+          "3. day",
+          "[de] 名",
+          "日",
+          "複數 days；Have a nice day. 祝你有美好的一天"
+        ],
+        [
+          "4. weekend",
+          "[ˋwikˏɛnd] 名",
+          "週末",
+          "on the weekend；on weekends＝every weekend；weekday 平日"
+        ],
+        [
+          "5. noon",
+          "[nun] 名",
+          "中午",
+          "at noon 在中午"
+        ],
+        [
+          "6. wake up",
+          "[ˌwek ˋʌp]",
+          "醒來",
+          "wake＋人＋up 叫醒某人"
+        ],
+        [
+          "7. look for",
+          "[ˋlʊk fɔr]",
+          "尋找",
+          "I'm looking for my watch."
+        ],
+        [
+          "8. Hurry up.",
+          "[ˌhɜrɪ ˋʌp]",
+          "快一點。",
+          "in a hurry 匆忙地"
+        ],
+        [
+          "9. by the way",
+          "[baɪ ðə ˋwe]",
+          "順帶一提",
+          "轉換話題時使用"
+        ],
+        [
+          "10. join",
+          "[dʒɔɪn] 動",
+          "參加；加入",
+          "join a club；join＋人＋for＋名詞 與某人一起……"
+        ],
+        [
+          "11. group",
+          "[ɡrup] 名",
+          "團體",
+          "a group of... 一群……；group chat 團體談話"
+        ],
+        [
+          "12. chat",
+          "[tʃæt] 名；動",
+          "談話",
+          "have a chat with...；chat about... 談論……"
+        ],
+        [
+          "13. tonight",
+          "[təˋnaɪt] 副",
+          "今晚",
+          "the group chat tonight 今晚的團體談話"
+        ],
+        [
+          "14. meeting",
+          "[ˋmitɪŋ] 名",
+          "會議",
+          "have a meeting；What's the meeting about?"
+        ],
+        [
+          "15. p.m.",
+          "[ˏpiˋɛm] 副",
+          "下午；晚上",
+          "at 9 p.m. 晚上九點；a.m. 上午"
+        ],
+        [
+          "16. life",
+          "[laɪf] 名",
+          "生活；生命",
+          "複數 lives；school life 校園生活；save one's life"
+        ],
+        [
+          "17. prepare",
+          "[prɪˋpɛr] 動",
+          "準備",
+          "prepare for＋名詞；prepare to＋原形動詞；進行式 preparing"
+        ],
+        [
+          "18. o'clock",
+          "[əˋklak] 副",
+          "……點鐘",
+          "只用於整點：five o'clock；非整點與 a.m./p.m. 不加"
+        ],
+        [
+          "19. everyone (everybody)",
+          "[ˋɛvrɪˏwʌn] 代",
+          "每個人；各位",
+          "視為單數，動詞用 is：Everyone is here."
+        ],
+        [
+          "20. city",
+          "[ˋsɪtɪ] 名",
+          "城市",
+          "複數 cities；in the city；New York City 紐約市"
+        ],
+        [
+          "21. say",
+          "[se] 動",
+          "說",
+          "say...to＋人 向某人說……；say hello / good-bye to..."
+        ],
+        [
+          "22. sun",
+          "[sʌn] 名",
+          "太陽",
+          "The sun is up. 太陽出來了；in the sun 在陽光下"
+        ],
+        [
+          "23. rise",
+          "[raɪz] 動",
+          "上升",
+          "rise and shine 快起床；early / late riser 早／晚起的人"
+        ],
+        [
+          "24. shine",
+          "[ʃaɪn] 動",
+          "照耀；發光",
+          "shine brightly 閃閃發光；shine your shoes 擦亮鞋子"
+        ],
+        [
+          "25. dinner",
+          "[ˋdɪnɚ] 名",
+          "晚餐",
+          "have / eat dinner 吃晚餐；make dinner 做晚餐；通常不加 a、字尾不加 -s"
+        ]
+      ],
+      "notes": [
+        "知識＋：一星期七天源於巴比倫以日、月與五個行星計日；星期名稱 Sunday（太陽日）、Monday（月亮日），Tuesday–Friday 來自北歐神話神祇（Tyr、Woden、Thor、Freya），Saturday 來自羅馬神 Saturn。",
+        "星期一到星期日：Monday、Tuesday、Wednesday、Thursday、Friday、Saturday、Sunday，前面用 on。"
+      ]
+    },
+    {
+      "id": "dialogue",
+      "title": "Dialogue｜與美國學生視訊",
+      "page": "自修 p.198–201",
+      "type": "points",
+      "items": [
+        "在家：媽媽叫 Nick 起床上學，Nick 正在找手錶（I'm looking for my watch.），現在七點二十分（It's seven twenty.）。",
+        "Nick 問今晚可否參加學校的 group chat（Can I join the group chat at school tonight?），那是與美國學生的會議，晚上九點（at 9 p.m.），主題是校園生活（It's about our school life.）。",
+        "在教室：Nick 正在準備團體談話（I'm preparing for the group chat.）；台灣星期四早上八點十五分，紐約是星期三晚上九點。",
+        "Bella 提議向美國朋友說早安：Let's say good morning to our friends.（紐約是早上，台灣學生說 Good morning，紐約學生回 Good evening。）",
+        "對話解析重點：Time for school.＝It's time for school.；What's the meeting about? 問會議主題；What day is today? 問今天星期幾。"
+      ]
+    },
+    {
+      "id": "reading",
+      "title": "Reading｜What Are My Friends Doing?",
+      "page": "自修 p.202–204",
+      "type": "table",
+      "columns": [
+        "地點",
+        "時間",
+        "正在做的事"
+      ],
+      "rows": [
+        [
+          "Taipei（Nick）",
+          "星期一早上七點",
+          "上學時間到了（It's time for school.）"
+        ],
+        [
+          "New York City（Daniel）",
+          "星期日傍晚",
+          "和家人做晚餐（is making dinner with his family）"
+        ],
+        [
+          "Paris（Eric）",
+          "凌晨十二點（12 a.m.）",
+          "正在睡覺（is sleeping）"
+        ],
+        [
+          "Tokyo（Miako）",
+          "星期一早上八點",
+          "在上學途中（is on her way to school）"
+        ]
+      ],
+      "notes": [
+        "Today is Monday.＝It is Monday today.（今天是星期一。）",
+        "on＋所有格＋way（＋to＋地點）：on her way to school 在上學途中；here / home 前不加 to。",
+        "It's Sunday evening there.（那裡是星期日傍晚。）there 指前面提到的城市。"
+      ]
+    },
+    {
+      "id": "grammar-present-continuous",
+      "title": "Grammar 1｜現在進行式",
+      "page": "自修 p.205",
+      "type": "patterns",
+      "patterns": [
+        {
+          "label": "句型：主詞＋be 動詞＋V-ing（表示動作正在進行）",
+          "examples": [
+            "I am reading.",
+            "He / She is dancing now.",
+            "We / They are cooking."
+          ]
+        },
+        {
+          "label": "否定句：在 be 動詞後加 not",
+          "examples": [
+            "I am not reading.",
+            "She is not dancing.",
+            "They are not cooking."
+          ]
+        },
+        {
+          "label": "現在分詞變化：直接加 -ing",
+          "examples": [
+            "draw → drawing",
+            "eat → eating",
+            "play → playing"
+          ]
+        },
+        {
+          "label": "現在分詞變化：去字尾 e 再加 -ing",
+          "examples": [
+            "come → coming",
+            "make → making",
+            "close → closing"
+          ]
+        },
+        {
+          "label": "現在分詞變化：重複字尾子音再加 -ing",
+          "examples": [
+            "run → running",
+            "sit → sitting"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "grammar-yes-no",
+      "title": "Grammar 2｜現在進行式的 Yes/No 問句",
+      "page": "自修 p.206",
+      "type": "patterns",
+      "patterns": [
+        {
+          "label": "問句：be 動詞＋主詞＋V-ing?",
+          "examples": [
+            "Are you reading?",
+            "Is he dancing?",
+            "Are they cooking?"
+          ]
+        },
+        {
+          "label": "肯定簡答：Yes, 主詞＋be 動詞.（不可縮寫）",
+          "examples": [
+            "Yes, I am.",
+            "Yes, he is.",
+            "Yes, they are."
+          ]
+        },
+        {
+          "label": "否定簡答：No, 主詞＋be 動詞＋not.",
+          "examples": [
+            "No, I'm not.",
+            "No, he is not. / No, he isn't.",
+            "No, they aren't."
+          ]
+        },
+        {
+          "label": "第一人稱 I 的否定簡答",
+          "examples": [
+            "No, I am not. / No, I'm not.（am not 無縮寫）"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "grammar-what",
+      "title": "Grammar 3｜現在進行式的 What 疑問句",
+      "page": "自修 p.207",
+      "type": "patterns",
+      "patterns": [
+        {
+          "label": "問句：What＋be 動詞＋主詞＋doing?",
+          "examples": [
+            "What are you doing?",
+            "What is he doing?",
+            "What are they doing?"
+          ]
+        },
+        {
+          "label": "答句：主詞＋be 動詞＋V-ing.",
+          "examples": [
+            "I am drawing pictures.",
+            "He is eating an apple.",
+            "They are making dinner."
+          ]
+        },
+        {
+          "label": "now 放在句尾表示現在",
+          "examples": [
+            "What is she doing now?",
+            "She is reading a newspaper now."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "grammar-time-day",
+      "title": "Grammar 4｜What time / day 問答句",
+      "page": "自修 p.207–208",
+      "type": "patterns",
+      "patterns": [
+        {
+          "label": "問現在幾點：What time is it? → It's＋時間.",
+          "examples": [
+            "What time is it?",
+            "It's eight fifteen.",
+            "It's ten thirty."
+          ]
+        },
+        {
+          "label": "問活動幾點：What time is＋主詞? → It's at＋時間.",
+          "examples": [
+            "What time is the English class?",
+            "It's at ten o'clock.",
+            "It's at 2 p.m."
+          ]
+        },
+        {
+          "label": "問今天星期幾：What day is it? / What day is today?",
+          "examples": [
+            "What day is it?",
+            "It's Thursday.",
+            "Today is Thursday."
+          ]
+        },
+        {
+          "label": "問活動星期幾：What day is＋主詞? → It's on＋星期.",
+          "examples": [
+            "What day is the group chat?",
+            "It's on Tuesday.",
+            "Mother's Day is on Sunday."
+          ]
+        },
+        {
+          "label": "介系詞搭配",
+          "examples": [
+            "at＋幾點（at nine thirty）",
+            "on＋星期（on Friday）",
+            "at noon（在中午）"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pronunciation",
+      "title": "Pronunciation｜/ɪ/ 與 /aɪ/",
+      "page": "自修 p.210",
+      "type": "table",
+      "columns": [
+        "拼字",
+        "發音",
+        "例字"
+      ],
+      "rows": [
+        [
+          "i",
+          "/ɪ/",
+          "is, it, his, sit"
+        ],
+        [
+          "i_e",
+          "/aɪ/",
+          "bike, five, ride, time"
+        ],
+        [
+          "ie",
+          "/aɪ/",
+          "die, lie, pie, tie"
+        ],
+        [
+          "igh",
+          "/aɪ/",
+          "high, light, night, right"
+        ],
+        [
+          "y（字尾）",
+          "/aɪ/",
+          "fly, my, try, why"
+        ]
+      ],
+      "notes": [
+        "/ɪ/ 是短母音，舌頭位置介於 /i/ 與 /e/ 之間，口腔放鬆；/aɪ/ 是雙母音，由 /a/ 滑向 /ɪ/。"
+      ]
+    },
+    {
+      "id": "english-club",
+      "title": "English Club｜past / to 時間說法",
+      "page": "自修 p.211",
+      "type": "patterns",
+      "patterns": [
+        {
+          "label": "小於 30 分：分鐘＋past / after＋整點",
+          "examples": [
+            "8:15 → It's eight fifteen.",
+            "It's fifteen past eight.",
+            "It's fifteen after eight."
+          ]
+        },
+        {
+          "label": "大於 30 分：差幾分＋to＋下一個整點",
+          "examples": [
+            "8:50 → It's eight fifty.",
+            "It's ten to nine.（差十分鐘九點）"
+          ]
+        },
+        {
+          "label": "基本說法：整點＋分鐘直接唸",
+          "examples": [
+            "It's eight ten.",
+            "It's seven twenty.",
+            "It's nine forty-three."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "on-target",
+      "title": "On Target｜常考字彙、片語與句型",
+      "page": "自修 p.212",
+      "type": "points",
+      "items": [
+        "常考字彙：birthday 生日、party 派對、weekend 週末、group 團體、tonight 今晚、meeting 會議、prepare 準備、o'clock 點鐘、everyone 每個人、city 城市、shine 照耀、dinner 晚餐。",
+        "常考片語：Hurry up. 快一點。／ by the way 順帶一提。",
+        "重要句型 1：Is Jennifer reading? — No, she is not.（be 動詞＋主詞＋V-ing?）",
+        "重要句型 2：What is Leo doing? — He is cooking.（What＋be 動詞＋主詞＋doing?）",
+        "重要句型 3：What time is the English class? — It's at ten o'clock.（What time＋is＋主詞?）",
+        "重要句型 4：What day is the group chat? — It is on Tuesday.（What day＋is＋主詞?）"
+      ]
+    },
+    {
+      "id": "exam-focus",
+      "title": "本課高頻考點",
+      "page": "",
+      "type": "points",
+      "items": [
+        "現在進行式 be 動詞與主詞一致（am / is / are），肯定簡答不可縮寫（Yes, I am.）。",
+        "現在分詞三種變化：直接加 -ing、去 e 加 -ing、重複字尾子音加 -ing（sitting、running）。",
+        "What are you doing? 與 What time / day is it? 不要混淆：doing 問動作，time 問幾點，day 問星期。",
+        "時間用 at、星期用 on：at 9 p.m.、on Tuesday、on weekends、at noon。",
+        "o'clock 只用於整點；非整點（two thirty-five）與 a.m. / p.m. 不加 o'clock。",
+        "everyone / everybody 視為單數：Everyone is having a good time.",
+        "join＋團體、join＋人＋for；look for 尋找；prepare for 準備；say...to＋人。",
+        "Dialogue 時差：台灣星期四早上，紐約星期三晚上；Reading 四城市時間與活動對應。",
+        "發音 /ɪ/（sit, his）與 /aɪ/（time, night, fly）拼字對比。"
+      ]
+    }
+  ],
+  "sourceNote": "依國中英文自修七年級上學期第五課 p.189–220 整理（原始照片轉錄檔存於 Google Drive 國中教材參考資料／英文／自修／七年級上學期／第五課／整理資料）；屬教材複習參考，整理字彙、對話與閱讀重點、文法、發音與常考句型，不複製自修全文。自修原題（加油站＋段考篇 77 題）另見本課自修題庫。"
+}
