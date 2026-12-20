@@ -1228,6 +1228,8 @@ chapter-bank/chinese/7-1/lesson-06/practice-hard.json
 
 2026-11-26：第七課〈兒時記趣〉自編題庫新增簡易 20／中等 30／困難 50 題，共 100 題，採百分比計分、永久 questionId 與 revision: 1。資料位於 `chapter-bank/chinese/7-1/lesson-07/practice-{easy,medium,hard}.json`，透過 `exam-chinese-school.js` 載入；參考教材與三校段考命題方向，自編與真題分離。
 
+2026-12-20：第八課〈紙船印象〉、第九課〈下雨天，真好〉講義題庫各新增 55 題（國字注音 10／語文練習 5／綜合測驗 33／閱讀測驗 7），為講義實力驗收站原題，非自編題、非各校段考題。資料位於 `chapter-bank/chinese/7-1/lesson-08/lecture-{zhuyin,language,comprehensive,reading}.json` 與 `lesson-09/` 同名檔案，透過 `exam-chinese-school.js` 載入，可分段作答或一次作答全部 55 題；國字注音填寫題與語文練習非選擇題改為選擇形式並逐題標示 `adaptedForWeb`。答案為依課文與題意推導之解析（`answerVerified: false`、`aiInferredAnswer: true`），非出版社官方答案卷。
+
 # 17. 自然七上 chapter tree
 
 目前 authority 章節樹：

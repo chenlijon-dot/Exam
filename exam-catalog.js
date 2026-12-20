@@ -178,13 +178,13 @@
     },
     {
       key: 'chinese-7-1-lesson-08', code: '第八課', title: '紙船印象', author: '洪醒夫', page: 122,
-      type: 'lesson', referenceReady: false, bankMenuReady: false,
-      desc: '課次與頁碼已由實體課本目錄確認；題庫待建。'
+      type: 'lesson', referenceReady: false, bankMenuReady: true,
+      desc: '講義實力驗收站 55 題已收錄（國字注音 10／語文練習 5／綜合測驗 33／閱讀測驗 7）；答案為依課文推導，非官方答案卷。'
     },
     {
       key: 'chinese-7-1-lesson-09', code: '第九課', title: '下雨天，真好', author: '琦君', page: 134,
-      type: 'lesson', referenceReady: false, bankMenuReady: false,
-      desc: '課次與頁碼已由實體課本目錄確認；題庫待建。'
+      type: 'lesson', referenceReady: false, bankMenuReady: true,
+      desc: '講義實力驗收站 55 題已收錄（國字注音 10／語文練習 5／綜合測驗 33／閱讀測驗 7）；答案為依課文推導，非官方答案卷。'
     },
     {
       key: 'chinese-7-1-lesson-10', code: '第十課', title: '鬧元宵', author: '朱天衣', page: 148,

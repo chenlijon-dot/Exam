@@ -1,0 +1,303 @@
+{
+  "schemaVersion": 3,
+  "exam": {
+    "key": "chinese-7-1-l09-lecture-reading",
+    "difficulty": "chinese-7-1-l09-lecture-reading",
+    "examType": "chinese-lecture-lesson",
+    "examTypeLabel": "國文七上 第九課〈下雨天，真好〉｜講義題庫｜閱讀測驗",
+    "title": "第九課〈下雨天，真好〉｜講義閱讀測驗",
+    "subtitle": "國文第一冊｜講義原題｜閱讀測驗｜7 題",
+    "subject": "chinese",
+    "subjectLabel": "國文",
+    "semester": "7-1",
+    "semesterLabel": "七年級上學期",
+    "unitGroup": "book-1",
+    "unitGroupLabel": "第一冊",
+    "section": "lesson-09",
+    "unit": "第九課〈下雨天，真好〉",
+    "difficultyLabel": "講義閱讀測驗",
+    "scoreMode": "percent",
+    "analysisEligible": true,
+    "preserveOptionOrder": true,
+    "sourceType": "lecture-workbook",
+    "lifecycle": "active",
+    "questionCount": 7,
+    "answerAuthority": "依講義課文內容與題意推導之解析答案，非出版社官方答案卷；若取得官方答案以官方為準",
+    "sourceNote": "依 Google Drive 國中教材參考資料國文第一冊第九課〈下雨天，真好〉講義照片（p.79–84）轉錄實力驗收站原題，保留原題號與原選項順序；國字注音填寫題與語文練習非選擇題改為選擇形式以便線上作答，已逐題標示 adaptedForWeb。答案為依課文與題意推導，非官方答案卷。"
+  },
+  "questions": [
+    {
+      "questionId": "261220210900301",
+      "revision": 1,
+      "number": 1,
+      "displayNumber": "閱讀（一）1〔進階〕",
+      "bankGroup": "lecture-reading",
+      "section": "講義原題｜四、閱讀測驗",
+      "originalQuestionGroup": "四、閱讀測驗",
+      "originalQuestionNumber": "閱讀（一）1〔進階〕",
+      "q": "「驚蟄一過，春寒加劇。先是料料峭峭，繼而雨季開始，時而淋淋漓漓，時而淅淅瀝瀝，天潮潮地溼溼。」這段文字主要在說明下列何者？",
+      "o": [
+        "氣候的變化",
+        "雨勢的趨緩",
+        "雨聲的優美",
+        "春季的景致"
+      ],
+      "a": 0,
+      "e": "由春寒料峭到雨季開始、天潮地溼，寫氣候的變化。",
+      "conceptIds": [
+        "chinese-7-1-l09-reading-comprehension"
+      ],
+      "answerVerified": false,
+      "aiInferredAnswer": true,
+      "answerAuthority": "依講義課文內容與題意推導之解析答案，非出版社官方答案卷；若取得官方答案以官方為準",
+      "fixedOptions": true,
+      "preserveOptionOrder": true,
+      "chapterTags": [
+        "chinese-7-1-lesson-09"
+      ],
+      "type": "mcq",
+      "originalQuestionType": "單選題",
+      "runtimeQuestionType": "mcq",
+      "adaptedForWeb": false,
+      "sourceType": "lecture-workbook",
+      "sourceTitle": "國中國文講義第一冊第九課〈下雨天，真好〉實力驗收站",
+      "sourcePage": 83,
+      "lifecycle": "active",
+      "intro": "驚蟄一過，春寒加劇。先是料料峭峭，繼而雨季開始，時而淋淋漓漓，時而淅淅瀝瀝，天潮潮地溼溼，即連在夢裡，也似乎把傘撐著。而就憑一把傘，躲過一陣瀟瀟的冷雨，也躲不過整個雨季。連思想也都是潮潤潤的。每天回家，曲折穿過金門街到廈門街迷宮式的長巷短巷，雨裡風裡，走入霏霏令人更想入非非。想這樣子的臺北淒淒切切完全是黑白片的味道，想整個中國整部中國的歷史無非是一張黑白片子，片頭到片尾，一直是這樣下著雨的。這種感覺，不知道是不是從安東尼奧尼那裡來的。不過那一塊土地是久違了，二十五年，四分之一的世紀，即使有雨，也隔著千山萬山，千傘萬傘。二十五年，一切都斷了，只有氣候，只有氣象報告還牽連在一起。大寒流從那塊土地上彌天捲來，這種酷冷吾與古大陸分擔。不能撲進她懷裡，被她的裾①邊掃一掃吧也算是安慰孺慕之情。\n\n①裾：音ㄐㄩ，衣服的後襟。\n\n（余光中〈聽聽那冷雨〉）"
+    },
+    {
+      "questionId": "261220210900302",
+      "revision": 1,
+      "number": 2,
+      "displayNumber": "閱讀（一）2",
+      "bankGroup": "lecture-reading",
+      "section": "講義原題｜四、閱讀測驗",
+      "originalQuestionGroup": "四、閱讀測驗",
+      "originalQuestionNumber": "閱讀（一）2",
+      "q": "根據本文，下列敘述何者錯誤？",
+      "o": [
+        "作者在雨中走入金門街及廈門街，「走入霏霏令人更想入非非」是因為迷濛之中，會令他懷想到故鄉",
+        "這場雨將作者的思緒連結了兩個不同的地方，同時也涵蓋了漫長的歷史時間",
+        "「大寒流從那塊土地上彌天捲來，這種酷冷吾與古大陸分擔。不能撲進她懷裡，被她的裾邊掃一掃吧也算是安慰孺慕之情」表達了作者想要親近故鄉，卻受地理阻隔的無奈心情",
+        "文中「傘」的意象，除了擋雨之外，最重要的是作者希望將淒淒切切的懷鄉之情阻擋在外，不願再想起"
+      ],
+      "a": 3,
+      "e": "傘躲不過整個雨季，懷鄉之情無從阻擋，作者並非不願想起。",
+      "conceptIds": [
+        "chinese-7-1-l09-reading-comprehension"
+      ],
+      "answerVerified": false,
+      "aiInferredAnswer": true,
+      "answerAuthority": "依講義課文內容與題意推導之解析答案，非出版社官方答案卷；若取得官方答案以官方為準",
+      "fixedOptions": true,
+      "preserveOptionOrder": true,
+      "chapterTags": [
+        "chinese-7-1-lesson-09"
+      ],
+      "type": "mcq",
+      "originalQuestionType": "單選題",
+      "runtimeQuestionType": "mcq",
+      "adaptedForWeb": false,
+      "sourceType": "lecture-workbook",
+      "sourceTitle": "國中國文講義第一冊第九課〈下雨天，真好〉實力驗收站",
+      "sourcePage": 83,
+      "lifecycle": "active",
+      "intro": "驚蟄一過，春寒加劇。先是料料峭峭，繼而雨季開始，時而淋淋漓漓，時而淅淅瀝瀝，天潮潮地溼溼，即連在夢裡，也似乎把傘撐著。而就憑一把傘，躲過一陣瀟瀟的冷雨，也躲不過整個雨季。連思想也都是潮潤潤的。每天回家，曲折穿過金門街到廈門街迷宮式的長巷短巷，雨裡風裡，走入霏霏令人更想入非非。想這樣子的臺北淒淒切切完全是黑白片的味道，想整個中國整部中國的歷史無非是一張黑白片子，片頭到片尾，一直是這樣下著雨的。這種感覺，不知道是不是從安東尼奧尼那裡來的。不過那一塊土地是久違了，二十五年，四分之一的世紀，即使有雨，也隔著千山萬山，千傘萬傘。二十五年，一切都斷了，只有氣候，只有氣象報告還牽連在一起。大寒流從那塊土地上彌天捲來，這種酷冷吾與古大陸分擔。不能撲進她懷裡，被她的裾①邊掃一掃吧也算是安慰孺慕之情。\n\n①裾：音ㄐㄩ，衣服的後襟。\n\n（余光中〈聽聽那冷雨〉）"
+    },
+    {
+      "questionId": "261220210900303",
+      "revision": 1,
+      "number": 3,
+      "displayNumber": "閱讀（二）3",
+      "bankGroup": "lecture-reading",
+      "section": "講義原題｜四、閱讀測驗",
+      "originalQuestionGroup": "四、閱讀測驗",
+      "originalQuestionNumber": "閱讀（二）3",
+      "q": "「某種責任伴隨著些許莫名的『榮耀』讓自己似乎毫無推託的餘地。」這句話的含義為何？",
+      "o": [
+        "父親去世後，作者在家中的重要性變得更高",
+        "母親認為作者已經可以離開家裡獨立生活",
+        "作者期許自己應多多關心母親的生活",
+        "母親對作者的未來寄予厚望"
+      ],
+      "a": 0,
+      "e": "父親過世後，祭拜由作者主持，作者在家中的身分與責任提升。",
+      "conceptIds": [
+        "chinese-7-1-l09-reading-comprehension"
+      ],
+      "answerVerified": false,
+      "aiInferredAnswer": true,
+      "answerAuthority": "依講義課文內容與題意推導之解析答案，非出版社官方答案卷；若取得官方答案以官方為準",
+      "fixedOptions": true,
+      "preserveOptionOrder": true,
+      "chapterTags": [
+        "chinese-7-1-lesson-09"
+      ],
+      "type": "mcq",
+      "originalQuestionType": "單選題",
+      "runtimeQuestionType": "mcq",
+      "adaptedForWeb": false,
+      "sourceType": "lecture-workbook",
+      "sourceTitle": "國中國文講義第一冊第九課〈下雨天，真好〉實力驗收站",
+      "sourcePage": 83,
+      "lifecycle": "active",
+      "intro": "小時候，年節祭品一旦準備好，都會聽見媽媽說：「阿爸，可以拜了哦！」後來變成：「科仔，可以拜了哦！」科仔是我父親的名字。而父親過世後隔年的正月初一清晨，當媽媽忽然在房間門口輕聲的喚我，說：「欽仔，可以拜了哦，你要不要起來？」①那一剎那，才突然發現自己的「身分」已然不同，某種責任伴隨著些許莫名的「榮耀」讓自己似乎毫無推託的餘地，一下子就從床上爬起來，更衣、漱洗之後恭敬的點香祭拜，②而也在那一刻才覺得，在這個家裡頭，自己不折不扣是真正的「大人」了。始終記得那個早晨那種美好而悠遠的氛圍。外頭冷雨靜靜的下著，遠處有斷續的爆竹聲，屋裡瀰漫著線香的氣味，也許怕吵醒還在睡夢中的兒女、媳婦和孫子吧，媽媽跟我輕聲的聊天，說往事、說記憶，③但「發語詞」卻已不是她一向慣用的「你們都不知道，我以前啊……」而是「你還記得嗎？我們以前啊……」④那一刻我們之間好像不似母子，倒像是擁有某些共同記憶的平輩一般。\n\n（吳念真〈念念時光真味〉）"
+    },
+    {
+      "questionId": "261220210900304",
+      "revision": 1,
+      "number": 4,
+      "displayNumber": "閱讀（二）4〔素養〕",
+      "bankGroup": "lecture-reading",
+      "section": "講義原題｜四、閱讀測驗",
+      "originalQuestionGroup": "四、閱讀測驗",
+      "originalQuestionNumber": "閱讀（二）4〔素養〕",
+      "q": "關於本文畫雙線處的文意說明，下列何者正確？",
+      "o": [
+        "①——作者無法理解為何自己要擔負突如其來的責任",
+        "②——作者感受到自己在家中的角色已與以往不同",
+        "③——母親對過往的記憶已逐漸消失",
+        "④——母親已不再追究作者過去犯下的錯誤"
+      ],
+      "a": 1,
+      "e": "②寫作者覺得自己不折不扣是真正的「大人」了，角色已與以往不同。",
+      "conceptIds": [
+        "chinese-7-1-l09-reading-comprehension"
+      ],
+      "answerVerified": false,
+      "aiInferredAnswer": true,
+      "answerAuthority": "依講義課文內容與題意推導之解析答案，非出版社官方答案卷；若取得官方答案以官方為準",
+      "fixedOptions": true,
+      "preserveOptionOrder": true,
+      "chapterTags": [
+        "chinese-7-1-lesson-09"
+      ],
+      "type": "mcq",
+      "originalQuestionType": "單選題",
+      "runtimeQuestionType": "mcq",
+      "adaptedForWeb": false,
+      "sourceType": "lecture-workbook",
+      "sourceTitle": "國中國文講義第一冊第九課〈下雨天，真好〉實力驗收站",
+      "sourcePage": 83,
+      "lifecycle": "active",
+      "intro": "小時候，年節祭品一旦準備好，都會聽見媽媽說：「阿爸，可以拜了哦！」後來變成：「科仔，可以拜了哦！」科仔是我父親的名字。而父親過世後隔年的正月初一清晨，當媽媽忽然在房間門口輕聲的喚我，說：「欽仔，可以拜了哦，你要不要起來？」①那一剎那，才突然發現自己的「身分」已然不同，某種責任伴隨著些許莫名的「榮耀」讓自己似乎毫無推託的餘地，一下子就從床上爬起來，更衣、漱洗之後恭敬的點香祭拜，②而也在那一刻才覺得，在這個家裡頭，自己不折不扣是真正的「大人」了。始終記得那個早晨那種美好而悠遠的氛圍。外頭冷雨靜靜的下著，遠處有斷續的爆竹聲，屋裡瀰漫著線香的氣味，也許怕吵醒還在睡夢中的兒女、媳婦和孫子吧，媽媽跟我輕聲的聊天，說往事、說記憶，③但「發語詞」卻已不是她一向慣用的「你們都不知道，我以前啊……」而是「你還記得嗎？我們以前啊……」④那一刻我們之間好像不似母子，倒像是擁有某些共同記憶的平輩一般。\n\n（吳念真〈念念時光真味〉）"
+    },
+    {
+      "questionId": "261220210900305",
+      "revision": 1,
+      "number": 5,
+      "displayNumber": "閱讀（二）5",
+      "bankGroup": "lecture-reading",
+      "section": "講義原題｜四、閱讀測驗",
+      "originalQuestionGroup": "四、閱讀測驗",
+      "originalQuestionNumber": "閱讀（二）5",
+      "q": "根據本文，下列敘述何者正確？",
+      "o": [
+        "作者的父親在正月初一去世",
+        "作者的父親與母親會一起準備年節祭品",
+        "作者與母親的相處模式親切而自然",
+        "作者父親離世後，家中經濟陷入困境"
+      ],
+      "a": 2,
+      "e": "母子輕聲聊天、說往事說記憶，如平輩一般，相處親切自然。",
+      "conceptIds": [
+        "chinese-7-1-l09-reading-comprehension"
+      ],
+      "answerVerified": false,
+      "aiInferredAnswer": true,
+      "answerAuthority": "依講義課文內容與題意推導之解析答案，非出版社官方答案卷；若取得官方答案以官方為準",
+      "fixedOptions": true,
+      "preserveOptionOrder": true,
+      "chapterTags": [
+        "chinese-7-1-lesson-09"
+      ],
+      "type": "mcq",
+      "originalQuestionType": "單選題",
+      "runtimeQuestionType": "mcq",
+      "adaptedForWeb": false,
+      "sourceType": "lecture-workbook",
+      "sourceTitle": "國中國文講義第一冊第九課〈下雨天，真好〉實力驗收站",
+      "sourcePage": 83,
+      "lifecycle": "active",
+      "intro": "小時候，年節祭品一旦準備好，都會聽見媽媽說：「阿爸，可以拜了哦！」後來變成：「科仔，可以拜了哦！」科仔是我父親的名字。而父親過世後隔年的正月初一清晨，當媽媽忽然在房間門口輕聲的喚我，說：「欽仔，可以拜了哦，你要不要起來？」①那一剎那，才突然發現自己的「身分」已然不同，某種責任伴隨著些許莫名的「榮耀」讓自己似乎毫無推託的餘地，一下子就從床上爬起來，更衣、漱洗之後恭敬的點香祭拜，②而也在那一刻才覺得，在這個家裡頭，自己不折不扣是真正的「大人」了。始終記得那個早晨那種美好而悠遠的氛圍。外頭冷雨靜靜的下著，遠處有斷續的爆竹聲，屋裡瀰漫著線香的氣味，也許怕吵醒還在睡夢中的兒女、媳婦和孫子吧，媽媽跟我輕聲的聊天，說往事、說記憶，③但「發語詞」卻已不是她一向慣用的「你們都不知道，我以前啊……」而是「你還記得嗎？我們以前啊……」④那一刻我們之間好像不似母子，倒像是擁有某些共同記憶的平輩一般。\n\n（吳念真〈念念時光真味〉）"
+    },
+    {
+      "questionId": "261220210900306",
+      "revision": 1,
+      "number": 6,
+      "displayNumber": "閱讀（三）6〔會考107〕",
+      "bankGroup": "lecture-reading",
+      "section": "講義原題｜四、閱讀測驗",
+      "originalQuestionGroup": "四、閱讀測驗",
+      "originalQuestionNumber": "閱讀（三）6〔會考107〕",
+      "q": "根據本文，下列敘述何者正確？",
+      "o": [
+        "作者在仰光也會穿小一號的拖鞋",
+        "印尼人習慣穿比腳大一號的拖鞋",
+        "雨季時緬甸人喜歡穿小一號的沙龍",
+        "埃及人的正常體溫較其他國家的人高"
+      ],
+      "a": 0,
+      "e": "作者最後只看得到腳背、看不到拖鞋，說大小剛剛好，表示也穿小一號拖鞋。",
+      "conceptIds": [
+        "chinese-7-1-l09-reading-comprehension"
+      ],
+      "answerVerified": false,
+      "aiInferredAnswer": true,
+      "answerAuthority": "依講義課文內容與題意推導之解析答案，非出版社官方答案卷；若取得官方答案以官方為準",
+      "fixedOptions": true,
+      "preserveOptionOrder": true,
+      "chapterTags": [
+        "chinese-7-1-lesson-09"
+      ],
+      "type": "mcq",
+      "originalQuestionType": "單選題",
+      "runtimeQuestionType": "mcq",
+      "adaptedForWeb": false,
+      "sourceType": "lecture-workbook",
+      "sourceTitle": "國中國文講義第一冊第九課〈下雨天，真好〉實力驗收站",
+      "sourcePage": 84,
+      "lifecycle": "active",
+      "intro": "最近仰光進入雨季，我看著路上行人的拖鞋，想到多年前初到緬甸工作時發生的事。\n\n緬甸的正式服裝，無論男女，一定是長到腳踝的沙龍配上紅色呢絨面的牛皮拖鞋。既然穿拖鞋的時間這麼多，舒適度就很重要。但奇怪的是，緬甸人在我眼中好「沒常識」，總喜歡買小一號的拖鞋，感覺腳跟都露在外面，看了就覺得不舒服。\n\n直到一個當地朋友解釋給我聽：「緬甸雨季長，要是拖鞋比腳長，每走一步就會將雨水濺起來，弄溼沙龍的下襬。」\n\n原來「鞋子要比腳大一點點比較好」這種想法，完全不適用生活在一年有半年是雨季地方的人。如果用我們已知的想法看待緬甸人，自然覺得他們莫名其妙，又不是說小一點的鞋子用料就可以少一點、價格便宜一點，何必那麼委屈呢？\n\n實際上，我問了其他東南亞國家的朋友，尤其是印尼人，也覺得鞋子長度不能超過腳丫子，是理所當然的「常識」。\n\n從那一刻起，我學會了＿＿＿＿。\n\n我在工作跟生活當中，每次聽到某些人鼻孔哼氣，說「這用腳底想也知道」，或是「那根本就是常識啊」，總是會為對方冒一陣冷汗，一個不知道自己認知的常識並非放諸四海皆準的人，恐怕才是最欠缺常識、被人當作笑話談論的那個。\n\n去過世界越多地方，我越覺得自己常識不足。夏天在公眾運輸工具上，若有人坐在一個位置上很久剛起身，我們一定嫌熱不會想去坐。我去埃及念書，卻發現即使旁邊還有空位，大家都會去搶別人剛剛坐過的座位，原來剛坐過的位置最涼爽，因為人的體溫只有攝氏 37 度，但外面的氣溫高達 45 度。這種埃及人一定都知道的「常識」，任何一個來自夏天不會超過 37 度國家的人，都絕對不會有。\n\n我的眼睛朝著自己的腳望去，只看得到腳背，完全看不到腳下的拖鞋，「嗯，這雙大小剛剛好啊！」我在心裡跟自己說，起身走進雨中的仰光，滿心愉悅！\n\n（改寫自褚士瑩〈大小剛好的鞋子〉）"
+    },
+    {
+      "questionId": "261220210900307",
+      "revision": 1,
+      "number": 7,
+      "displayNumber": "閱讀（三）7〔會考107〕",
+      "bankGroup": "lecture-reading",
+      "section": "講義原題｜四、閱讀測驗",
+      "originalQuestionGroup": "四、閱讀測驗",
+      "originalQuestionNumber": "閱讀（三）7〔會考107〕",
+      "q": "畫雙線處為本文主旨所在，根據前後文意脈絡，填入下列何者最恰當？",
+      "o": [
+        "不懂的事就應該問人，以免成為別人的笑柄",
+        "注重事物的本質，鞋子的實用與否比美觀更加重要",
+        "每個人的欣賞觀點不盡相同，那是和各人的性格有關",
+        "不要用自己的常識來判斷別人，並且尊重在地的生活智慧"
+      ],
+      "a": 3,
+      "e": "常識並非放諸四海皆準，不要用自己的常識判斷別人，要尊重在地生活智慧。",
+      "conceptIds": [
+        "chinese-7-1-l09-reading-comprehension"
+      ],
+      "answerVerified": false,
+      "aiInferredAnswer": true,
+      "answerAuthority": "依講義課文內容與題意推導之解析答案，非出版社官方答案卷；若取得官方答案以官方為準",
+      "fixedOptions": true,
+      "preserveOptionOrder": true,
+      "chapterTags": [
+        "chinese-7-1-lesson-09"
+      ],
+      "type": "mcq",
+      "originalQuestionType": "單選題",
+      "runtimeQuestionType": "mcq",
+      "adaptedForWeb": false,
+      "sourceType": "lecture-workbook",
+      "sourceTitle": "國中國文講義第一冊第九課〈下雨天，真好〉實力驗收站",
+      "sourcePage": 84,
+      "lifecycle": "active",
+      "intro": "最近仰光進入雨季，我看著路上行人的拖鞋，想到多年前初到緬甸工作時發生的事。\n\n緬甸的正式服裝，無論男女，一定是長到腳踝的沙龍配上紅色呢絨面的牛皮拖鞋。既然穿拖鞋的時間這麼多，舒適度就很重要。但奇怪的是，緬甸人在我眼中好「沒常識」，總喜歡買小一號的拖鞋，感覺腳跟都露在外面，看了就覺得不舒服。\n\n直到一個當地朋友解釋給我聽：「緬甸雨季長，要是拖鞋比腳長，每走一步就會將雨水濺起來，弄溼沙龍的下襬。」\n\n原來「鞋子要比腳大一點點比較好」這種想法，完全不適用生活在一年有半年是雨季地方的人。如果用我們已知的想法看待緬甸人，自然覺得他們莫名其妙，又不是說小一點的鞋子用料就可以少一點、價格便宜一點，何必那麼委屈呢？\n\n實際上，我問了其他東南亞國家的朋友，尤其是印尼人，也覺得鞋子長度不能超過腳丫子，是理所當然的「常識」。\n\n從那一刻起，我學會了＿＿＿＿。\n\n我在工作跟生活當中，每次聽到某些人鼻孔哼氣，說「這用腳底想也知道」，或是「那根本就是常識啊」，總是會為對方冒一陣冷汗，一個不知道自己認知的常識並非放諸四海皆準的人，恐怕才是最欠缺常識、被人當作笑話談論的那個。\n\n去過世界越多地方，我越覺得自己常識不足。夏天在公眾運輸工具上，若有人坐在一個位置上很久剛起身，我們一定嫌熱不會想去坐。我去埃及念書，卻發現即使旁邊還有空位，大家都會去搶別人剛剛坐過的座位，原來剛坐過的位置最涼爽，因為人的體溫只有攝氏 37 度，但外面的氣溫高達 45 度。這種埃及人一定都知道的「常識」，任何一個來自夏天不會超過 37 度國家的人，都絕對不會有。\n\n我的眼睛朝著自己的腳望去，只看得到腳背，完全看不到腳下的拖鞋，「嗯，這雙大小剛剛好啊！」我在心裡跟自己說，起身走進雨中的仰光，滿心愉悅！\n\n（改寫自褚士瑩〈大小剛好的鞋子〉）"
+    }
+  ]
+}

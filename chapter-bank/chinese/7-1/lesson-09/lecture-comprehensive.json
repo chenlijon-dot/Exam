@@ -1,0 +1,1285 @@
+{
+  "schemaVersion": 3,
+  "exam": {
+    "key": "chinese-7-1-l09-lecture-comprehensive",
+    "difficulty": "chinese-7-1-l09-lecture-comprehensive",
+    "examType": "chinese-lecture-lesson",
+    "examTypeLabel": "國文七上 第九課〈下雨天，真好〉｜講義題庫｜綜合測驗",
+    "title": "第九課〈下雨天，真好〉｜講義綜合測驗",
+    "subtitle": "國文第一冊｜講義原題｜綜合測驗｜33 題",
+    "subject": "chinese",
+    "subjectLabel": "國文",
+    "semester": "7-1",
+    "semesterLabel": "七年級上學期",
+    "unitGroup": "book-1",
+    "unitGroupLabel": "第一冊",
+    "section": "lesson-09",
+    "unit": "第九課〈下雨天，真好〉",
+    "difficultyLabel": "講義綜合測驗",
+    "scoreMode": "percent",
+    "analysisEligible": true,
+    "preserveOptionOrder": true,
+    "sourceType": "lecture-workbook",
+    "lifecycle": "active",
+    "questionCount": 33,
+    "answerAuthority": "依講義課文內容與題意推導之解析答案，非出版社官方答案卷；若取得官方答案以官方為準",
+    "sourceNote": "依 Google Drive 國中教材參考資料國文第一冊第九課〈下雨天，真好〉講義照片（p.79–84）轉錄實力驗收站原題，保留原題號與原選項順序；國字注音填寫題與語文練習非選擇題改為選擇形式以便線上作答，已逐題標示 adaptedForWeb。答案為依課文與題意推導，非官方答案卷。"
+  },
+  "questions": [
+    {
+      "questionId": "261220210900201",
+      "revision": 1,
+      "number": 1,
+      "displayNumber": "綜合1",
+      "bankGroup": "lecture-comprehensive",
+      "section": "講義原題｜三、綜合測驗",
+      "originalQuestionGroup": "三、綜合測驗",
+      "originalQuestionNumber": "綜合1",
+      "q": "下列選項，何者用字完全正確？",
+      "o": [
+        "明、亮閃爍",
+        "交際手惋",
+        "撓道而行",
+        "湖水璧藍"
+      ],
+      "a": 0,
+      "e": "明、亮閃爍用字正確。交際手腕（惋應為腕）、繞道而行（撓應為繞）、湖水碧藍（璧應為碧）。",
+      "conceptIds": [
+        "chinese-7-1-l09-character-form"
+      ],
+      "answerVerified": false,
+      "aiInferredAnswer": true,
+      "answerAuthority": "依講義課文內容與題意推導之解析答案，非出版社官方答案卷；若取得官方答案以官方為準",
+      "fixedOptions": true,
+      "preserveOptionOrder": true,
+      "chapterTags": [
+        "chinese-7-1-lesson-09"
+      ],
+      "type": "mcq",
+      "originalQuestionType": "單選題",
+      "runtimeQuestionType": "mcq",
+      "adaptedForWeb": false,
+      "sourceType": "lecture-workbook",
+      "sourceTitle": "國中國文講義第一冊第九課〈下雨天，真好〉實力驗收站",
+      "sourcePage": 79,
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "261220210900202",
+      "revision": 1,
+      "number": 2,
+      "displayNumber": "綜合2",
+      "bankGroup": "lecture-comprehensive",
+      "section": "講義原題｜三、綜合測驗",
+      "originalQuestionGroup": "三、綜合測驗",
+      "originalQuestionNumber": "綜合2",
+      "q": "下列選項「　」中的字，何組讀音前後相同？",
+      "o": [
+        "頒獎「盛」會／「盛」飯",
+        "亮「晃」晃／「晃」動",
+        "「漂」在水溝裡／「漂」白",
+        "「縫」製／「縫」紉"
+      ],
+      "a": 3,
+      "e": "縫製、縫紉的「縫」都讀ㄈㄥˊ。盛會ㄕㄥˋ／盛飯ㄔㄥˊ，亮晃晃ㄏㄨㄤˇ／晃動ㄏㄨㄤˋ，漂浮ㄆㄧㄠ／漂白ㄆㄧㄠˇ，皆不同。",
+      "conceptIds": [
+        "chinese-7-1-l09-pronunciation"
+      ],
+      "answerVerified": false,
+      "aiInferredAnswer": true,
+      "answerAuthority": "依講義課文內容與題意推導之解析答案，非出版社官方答案卷；若取得官方答案以官方為準",
+      "fixedOptions": true,
+      "preserveOptionOrder": true,
+      "chapterTags": [
+        "chinese-7-1-lesson-09"
+      ],
+      "type": "mcq",
+      "originalQuestionType": "單選題",
+      "runtimeQuestionType": "mcq",
+      "adaptedForWeb": false,
+      "sourceType": "lecture-workbook",
+      "sourceTitle": "國中國文講義第一冊第九課〈下雨天，真好〉實力驗收站",
+      "sourcePage": 79,
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "261220210900203",
+      "revision": 1,
+      "number": 3,
+      "displayNumber": "綜合3",
+      "bankGroup": "lecture-comprehensive",
+      "section": "講義原題｜三、綜合測驗",
+      "originalQuestionGroup": "三、綜合測驗",
+      "originalQuestionNumber": "綜合3",
+      "q": "下列選項「　」中的形近字，何組讀音前後不同？",
+      "o": [
+        "窗「簾」／「廉」潔",
+        "「鍊」子／磨「練」",
+        "水「溝」／「構」築",
+        "翅「膀」／「榜」樣"
+      ],
+      "a": 2,
+      "e": "水溝ㄍㄡ、構築ㄍㄡˋ，讀音不同。簾／廉皆ㄌㄧㄢˊ，鍊／練皆ㄌㄧㄢˋ，膀／榜皆ㄅㄤˇ。",
+      "conceptIds": [
+        "chinese-7-1-l09-pronunciation"
+      ],
+      "answerVerified": false,
+      "aiInferredAnswer": true,
+      "answerAuthority": "依講義課文內容與題意推導之解析答案，非出版社官方答案卷；若取得官方答案以官方為準",
+      "fixedOptions": true,
+      "preserveOptionOrder": true,
+      "chapterTags": [
+        "chinese-7-1-lesson-09"
+      ],
+      "type": "mcq",
+      "originalQuestionType": "單選題",
+      "runtimeQuestionType": "mcq",
+      "adaptedForWeb": false,
+      "sourceType": "lecture-workbook",
+      "sourceTitle": "國中國文講義第一冊第九課〈下雨天，真好〉實力驗收站",
+      "sourcePage": 79,
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "261220210900204",
+      "revision": 1,
+      "number": 4,
+      "displayNumber": "綜合4",
+      "bankGroup": "lecture-comprehensive",
+      "section": "講義原題｜三、綜合測驗",
+      "originalQuestionGroup": "三、綜合測驗",
+      "originalQuestionNumber": "綜合4",
+      "q": "下列選項「　」中的注音寫成國字後，何組字形前後相同？",
+      "o": [
+        "聲音「ㄧㄡ」揚／姿態「ㄧㄡ」雅",
+        "「ㄏㄢˋ」煙袋／個性凶「ㄏㄢˋ」",
+        "花「ㄅㄢˋ」飄落／「ㄅㄢˋ」法",
+        "寬「ㄔㄤˇ」的大廳／「ㄔㄤˇ」開心胸"
+      ],
+      "a": 3,
+      "e": "寬敞、敞開都是「敞」。悠揚／優雅、旱煙袋／凶悍、花瓣／辦法，字形皆不同。",
+      "conceptIds": [
+        "chinese-7-1-l09-character-form"
+      ],
+      "answerVerified": false,
+      "aiInferredAnswer": true,
+      "answerAuthority": "依講義課文內容與題意推導之解析答案，非出版社官方答案卷；若取得官方答案以官方為準",
+      "fixedOptions": true,
+      "preserveOptionOrder": true,
+      "chapterTags": [
+        "chinese-7-1-lesson-09"
+      ],
+      "type": "mcq",
+      "originalQuestionType": "單選題",
+      "runtimeQuestionType": "mcq",
+      "adaptedForWeb": false,
+      "sourceType": "lecture-workbook",
+      "sourceTitle": "國中國文講義第一冊第九課〈下雨天，真好〉實力驗收站",
+      "sourcePage": 79,
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "261220210900205",
+      "revision": 1,
+      "number": 5,
+      "displayNumber": "綜合5",
+      "bankGroup": "lecture-comprehensive",
+      "section": "講義原題｜三、綜合測驗",
+      "originalQuestionGroup": "三、綜合測驗",
+      "originalQuestionNumber": "綜合5",
+      "q": "「頂著雨在院子裡玩」中的「頂」字，意思與下列哪個「頂」字相同？",
+      "o": [
+        "摩「頂」放踵",
+        "「頂」撞師長",
+        "「頂」風而行",
+        "冒名「頂」替"
+      ],
+      "a": 2,
+      "e": "頂著雨、頂風而行的「頂」都是迎著、冒著的意思。",
+      "conceptIds": [
+        "chinese-7-1-l09-word-meaning"
+      ],
+      "answerVerified": false,
+      "aiInferredAnswer": true,
+      "answerAuthority": "依講義課文內容與題意推導之解析答案，非出版社官方答案卷；若取得官方答案以官方為準",
+      "fixedOptions": true,
+      "preserveOptionOrder": true,
+      "chapterTags": [
+        "chinese-7-1-lesson-09"
+      ],
+      "type": "mcq",
+      "originalQuestionType": "單選題",
+      "runtimeQuestionType": "mcq",
+      "adaptedForWeb": false,
+      "sourceType": "lecture-workbook",
+      "sourceTitle": "國中國文講義第一冊第九課〈下雨天，真好〉實力驗收站",
+      "sourcePage": 79,
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "261220210900206",
+      "revision": 1,
+      "number": 6,
+      "displayNumber": "綜合6",
+      "bankGroup": "lecture-comprehensive",
+      "section": "講義原題｜三、綜合測驗",
+      "originalQuestionGroup": "三、綜合測驗",
+      "originalQuestionNumber": "綜合6",
+      "q": "下列選項「　」中的字，何組意思前後相同？",
+      "o": [
+        "「撒」手不管／「撒」嬌",
+        "啟「蒙」老師／「蒙」上眼睛",
+        "處「所」／場「所」",
+        "「冒」著溼氣／「冒」險進取"
+      ],
+      "a": 2,
+      "e": "處所、場所的「所」都指地方。撒手是放開、撒嬌是耍賴；啟蒙是開導、蒙眼是遮蓋；冒溼氣是承受、冒險是不顧危險。",
+      "conceptIds": [
+        "chinese-7-1-l09-word-meaning"
+      ],
+      "answerVerified": false,
+      "aiInferredAnswer": true,
+      "answerAuthority": "依講義課文內容與題意推導之解析答案，非出版社官方答案卷；若取得官方答案以官方為準",
+      "fixedOptions": true,
+      "preserveOptionOrder": true,
+      "chapterTags": [
+        "chinese-7-1-lesson-09"
+      ],
+      "type": "mcq",
+      "originalQuestionType": "單選題",
+      "runtimeQuestionType": "mcq",
+      "adaptedForWeb": false,
+      "sourceType": "lecture-workbook",
+      "sourceTitle": "國中國文講義第一冊第九課〈下雨天，真好〉實力驗收站",
+      "sourcePage": 79,
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "261220210900207",
+      "revision": 1,
+      "number": 7,
+      "displayNumber": "綜合7",
+      "bankGroup": "lecture-comprehensive",
+      "section": "講義原題｜三、綜合測驗",
+      "originalQuestionGroup": "三、綜合測驗",
+      "originalQuestionNumber": "綜合7",
+      "q": "下列文句「　」中的詞語，何者使用錯誤？",
+      "o": [
+        "李老師以活潑的教學方法，帶領我們進入生物的神奇世界，是我最尊敬的生物「啟蒙」老師",
+        "忙碌了一天之後，我們在「熹微」的光線中，伴著夕陽回家了",
+        "她每次看見流浪狗，同情心便油然而生，真是「菩薩」心腸",
+        "我徘徊在青青池畔，看著池中朵朵蓮花初綻，遠處還飄來「悠揚」的笛聲"
+      ],
+      "a": 1,
+      "e": "熹微指清晨天色微亮，不能形容夕陽時的光線。",
+      "conceptIds": [
+        "chinese-7-1-l09-word-usage"
+      ],
+      "answerVerified": false,
+      "aiInferredAnswer": true,
+      "answerAuthority": "依講義課文內容與題意推導之解析答案，非出版社官方答案卷；若取得官方答案以官方為準",
+      "fixedOptions": true,
+      "preserveOptionOrder": true,
+      "chapterTags": [
+        "chinese-7-1-lesson-09"
+      ],
+      "type": "mcq",
+      "originalQuestionType": "單選題",
+      "runtimeQuestionType": "mcq",
+      "adaptedForWeb": false,
+      "sourceType": "lecture-workbook",
+      "sourceTitle": "國中國文講義第一冊第九課〈下雨天，真好〉實力驗收站",
+      "sourcePage": 79,
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "261220210900208",
+      "revision": 1,
+      "number": 8,
+      "displayNumber": "綜合8",
+      "bankGroup": "lecture-comprehensive",
+      "section": "講義原題｜三、綜合測驗",
+      "originalQuestionGroup": "三、綜合測驗",
+      "originalQuestionNumber": "綜合8",
+      "q": "下列文句「　」中的詞語經調整語序後，何者文意改變？",
+      "o": [
+        "他的嗜好是「玩賞」宜興茶壺：賞玩",
+        "他反應敏捷，十分「機靈」：靈機",
+        "這件衣服的「剪裁」很合宜：裁剪",
+        "他的善行「聞名」國際：名聞"
+      ],
+      "a": 1,
+      "e": "機靈是聰明敏捷，靈機是靈活的心思，意思改變。其餘三組意思相近。",
+      "conceptIds": [
+        "chinese-7-1-l09-word-meaning"
+      ],
+      "answerVerified": false,
+      "aiInferredAnswer": true,
+      "answerAuthority": "依講義課文內容與題意推導之解析答案，非出版社官方答案卷；若取得官方答案以官方為準",
+      "fixedOptions": true,
+      "preserveOptionOrder": true,
+      "chapterTags": [
+        "chinese-7-1-lesson-09"
+      ],
+      "type": "mcq",
+      "originalQuestionType": "單選題",
+      "runtimeQuestionType": "mcq",
+      "adaptedForWeb": false,
+      "sourceType": "lecture-workbook",
+      "sourceTitle": "國中國文講義第一冊第九課〈下雨天，真好〉實力驗收站",
+      "sourcePage": 79,
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "261220210900209",
+      "revision": 1,
+      "number": 9,
+      "displayNumber": "綜合9",
+      "bankGroup": "lecture-comprehensive",
+      "section": "講義原題｜三、綜合測驗",
+      "originalQuestionGroup": "三、綜合測驗",
+      "originalQuestionNumber": "綜合9",
+      "q": "下列文句「　」中的成語，何者使用正確？",
+      "o": [
+        "屋裡新添購的家具真是「美輪美奐」",
+        "這塊衣料「溫柔敦厚」，觸感很好",
+        "老師長得「慈眉善目」，很受同學敬愛",
+        "每到假日，他總是帶著「梅妻鶴子」，全家一起出遊"
+      ],
+      "a": 2,
+      "e": "慈眉善目形容面容慈祥，用法正確。美輪美奐形容房屋高大華美；溫柔敦厚形容人性情；梅妻鶴子指隱居生活。",
+      "conceptIds": [
+        "chinese-7-1-l09-idiom"
+      ],
+      "answerVerified": false,
+      "aiInferredAnswer": true,
+      "answerAuthority": "依講義課文內容與題意推導之解析答案，非出版社官方答案卷；若取得官方答案以官方為準",
+      "fixedOptions": true,
+      "preserveOptionOrder": true,
+      "chapterTags": [
+        "chinese-7-1-lesson-09"
+      ],
+      "type": "mcq",
+      "originalQuestionType": "單選題",
+      "runtimeQuestionType": "mcq",
+      "adaptedForWeb": false,
+      "sourceType": "lecture-workbook",
+      "sourceTitle": "國中國文講義第一冊第九課〈下雨天，真好〉實力驗收站",
+      "sourcePage": 79,
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "261220210900210",
+      "revision": 1,
+      "number": 10,
+      "displayNumber": "綜合10〔進階〕",
+      "bankGroup": "lecture-comprehensive",
+      "section": "講義原題｜三、綜合測驗",
+      "originalQuestionGroup": "三、綜合測驗",
+      "originalQuestionNumber": "綜合10〔進階〕",
+      "q": "「礎潤而雨」之於「一葉知秋」的關係，猶如「血流漂杵」之於下列何者？",
+      "o": [
+        "淒風苦雨",
+        "櫛風沐雨",
+        "腥風血雨",
+        "風調雨順"
+      ],
+      "a": 2,
+      "e": "礎潤而雨與一葉知秋都指由徵兆預知變化；血流漂杵與腥風血雨都形容殺戮慘烈。",
+      "conceptIds": [
+        "chinese-7-1-l09-idiom"
+      ],
+      "answerVerified": false,
+      "aiInferredAnswer": true,
+      "answerAuthority": "依講義課文內容與題意推導之解析答案，非出版社官方答案卷；若取得官方答案以官方為準",
+      "fixedOptions": true,
+      "preserveOptionOrder": true,
+      "chapterTags": [
+        "chinese-7-1-lesson-09"
+      ],
+      "type": "mcq",
+      "originalQuestionType": "單選題",
+      "runtimeQuestionType": "mcq",
+      "adaptedForWeb": false,
+      "sourceType": "lecture-workbook",
+      "sourceTitle": "國中國文講義第一冊第九課〈下雨天，真好〉實力驗收站",
+      "sourcePage": 80,
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "261220210900211",
+      "revision": 1,
+      "number": 11,
+      "displayNumber": "綜合11",
+      "bankGroup": "lecture-comprehensive",
+      "section": "講義原題｜三、綜合測驗",
+      "originalQuestionGroup": "三、綜合測驗",
+      "originalQuestionNumber": "綜合11",
+      "q": "下列文句，何者用字最為精簡？",
+      "o": [
+        "百貨公司週年慶活動，吸引許多人駐足停留觀看",
+        "在薄霧瀰漫中，依稀彷彿還可以看見陽明山",
+        "他一直沉溺陷入在過去的傷痛中，無法振作起來",
+        "孤單的她，徘徊在十字路口，不知何去何從"
+      ],
+      "a": 3,
+      "e": "駐足停留觀看、依稀彷彿、沉溺陷入都有詞語重複；徘徊一句無贅字。",
+      "conceptIds": [
+        "chinese-7-1-l09-word-usage"
+      ],
+      "answerVerified": false,
+      "aiInferredAnswer": true,
+      "answerAuthority": "依講義課文內容與題意推導之解析答案，非出版社官方答案卷；若取得官方答案以官方為準",
+      "fixedOptions": true,
+      "preserveOptionOrder": true,
+      "chapterTags": [
+        "chinese-7-1-lesson-09"
+      ],
+      "type": "mcq",
+      "originalQuestionType": "單選題",
+      "runtimeQuestionType": "mcq",
+      "adaptedForWeb": false,
+      "sourceType": "lecture-workbook",
+      "sourceTitle": "國中國文講義第一冊第九課〈下雨天，真好〉實力驗收站",
+      "sourcePage": 80,
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "261220210900212",
+      "revision": 1,
+      "number": 12,
+      "displayNumber": "綜合12",
+      "bankGroup": "lecture-comprehensive",
+      "section": "講義原題｜三、綜合測驗",
+      "originalQuestionGroup": "三、綜合測驗",
+      "originalQuestionNumber": "綜合12",
+      "q": "下列選項「　」中的字，何者詞性為副詞？",
+      "o": [
+        "慈眉善「目」",
+        "青「布」圍裙",
+        "雨嘩嘩的「越」下越大",
+        "碧藍如「玉」"
+      ],
+      "a": 2,
+      "e": "越下越大的「越」修飾下雨程度，是副詞。目、布、玉皆為名詞。",
+      "conceptIds": [
+        "chinese-7-1-l09-grammar"
+      ],
+      "answerVerified": false,
+      "aiInferredAnswer": true,
+      "answerAuthority": "依講義課文內容與題意推導之解析答案，非出版社官方答案卷；若取得官方答案以官方為準",
+      "fixedOptions": true,
+      "preserveOptionOrder": true,
+      "chapterTags": [
+        "chinese-7-1-lesson-09"
+      ],
+      "type": "mcq",
+      "originalQuestionType": "單選題",
+      "runtimeQuestionType": "mcq",
+      "adaptedForWeb": false,
+      "sourceType": "lecture-workbook",
+      "sourceTitle": "國中國文講義第一冊第九課〈下雨天，真好〉實力驗收站",
+      "sourcePage": 80,
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "261220210900213",
+      "revision": 1,
+      "number": 13,
+      "displayNumber": "綜合13",
+      "bankGroup": "lecture-comprehensive",
+      "section": "講義原題｜三、綜合測驗",
+      "originalQuestionGroup": "三、綜合測驗",
+      "originalQuestionNumber": "綜合13",
+      "q": "下列文句，何者使用了轉化修辭技巧？",
+      "o": [
+        "屋裡掛滿萬國旗似的溼衣服",
+        "她的額角方方正正，眉毛細細長長",
+        "大理花與劍蘭搶著開",
+        "然而誰能不長大呢？"
+      ],
+      "a": 2,
+      "e": "花搶著開，把花當成人來寫，是擬人化的轉化修辭。",
+      "conceptIds": [
+        "chinese-7-1-l09-rhetoric"
+      ],
+      "answerVerified": false,
+      "aiInferredAnswer": true,
+      "answerAuthority": "依講義課文內容與題意推導之解析答案，非出版社官方答案卷；若取得官方答案以官方為準",
+      "fixedOptions": true,
+      "preserveOptionOrder": true,
+      "chapterTags": [
+        "chinese-7-1-lesson-09"
+      ],
+      "type": "mcq",
+      "originalQuestionType": "單選題",
+      "runtimeQuestionType": "mcq",
+      "adaptedForWeb": false,
+      "sourceType": "lecture-workbook",
+      "sourceTitle": "國中國文講義第一冊第九課〈下雨天，真好〉實力驗收站",
+      "sourcePage": 80,
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "261220210900214",
+      "revision": 1,
+      "number": 14,
+      "displayNumber": "綜合14",
+      "bankGroup": "lecture-comprehensive",
+      "section": "講義原題｜三、綜合測驗",
+      "originalQuestionGroup": "三、綜合測驗",
+      "originalQuestionNumber": "綜合14",
+      "q": "下雨天，真好一文中，充滿了琦君對母親的描寫，下列何者不是描寫作者母親慈祥溫厚的形象？",
+      "o": [
+        "那時在浙江永嘉老家，我才六歲，睡在母親暖和的手臂彎裡",
+        "因為下雨天長工不下田，母親不用老早起來做飯，可以在熱被窩裡多躺會兒",
+        "母親閉著眼睛，給我講雨天的故事",
+        "（母親）又連忙盛一大碗滿滿的白米飯，請瞎子先生吃，再給他一大包的米"
+      ],
+      "a": 1,
+      "e": "母親不用早起是下雨天的情形，不是描寫母親慈祥溫厚的形象；其餘皆寫母親的慈愛。",
+      "conceptIds": [
+        "chinese-7-1-l09-text-comprehension"
+      ],
+      "answerVerified": false,
+      "aiInferredAnswer": true,
+      "answerAuthority": "依講義課文內容與題意推導之解析答案，非出版社官方答案卷；若取得官方答案以官方為準",
+      "fixedOptions": true,
+      "preserveOptionOrder": true,
+      "chapterTags": [
+        "chinese-7-1-lesson-09"
+      ],
+      "type": "mcq",
+      "originalQuestionType": "單選題",
+      "runtimeQuestionType": "mcq",
+      "adaptedForWeb": false,
+      "sourceType": "lecture-workbook",
+      "sourceTitle": "國中國文講義第一冊第九課〈下雨天，真好〉實力驗收站",
+      "sourcePage": 80,
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "261220210900215",
+      "revision": 1,
+      "number": 15,
+      "displayNumber": "綜合15",
+      "bankGroup": "lecture-comprehensive",
+      "section": "講義原題｜三、綜合測驗",
+      "originalQuestionGroup": "三、綜合測驗",
+      "originalQuestionNumber": "綜合15",
+      "q": "「雨嘩嘩的越下越大，瞎子先生的鼓咚咚咚咚的也敲得越起勁。」關於這句話，下列說明何者錯誤？",
+      "o": [
+        "描寫作者家中在下雨天時，觀賞鼓兒詞表演的情形",
+        "包含聽覺與觸覺的摹寫",
+        "屋外的雨嘩嘩的聲響，和屋內鼓聲相呼應",
+        "生動描繪瞎子先生表演的模樣，令人有身歷其境之感"
+      ],
+      "a": 1,
+      "e": "嘩嘩、咚咚都是聲音，只有聽覺摹寫，沒有觸覺。",
+      "conceptIds": [
+        "chinese-7-1-l09-text-comprehension"
+      ],
+      "answerVerified": false,
+      "aiInferredAnswer": true,
+      "answerAuthority": "依講義課文內容與題意推導之解析答案，非出版社官方答案卷；若取得官方答案以官方為準",
+      "fixedOptions": true,
+      "preserveOptionOrder": true,
+      "chapterTags": [
+        "chinese-7-1-lesson-09"
+      ],
+      "type": "mcq",
+      "originalQuestionType": "單選題",
+      "runtimeQuestionType": "mcq",
+      "adaptedForWeb": false,
+      "sourceType": "lecture-workbook",
+      "sourceTitle": "國中國文講義第一冊第九課〈下雨天，真好〉實力驗收站",
+      "sourcePage": 80,
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "261220210900216",
+      "revision": 1,
+      "number": 16,
+      "displayNumber": "綜合16",
+      "bankGroup": "lecture-comprehensive",
+      "section": "講義原題｜三、綜合測驗",
+      "originalQuestionGroup": "三、綜合測驗",
+      "originalQuestionNumber": "綜合16",
+      "q": "「雨下得越來越大。母親一起床，我也跟著起來，顧不得吃早飯，就套上叔叔的舊皮靴，頂著雨在院子裡玩。」這段文字描寫出作者的何種心情？",
+      "o": [
+        "迫不及待到雨中玩耍",
+        "因母親陪自己而喜悅",
+        "擔心大雨影響外出時間",
+        "對於送皮靴的叔叔心懷感激"
+      ],
+      "a": 0,
+      "e": "顧不得吃早飯就套上皮靴頂雨去玩，寫出迫不及待的心情。",
+      "conceptIds": [
+        "chinese-7-1-l09-text-comprehension"
+      ],
+      "answerVerified": false,
+      "aiInferredAnswer": true,
+      "answerAuthority": "依講義課文內容與題意推導之解析答案，非出版社官方答案卷；若取得官方答案以官方為準",
+      "fixedOptions": true,
+      "preserveOptionOrder": true,
+      "chapterTags": [
+        "chinese-7-1-lesson-09"
+      ],
+      "type": "mcq",
+      "originalQuestionType": "單選題",
+      "runtimeQuestionType": "mcq",
+      "adaptedForWeb": false,
+      "sourceType": "lecture-workbook",
+      "sourceTitle": "國中國文講義第一冊第九課〈下雨天，真好〉實力驗收站",
+      "sourcePage": 80,
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "261220210900217",
+      "revision": 1,
+      "number": 17,
+      "displayNumber": "綜合17",
+      "bankGroup": "lecture-comprehensive",
+      "section": "講義原題｜三、綜合測驗",
+      "originalQuestionGroup": "三、綜合測驗",
+      "originalQuestionNumber": "綜合17",
+      "q": "下列何者不是琦君喜愛下雨天的原因？",
+      "o": [
+        "在雨天就能獲得長輩和長工們的寵愛及關注",
+        "「下雨天」代表有吃有玩的歡樂美好童年",
+        "雨天時，母親不用早起做飯，可以陪伴作者在院子裡玩小木船",
+        "母親不必早起，可以賴著母親要她講故事"
+      ],
+      "a": 2,
+      "e": "母親不用早起是陪作者在被窩裡講故事，不是陪作者在院子裡玩小木船。",
+      "conceptIds": [
+        "chinese-7-1-l09-text-comprehension"
+      ],
+      "answerVerified": false,
+      "aiInferredAnswer": true,
+      "answerAuthority": "依講義課文內容與題意推導之解析答案，非出版社官方答案卷；若取得官方答案以官方為準",
+      "fixedOptions": true,
+      "preserveOptionOrder": true,
+      "chapterTags": [
+        "chinese-7-1-lesson-09"
+      ],
+      "type": "mcq",
+      "originalQuestionType": "單選題",
+      "runtimeQuestionType": "mcq",
+      "adaptedForWeb": false,
+      "sourceType": "lecture-workbook",
+      "sourceTitle": "國中國文講義第一冊第九課〈下雨天，真好〉實力驗收站",
+      "sourcePage": 80,
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "261220210900218",
+      "revision": 1,
+      "number": 18,
+      "displayNumber": "綜合18",
+      "bankGroup": "lecture-comprehensive",
+      "section": "講義原題｜三、綜合測驗",
+      "originalQuestionGroup": "三、綜合測驗",
+      "originalQuestionNumber": "綜合18",
+      "q": "「院子裡各種花木，經雨一淋，新綠的枝子頑皮的張開翅膀，托著嬌豔的花朵。」下列何者最適合用來形容句中的花木？",
+      "o": [
+        "含苞待放",
+        "生意盎然",
+        "落花滿地",
+        "斷枝殘幹"
+      ],
+      "a": 1,
+      "e": "新綠枝子托著嬌豔花朵，充滿生機，是生意盎然。",
+      "conceptIds": [
+        "chinese-7-1-l09-text-comprehension"
+      ],
+      "answerVerified": false,
+      "aiInferredAnswer": true,
+      "answerAuthority": "依講義課文內容與題意推導之解析答案，非出版社官方答案卷；若取得官方答案以官方為準",
+      "fixedOptions": true,
+      "preserveOptionOrder": true,
+      "chapterTags": [
+        "chinese-7-1-lesson-09"
+      ],
+      "type": "mcq",
+      "originalQuestionType": "單選題",
+      "runtimeQuestionType": "mcq",
+      "adaptedForWeb": false,
+      "sourceType": "lecture-workbook",
+      "sourceTitle": "國中國文講義第一冊第九課〈下雨天，真好〉實力驗收站",
+      "sourcePage": 80,
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "261220210900219",
+      "revision": 1,
+      "number": 19,
+      "displayNumber": "綜合19",
+      "bankGroup": "lecture-comprehensive",
+      "section": "講義原題｜三、綜合測驗",
+      "originalQuestionGroup": "三、綜合測驗",
+      "originalQuestionNumber": "綜合19",
+      "q": "「那些有趣的好時光啊，我要用雨珠的鍊子把它串起來，繞在手腕上。」關於這句話的敘述，下列何者正確？",
+      "o": [
+        "表現出作者的成熟冷靜",
+        "「雨珠的鍊子」是指作者童年玩的遊戲",
+        "可知作者對雨天充滿許多美好而不願割捨的回憶",
+        "作者想把雨珠的鍊子繞在手腕上，是因為不想遺忘曾在雨中聽到的悠揚笛聲"
+      ],
+      "a": 2,
+      "e": "把好時光串起來繞在手腕上，表現對雨天美好回憶的不捨與珍藏。",
+      "conceptIds": [
+        "chinese-7-1-l09-text-comprehension"
+      ],
+      "answerVerified": false,
+      "aiInferredAnswer": true,
+      "answerAuthority": "依講義課文內容與題意推導之解析答案，非出版社官方答案卷；若取得官方答案以官方為準",
+      "fixedOptions": true,
+      "preserveOptionOrder": true,
+      "chapterTags": [
+        "chinese-7-1-lesson-09"
+      ],
+      "type": "mcq",
+      "originalQuestionType": "單選題",
+      "runtimeQuestionType": "mcq",
+      "adaptedForWeb": false,
+      "sourceType": "lecture-workbook",
+      "sourceTitle": "國中國文講義第一冊第九課〈下雨天，真好〉實力驗收站",
+      "sourcePage": 80,
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "261220210900220",
+      "revision": 1,
+      "number": 20,
+      "displayNumber": "綜合20",
+      "bankGroup": "lecture-comprehensive",
+      "section": "講義原題｜三、綜合測驗",
+      "originalQuestionGroup": "三、綜合測驗",
+      "originalQuestionNumber": "綜合20",
+      "q": "「天亮了，聽到瓦背上嘩嘩的雨聲，我就放了心。因為下雨天長工不下田，母親不用老早起來做飯，可以在熱被窩裡多躺會兒。我捨不得再睡，也不讓母親睡，吵著要她講故事。」根據這段文字，下列何者不是作者在下雨時「放了心」的原因？",
+      "o": [
+        "工人可以休息，不用工作",
+        "作者母親可以不用一大早起床",
+        "作者可以聽母親講故事",
+        "作者可以在被窩中多睡一點"
+      ],
+      "a": 3,
+      "e": "作者捨不得再睡、吵著要母親講故事，並非想多睡一點。",
+      "conceptIds": [
+        "chinese-7-1-l09-text-comprehension"
+      ],
+      "answerVerified": false,
+      "aiInferredAnswer": true,
+      "answerAuthority": "依講義課文內容與題意推導之解析答案，非出版社官方答案卷；若取得官方答案以官方為準",
+      "fixedOptions": true,
+      "preserveOptionOrder": true,
+      "chapterTags": [
+        "chinese-7-1-lesson-09"
+      ],
+      "type": "mcq",
+      "originalQuestionType": "單選題",
+      "runtimeQuestionType": "mcq",
+      "adaptedForWeb": false,
+      "sourceType": "lecture-workbook",
+      "sourceTitle": "國中國文講義第一冊第九課〈下雨天，真好〉實力驗收站",
+      "sourcePage": 80,
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "261220210900221",
+      "revision": 1,
+      "number": 21,
+      "displayNumber": "綜合21",
+      "bankGroup": "lecture-comprehensive",
+      "section": "講義原題｜三、綜合測驗",
+      "originalQuestionGroup": "三、綜合測驗",
+      "originalQuestionNumber": "綜合21",
+      "q": "「我望著母親的臉，她的額角方方正正，眉毛細細長長，眼睛瞇成一條線。我的啟蒙老師說菩薩慈眉善目，母親的長相一定就跟菩薩一樣。」作者認為母親的長相與菩薩一樣的原因為何？",
+      "o": [
+        "啟蒙老師曾向作者提及",
+        "母親的心地善良又慈祥",
+        "母親盡心盡力照顧父親",
+        "母親擁有美麗的外貌"
+      ],
+      "a": 1,
+      "e": "母親慈眉善目、心地善良慈祥，如同菩薩。",
+      "conceptIds": [
+        "chinese-7-1-l09-text-comprehension"
+      ],
+      "answerVerified": false,
+      "aiInferredAnswer": true,
+      "answerAuthority": "依講義課文內容與題意推導之解析答案，非出版社官方答案卷；若取得官方答案以官方為準",
+      "fixedOptions": true,
+      "preserveOptionOrder": true,
+      "chapterTags": [
+        "chinese-7-1-lesson-09"
+      ],
+      "type": "mcq",
+      "originalQuestionType": "單選題",
+      "runtimeQuestionType": "mcq",
+      "adaptedForWeb": false,
+      "sourceType": "lecture-workbook",
+      "sourceTitle": "國中國文講義第一冊第九課〈下雨天，真好〉實力驗收站",
+      "sourcePage": 81,
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "261220210900222",
+      "revision": 1,
+      "number": 22,
+      "displayNumber": "綜合22",
+      "bankGroup": "lecture-comprehensive",
+      "section": "講義原題｜三、綜合測驗",
+      "originalQuestionGroup": "三、綜合測驗",
+      "originalQuestionNumber": "綜合22",
+      "q": "關於下雨天，真好一文，下列說明何者錯誤？",
+      "o": [
+        "作者的父親不喜歡熱鬧，所以當大家都在聽戲的時候，他寧可一個人躲進書房中，作起他的詩來",
+        "下雨天，家中的長工們不用下田，作者因此得到許多人的關注和愛護，是作者喜歡下雨天的原因之一",
+        "作者不喜歡長大，因為長大之後就不能窩在家中玩耍",
+        "作者藉某次在杭州西湖畔雨中聽聞的笛聲，表達了對童年消逝的淒涼寂寞之感"
+      ],
+      "a": 2,
+      "e": "作者感嘆誰能不長大、不能永遠沉浸雨的歡樂，並非因為長大不能窩在家中玩耍。",
+      "conceptIds": [
+        "chinese-7-1-l09-text-comprehension"
+      ],
+      "answerVerified": false,
+      "aiInferredAnswer": true,
+      "answerAuthority": "依講義課文內容與題意推導之解析答案，非出版社官方答案卷；若取得官方答案以官方為準",
+      "fixedOptions": true,
+      "preserveOptionOrder": true,
+      "chapterTags": [
+        "chinese-7-1-lesson-09"
+      ],
+      "type": "mcq",
+      "originalQuestionType": "單選題",
+      "runtimeQuestionType": "mcq",
+      "adaptedForWeb": false,
+      "sourceType": "lecture-workbook",
+      "sourceTitle": "國中國文講義第一冊第九課〈下雨天，真好〉實力驗收站",
+      "sourcePage": 81,
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "261220210900223",
+      "revision": 1,
+      "number": 23,
+      "displayNumber": "綜合23",
+      "bankGroup": "lecture-comprehensive",
+      "section": "講義原題｜三、綜合測驗",
+      "originalQuestionGroup": "三、綜合測驗",
+      "originalQuestionNumber": "綜合23",
+      "q": "「五月黃梅天，到處黏糊糊的，母親走進走出的抱怨，父親卻端著宜興茶壺，坐在廊下賞雨。」對於同樣的雨天，父親欣賞，母親卻抱怨連連，這種情形最適合用下列哪一句俗諺來形容？",
+      "o": [
+        "青菜蘿蔔各有所好",
+        "癩蝦蟆想吃天鵝肉",
+        "急驚風遇著慢郎中",
+        "三十年風水輪流轉"
+      ],
+      "a": 0,
+      "e": "同一雨天，父親欣賞、母親抱怨，是各人喜好不同，青菜蘿蔔各有所好。",
+      "conceptIds": [
+        "chinese-7-1-l09-idiom"
+      ],
+      "answerVerified": false,
+      "aiInferredAnswer": true,
+      "answerAuthority": "依講義課文內容與題意推導之解析答案，非出版社官方答案卷；若取得官方答案以官方為準",
+      "fixedOptions": true,
+      "preserveOptionOrder": true,
+      "chapterTags": [
+        "chinese-7-1-lesson-09"
+      ],
+      "type": "mcq",
+      "originalQuestionType": "單選題",
+      "runtimeQuestionType": "mcq",
+      "adaptedForWeb": false,
+      "sourceType": "lecture-workbook",
+      "sourceTitle": "國中國文講義第一冊第九課〈下雨天，真好〉實力驗收站",
+      "sourcePage": 81,
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "261220210900224",
+      "revision": 1,
+      "number": 24,
+      "displayNumber": "綜合24",
+      "bankGroup": "lecture-comprehensive",
+      "section": "講義原題｜三、綜合測驗",
+      "originalQuestionGroup": "三、綜合測驗",
+      "originalQuestionNumber": "綜合24",
+      "q": "「如果我一直不長大，就可以永遠沉浸在雨的歡樂中。然而誰能不長大呢？」作者的心情與下列何者最相近？",
+      "o": [
+        "面對即將來臨的考試，我一定會全力以赴，爭取第一",
+        "翻開紀念冊，泛黃的照片說明著歲月的故事，然而，過去的時光真能追得回嗎",
+        "愛情的心，就像青蘋果的心，酸酸甜甜，珍藏在我記憶的珠寶盒裡",
+        "看著她的身影逐漸遠去，我不禁開始期待起下次的相見"
+      ],
+      "a": 1,
+      "e": "感嘆時光一去不返、童年歡樂無法重來，與翻紀念冊追問過去時光能否追回最相近。",
+      "conceptIds": [
+        "chinese-7-1-l09-text-comprehension"
+      ],
+      "answerVerified": false,
+      "aiInferredAnswer": true,
+      "answerAuthority": "依講義課文內容與題意推導之解析答案，非出版社官方答案卷；若取得官方答案以官方為準",
+      "fixedOptions": true,
+      "preserveOptionOrder": true,
+      "chapterTags": [
+        "chinese-7-1-lesson-09"
+      ],
+      "type": "mcq",
+      "originalQuestionType": "單選題",
+      "runtimeQuestionType": "mcq",
+      "adaptedForWeb": false,
+      "sourceType": "lecture-workbook",
+      "sourceTitle": "國中國文講義第一冊第九課〈下雨天，真好〉實力驗收站",
+      "sourcePage": 81,
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "261220210900225",
+      "revision": 1,
+      "number": 25,
+      "displayNumber": "綜合25",
+      "bankGroup": "lecture-comprehensive",
+      "section": "講義原題｜三、綜合測驗",
+      "originalQuestionGroup": "三、綜合測驗",
+      "originalQuestionNumber": "綜合25",
+      "q": "「聽得放鶴亭中響起了悠揚的笛聲。那是許多年前的事了，笛聲低沉而遙遠，然而我卻仍能依稀聽見，在雨中。……」這段文字所表現的情感，最適合用下列何者來形容？",
+      "o": [
+        "舉棋不定",
+        "欣喜若狂",
+        "悵然若失",
+        "患得患失"
+      ],
+      "a": 2,
+      "e": "笛聲低沉遙遠、依稀聽見，表現回憶童年消逝的悵然若失。",
+      "conceptIds": [
+        "chinese-7-1-l09-text-comprehension"
+      ],
+      "answerVerified": false,
+      "aiInferredAnswer": true,
+      "answerAuthority": "依講義課文內容與題意推導之解析答案，非出版社官方答案卷；若取得官方答案以官方為準",
+      "fixedOptions": true,
+      "preserveOptionOrder": true,
+      "chapterTags": [
+        "chinese-7-1-lesson-09"
+      ],
+      "type": "mcq",
+      "originalQuestionType": "單選題",
+      "runtimeQuestionType": "mcq",
+      "adaptedForWeb": false,
+      "sourceType": "lecture-workbook",
+      "sourceTitle": "國中國文講義第一冊第九課〈下雨天，真好〉實力驗收站",
+      "sourcePage": 81,
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "261220210900226",
+      "revision": 1,
+      "number": 26,
+      "displayNumber": "綜合26〔進階〕",
+      "bankGroup": "lecture-comprehensive",
+      "section": "講義原題｜三、綜合測驗",
+      "originalQuestionGroup": "三、綜合測驗",
+      "originalQuestionNumber": "綜合26〔進階〕",
+      "q": "關於下雨天，真好一文，下列分析何者正確？",
+      "o": [
+        "為抒情文，描寫順序由過去到現在，依照時間的先後，屬於順敘法",
+        "以「啊，好極了！又是個下雨天」為主線，著重對雨景的描繪",
+        "以童年的歡樂回憶為主調，寫出一件件和雨有關的趣事",
+        "作者除了沉浸在雨天美好的回憶中，也抱怨雨天給人的不適感"
+      ],
+      "a": 2,
+      "e": "全文以童年雨天趣事為主調，寫母親講故事、玩小木船、聽鼓兒詞等回憶。",
+      "conceptIds": [
+        "chinese-7-1-l09-text-comprehension"
+      ],
+      "answerVerified": false,
+      "aiInferredAnswer": true,
+      "answerAuthority": "依講義課文內容與題意推導之解析答案，非出版社官方答案卷；若取得官方答案以官方為準",
+      "fixedOptions": true,
+      "preserveOptionOrder": true,
+      "chapterTags": [
+        "chinese-7-1-lesson-09"
+      ],
+      "type": "mcq",
+      "originalQuestionType": "單選題",
+      "runtimeQuestionType": "mcq",
+      "adaptedForWeb": false,
+      "sourceType": "lecture-workbook",
+      "sourceTitle": "國中國文講義第一冊第九課〈下雨天，真好〉實力驗收站",
+      "sourcePage": 81,
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "261220210900227",
+      "revision": 1,
+      "number": 27,
+      "displayNumber": "綜合27",
+      "bankGroup": "lecture-comprehensive",
+      "section": "講義原題｜三、綜合測驗",
+      "originalQuestionGroup": "三、綜合測驗",
+      "originalQuestionNumber": "綜合27",
+      "q": "「在夜雨中與家人圍爐閒談，幾乎都不會拌嘴；在夜雨中專心攻讀，身心會超常的熨貼；在夜雨中思念友人，會思念到立即尋筆寫信；在夜雨中挑燈作文，文字也會變得滋潤蘊藉。」（余秋雨〈文化苦旅〉）下列何者最適合用來作為這段文字的標題？",
+      "o": [
+        "夜雨中的溫馨自適",
+        "夜雨令人心生寂寥",
+        "夜雨時容易思念友人",
+        "夜雨激起創作靈感"
+      ],
+      "a": 0,
+      "e": "圍爐閒談、攻讀熨貼、思念寫信、挑燈作文，寫夜雨中的溫馨自適。",
+      "conceptIds": [
+        "chinese-7-1-l09-reading-comprehension"
+      ],
+      "answerVerified": false,
+      "aiInferredAnswer": true,
+      "answerAuthority": "依講義課文內容與題意推導之解析答案，非出版社官方答案卷；若取得官方答案以官方為準",
+      "fixedOptions": true,
+      "preserveOptionOrder": true,
+      "chapterTags": [
+        "chinese-7-1-lesson-09"
+      ],
+      "type": "mcq",
+      "originalQuestionType": "單選題",
+      "runtimeQuestionType": "mcq",
+      "adaptedForWeb": false,
+      "sourceType": "lecture-workbook",
+      "sourceTitle": "國中國文講義第一冊第九課〈下雨天，真好〉實力驗收站",
+      "sourcePage": 81,
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "261220210900228",
+      "revision": 1,
+      "number": 28,
+      "displayNumber": "綜合28",
+      "bankGroup": "lecture-comprehensive",
+      "section": "講義原題｜三、綜合測驗",
+      "originalQuestionGroup": "三、綜合測驗",
+      "originalQuestionNumber": "綜合28",
+      "q": "「午睡在雷聲中醒來，脆急沉厚的聲音響在囚房外。一場大雨應該就會接著而來的；我聞得出雨的味道。」（陳列〈無怨〉）關於這段文字，下列說明何者正確？",
+      "o": [
+        "作者在夢中入獄",
+        "囚房外正在下著雷雨",
+        "囚房外雨聲大作讓作者轉醒",
+        "作者憑經驗推測即將下雨"
+      ],
+      "a": 3,
+      "e": "雷聲響起、聞得出雨的味道，作者推測大雨將至，尚未真正下雨。",
+      "conceptIds": [
+        "chinese-7-1-l09-reading-comprehension"
+      ],
+      "answerVerified": false,
+      "aiInferredAnswer": true,
+      "answerAuthority": "依講義課文內容與題意推導之解析答案，非出版社官方答案卷；若取得官方答案以官方為準",
+      "fixedOptions": true,
+      "preserveOptionOrder": true,
+      "chapterTags": [
+        "chinese-7-1-lesson-09"
+      ],
+      "type": "mcq",
+      "originalQuestionType": "單選題",
+      "runtimeQuestionType": "mcq",
+      "adaptedForWeb": false,
+      "sourceType": "lecture-workbook",
+      "sourceTitle": "國中國文講義第一冊第九課〈下雨天，真好〉實力驗收站",
+      "sourcePage": 81,
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "261220210900229",
+      "revision": 1,
+      "number": 29,
+      "displayNumber": "綜合29〔進階〕",
+      "bankGroup": "lecture-comprehensive",
+      "section": "講義原題｜三、綜合測驗",
+      "originalQuestionGroup": "三、綜合測驗",
+      "originalQuestionNumber": "綜合29〔進階〕",
+      "q": "「油葵生陽江、恩平大山中，樹如蒲葵，葉稍柔，亦曰柔葵。取以作蓑，禦雨耐久。」（李調元〈南越筆記〉）根據這段文字，無法得知下列何者？",
+      "o": [
+        "油葵的別稱",
+        "油葵的產地",
+        "油葵的品種",
+        "油葵的用途"
+      ],
+      "a": 2,
+      "e": "文中提到別稱柔葵、產地陽江恩平、用途作蓑禦雨，未提品種分類。",
+      "conceptIds": [
+        "chinese-7-1-l09-classical-reading"
+      ],
+      "answerVerified": false,
+      "aiInferredAnswer": true,
+      "answerAuthority": "依講義課文內容與題意推導之解析答案，非出版社官方答案卷；若取得官方答案以官方為準",
+      "fixedOptions": true,
+      "preserveOptionOrder": true,
+      "chapterTags": [
+        "chinese-7-1-lesson-09"
+      ],
+      "type": "mcq",
+      "originalQuestionType": "單選題",
+      "runtimeQuestionType": "mcq",
+      "adaptedForWeb": false,
+      "sourceType": "lecture-workbook",
+      "sourceTitle": "國中國文講義第一冊第九課〈下雨天，真好〉實力驗收站",
+      "sourcePage": 81,
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "261220210900230",
+      "revision": 1,
+      "number": 30,
+      "displayNumber": "綜合30〔進階〕",
+      "bankGroup": "lecture-comprehensive",
+      "section": "講義原題｜三、綜合測驗",
+      "originalQuestionGroup": "三、綜合測驗",
+      "originalQuestionNumber": "綜合30〔進階〕",
+      "q": "「每一件衣服都裝了些記憶，訪問的人、走過的路、談過的話，彷彿都鑲在衣邊。有時不喜其中一件，那必定是傷心過的情節。衣飾什麼，一簍子假借字。」（簡媜〈私房書〉）根據這段文字，作者用衣物飾品來表達什麼？",
+      "o": [
+        "珍惜衣物的人，都有戀舊的個性",
+        "對物品的好惡，是昔日經驗與記憶的投射",
+        "衣物飾品無法長久持有，正如過往記憶無法久留",
+        "曾有不愉快回憶的人，反而會更珍愛當時所穿的衣物"
+      ],
+      "a": 1,
+      "e": "衣服裝著記憶，不喜歡某件是因傷心情節，好惡來自昔日經驗與記憶的投射。",
+      "conceptIds": [
+        "chinese-7-1-l09-reading-comprehension"
+      ],
+      "answerVerified": false,
+      "aiInferredAnswer": true,
+      "answerAuthority": "依講義課文內容與題意推導之解析答案，非出版社官方答案卷；若取得官方答案以官方為準",
+      "fixedOptions": true,
+      "preserveOptionOrder": true,
+      "chapterTags": [
+        "chinese-7-1-lesson-09"
+      ],
+      "type": "mcq",
+      "originalQuestionType": "單選題",
+      "runtimeQuestionType": "mcq",
+      "adaptedForWeb": false,
+      "sourceType": "lecture-workbook",
+      "sourceTitle": "國中國文講義第一冊第九課〈下雨天，真好〉實力驗收站",
+      "sourcePage": 82,
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "261220210900231",
+      "revision": 1,
+      "number": 31,
+      "displayNumber": "綜合31〔素養〕",
+      "bankGroup": "lecture-comprehensive",
+      "section": "講義原題｜三、綜合測驗",
+      "originalQuestionGroup": "三、綜合測驗",
+      "originalQuestionNumber": "綜合31〔素養〕",
+      "q": "「聽雨的聲音／像悲傷的歌曲／滂沱大雨竟如此的冷清／我陪雨哭泣／雨卻還不肯停／寂寞的人才懂雨的心情」（姜憶萱〈雨〉）關於這段歌詞的分析，下列何者最恰當？",
+      "o": [
+        "將雨擬人化，透過與雨水的對話展現心情",
+        "將心情投射在雨中，描寫自身的寂寞哀傷",
+        "以充滿童趣的角度，生動描繪下雨的聲音",
+        "運用重複字句，強調自己在雨中尋得寧靜"
+      ],
+      "a": 1,
+      "e": "悲傷、冷清、哭泣、寂寞，是把自身寂寞哀傷投射在雨中。",
+      "conceptIds": [
+        "chinese-7-1-l09-reading-comprehension"
+      ],
+      "answerVerified": false,
+      "aiInferredAnswer": true,
+      "answerAuthority": "依講義課文內容與題意推導之解析答案，非出版社官方答案卷；若取得官方答案以官方為準",
+      "fixedOptions": true,
+      "preserveOptionOrder": true,
+      "chapterTags": [
+        "chinese-7-1-lesson-09"
+      ],
+      "type": "mcq",
+      "originalQuestionType": "單選題",
+      "runtimeQuestionType": "mcq",
+      "adaptedForWeb": false,
+      "sourceType": "lecture-workbook",
+      "sourceTitle": "國中國文講義第一冊第九課〈下雨天，真好〉實力驗收站",
+      "sourcePage": 82,
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "261220210900232",
+      "revision": 1,
+      "number": 32,
+      "displayNumber": "綜合32〔素養〕",
+      "bankGroup": "lecture-comprehensive",
+      "section": "講義原題｜三、綜合測驗",
+      "originalQuestionGroup": "三、綜合測驗",
+      "originalQuestionNumber": "綜合32〔素養〕",
+      "q": "根據這則給溼疹患者的訊息，下列敘述何者正確？",
+      "o": [
+        "梅雨季時溼疹患者應減少出門的次數，避免細菌感染",
+        "溼疹患者沐浴後若不願擦拭乳液，可能會增加黴菌孳生的機率",
+        "大量流汗後換上乾淨涼爽的衣服，可避免黴菌孳生",
+        "若出現嚴重的溼疹狀況，應停止食用可幫助排除溼氣的食物"
+      ],
+      "a": 2,
+      "e": "穿著涼爽通風衣物可減少黴菌孳生，流汗後換乾淨涼爽衣服符合此原則。",
+      "conceptIds": [
+        "chinese-7-1-l09-reading-comprehension"
+      ],
+      "answerVerified": false,
+      "aiInferredAnswer": true,
+      "answerAuthority": "依講義課文內容與題意推導之解析答案，非出版社官方答案卷；若取得官方答案以官方為準",
+      "fixedOptions": true,
+      "preserveOptionOrder": true,
+      "chapterTags": [
+        "chinese-7-1-lesson-09"
+      ],
+      "type": "mcq",
+      "originalQuestionType": "單選題",
+      "runtimeQuestionType": "mcq",
+      "adaptedForWeb": false,
+      "sourceType": "lecture-workbook",
+      "sourceTitle": "國中國文講義第一冊第九課〈下雨天，真好〉實力驗收站",
+      "sourcePage": 82,
+      "lifecycle": "active",
+      "intro": "梅雨季來臨，給溼疹患者的小叮嚀：\n1. 請穿著涼爽通風的衣物，減少黴菌孳生。\n2. 沐浴之後應擦乳液，避免皮膚過於乾燥。\n3. 多吃有助於排除溼氣的食物，例如：四神湯、薏仁水或紅豆水等。\n4. 若溼疹情況惡化，請就醫治療，勿擅自購買藥物塗抹。"
+    },
+    {
+      "questionId": "261220210900233",
+      "revision": 1,
+      "number": 33,
+      "displayNumber": "綜合33",
+      "bankGroup": "lecture-comprehensive",
+      "section": "講義原題｜三、綜合測驗",
+      "originalQuestionGroup": "三、綜合測驗",
+      "originalQuestionNumber": "綜合33",
+      "q": "「離家在外的時候，總會憶起母親煮一道道好吃的菜香，任何山珍海味的色香味都抵不過她親手換來溫暖的菜香，因為母親的菜香裡有分名廚也自嘆不如的愛。」這段文字的主旨為何？",
+      "o": [
+        "母愛無法取代",
+        "母親的廚藝超群",
+        "遊子報答母親",
+        "美食充滿回憶"
+      ],
+      "a": 0,
+      "e": "母親菜香中有名廚不及的愛，山珍海味也抵不過，主旨是母愛無法取代。",
+      "conceptIds": [
+        "chinese-7-1-l09-reading-comprehension"
+      ],
+      "answerVerified": false,
+      "aiInferredAnswer": true,
+      "answerAuthority": "依講義課文內容與題意推導之解析答案，非出版社官方答案卷；若取得官方答案以官方為準",
+      "fixedOptions": true,
+      "preserveOptionOrder": true,
+      "chapterTags": [
+        "chinese-7-1-lesson-09"
+      ],
+      "type": "mcq",
+      "originalQuestionType": "單選題",
+      "runtimeQuestionType": "mcq",
+      "adaptedForWeb": false,
+      "sourceType": "lecture-workbook",
+      "sourceTitle": "國中國文講義第一冊第九課〈下雨天，真好〉實力驗收站",
+      "sourcePage": 82,
+      "lifecycle": "active"
+    }
+  ]
+}

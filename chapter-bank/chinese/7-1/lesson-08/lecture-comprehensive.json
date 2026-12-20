@@ -1,0 +1,1284 @@
+{
+  "schemaVersion": 3,
+  "exam": {
+    "key": "chinese-7-1-l08-lecture-comprehensive",
+    "difficulty": "chinese-7-1-l08-lecture-comprehensive",
+    "examType": "chinese-lecture-lesson",
+    "examTypeLabel": "國文七上 第八課〈紙船印象〉｜講義題庫｜綜合測驗",
+    "title": "第八課〈紙船印象〉｜講義綜合測驗",
+    "subtitle": "國文第一冊｜講義原題｜綜合測驗｜33 題",
+    "subject": "chinese",
+    "subjectLabel": "國文",
+    "semester": "7-1",
+    "semesterLabel": "七年級上學期",
+    "unitGroup": "book-1",
+    "unitGroupLabel": "第一冊",
+    "section": "lesson-08",
+    "unit": "第八課〈紙船印象〉",
+    "difficultyLabel": "講義綜合測驗",
+    "scoreMode": "percent",
+    "analysisEligible": true,
+    "preserveOptionOrder": true,
+    "sourceType": "lecture-workbook",
+    "lifecycle": "active",
+    "questionCount": 33,
+    "answerAuthority": "依講義課文內容與題意推導之解析答案，非出版社官方答案卷；若取得官方答案以官方為準",
+    "sourceNote": "依 Google Drive 國中教材參考資料國文第一冊第八課〈紙船印象〉講義照片（p.71–76）轉錄實力驗收站原題，保留原題號與原選項順序；國字注音填寫題與語文練習非選擇題改為選擇形式以便線上作答，已逐題標示 adaptedForWeb。答案為依課文與題意推導，非官方答案卷。"
+  },
+  "questions": [
+    {
+      "questionId": "261220210800201",
+      "revision": 1,
+      "number": 1,
+      "displayNumber": "綜合1",
+      "bankGroup": "lecture-comprehensive",
+      "section": "講義原題｜三、綜合測驗",
+      "originalQuestionGroup": "三、綜合測驗",
+      "originalQuestionNumber": "綜合1",
+      "q": "下列選項「　」中的字，何組讀音前後相同？",
+      "o": [
+        "沉「沒」／「沒」有關係",
+        "「結」果／「結」巴",
+        "「比」肩／「比」鄰",
+        "「禁」得住／囚「禁」"
+      ],
+      "a": 2,
+      "e": "比肩、比鄰的「比」都讀ㄅㄧˋ。沉沒ㄇㄛˋ／沒有ㄇㄟˊ，結果ㄐㄧㄝˊ／結巴ㄐㄧㄝ，禁得住ㄐㄧㄣ／囚禁ㄐㄧㄣˋ，皆不同。",
+      "conceptIds": [
+        "chinese-7-1-l08-pronunciation"
+      ],
+      "answerVerified": false,
+      "aiInferredAnswer": true,
+      "answerAuthority": "依講義課文內容與題意推導之解析答案，非出版社官方答案卷；若取得官方答案以官方為準",
+      "fixedOptions": true,
+      "preserveOptionOrder": true,
+      "chapterTags": [
+        "chinese-7-1-lesson-08"
+      ],
+      "type": "mcq",
+      "originalQuestionType": "單選題",
+      "runtimeQuestionType": "mcq",
+      "adaptedForWeb": false,
+      "sourceType": "lecture-workbook",
+      "sourceTitle": "國中國文講義第一冊第八課〈紙船印象〉實力驗收站",
+      "sourcePage": 71,
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "261220210800202",
+      "revision": 1,
+      "number": 2,
+      "displayNumber": "綜合2",
+      "bankGroup": "lecture-comprehensive",
+      "section": "講義原題｜三、綜合測驗",
+      "originalQuestionGroup": "三、綜合測驗",
+      "originalQuestionNumber": "綜合2",
+      "q": "下列選項「　」中的形近字，何組讀音前後相同？",
+      "o": [
+        "「倏」忽／洗「滌」",
+        "精心打「扮」／翹首「盼」望",
+        "泥「濘」不堪／「檸」檬樹",
+        "十分「眷」戀／手不釋「卷」"
+      ],
+      "a": 3,
+      "e": "眷戀、手不釋卷都讀ㄐㄩㄢˋ。倏ㄕㄨˋ／滌ㄉㄧˊ，扮ㄅㄢˋ／盼ㄆㄢˋ，濘ㄋㄧㄥˋ／檸ㄋㄧㄥˊ，皆不同。",
+      "conceptIds": [
+        "chinese-7-1-l08-pronunciation"
+      ],
+      "answerVerified": false,
+      "aiInferredAnswer": true,
+      "answerAuthority": "依講義課文內容與題意推導之解析答案，非出版社官方答案卷；若取得官方答案以官方為準",
+      "fixedOptions": true,
+      "preserveOptionOrder": true,
+      "chapterTags": [
+        "chinese-7-1-lesson-08"
+      ],
+      "type": "mcq",
+      "originalQuestionType": "單選題",
+      "runtimeQuestionType": "mcq",
+      "adaptedForWeb": false,
+      "sourceType": "lecture-workbook",
+      "sourceTitle": "國中國文講義第一冊第八課〈紙船印象〉實力驗收站",
+      "sourcePage": 72,
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "261220210800203",
+      "revision": 1,
+      "number": 3,
+      "displayNumber": "綜合3",
+      "bankGroup": "lecture-comprehensive",
+      "section": "講義原題｜三、綜合測驗",
+      "originalQuestionGroup": "三、綜合測驗",
+      "originalQuestionNumber": "綜合3",
+      "q": "下列文句「　」中的注音寫成國字後，何組字形前後相同？",
+      "o": [
+        "物體表面粗「ㄘㄠ」／奸商囤積民生用品，企圖「ㄘㄠˋ」縱物價",
+        "我國向法國購買戰「ㄐㄧㄢˋ」／運動姿勢錯誤容易導致肌「ㄐㄧㄢˋ」發炎",
+        "形形色色的船隻停泊在港口，「ㄨㄟˋ」為壯觀／他努力不懈的精神，令師長感到欣「ㄨㄟˋ」",
+        "今年各行各業的年終獎金大幅減少，經濟不景氣的情況可見一「ㄅㄢ」／這隻貓的「ㄅㄢ」紋很漂亮"
+      ],
+      "a": 3,
+      "e": "可見一斑、斑紋都是「斑」。粗糙／操縱、戰艦／肌腱、蔚為壯觀／欣慰，字形皆不同。",
+      "conceptIds": [
+        "chinese-7-1-l08-character-form"
+      ],
+      "answerVerified": false,
+      "aiInferredAnswer": true,
+      "answerAuthority": "依講義課文內容與題意推導之解析答案，非出版社官方答案卷；若取得官方答案以官方為準",
+      "fixedOptions": true,
+      "preserveOptionOrder": true,
+      "chapterTags": [
+        "chinese-7-1-lesson-08"
+      ],
+      "type": "mcq",
+      "originalQuestionType": "單選題",
+      "runtimeQuestionType": "mcq",
+      "adaptedForWeb": false,
+      "sourceType": "lecture-workbook",
+      "sourceTitle": "國中國文講義第一冊第八課〈紙船印象〉實力驗收站",
+      "sourcePage": 72,
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "261220210800204",
+      "revision": 1,
+      "number": 4,
+      "displayNumber": "綜合4",
+      "bankGroup": "lecture-comprehensive",
+      "section": "講義原題｜三、綜合測驗",
+      "originalQuestionGroup": "三、綜合測驗",
+      "originalQuestionNumber": "綜合4",
+      "q": "「半身不□／□一訂正／穿越□道」上述缺空處依序應填入下列何組字？",
+      "o": [
+        "隧／逐／遂",
+        "遂／逐／隧",
+        "逐／遂／隧",
+        "逐／隧／遂"
+      ],
+      "a": 1,
+      "e": "半身不遂、逐一訂正、穿越隧道，依序為遂／逐／隧。",
+      "conceptIds": [
+        "chinese-7-1-l08-character-form"
+      ],
+      "answerVerified": false,
+      "aiInferredAnswer": true,
+      "answerAuthority": "依講義課文內容與題意推導之解析答案，非出版社官方答案卷；若取得官方答案以官方為準",
+      "fixedOptions": true,
+      "preserveOptionOrder": true,
+      "chapterTags": [
+        "chinese-7-1-lesson-08"
+      ],
+      "type": "mcq",
+      "originalQuestionType": "單選題",
+      "runtimeQuestionType": "mcq",
+      "adaptedForWeb": false,
+      "sourceType": "lecture-workbook",
+      "sourceTitle": "國中國文講義第一冊第八課〈紙船印象〉實力驗收站",
+      "sourcePage": 72,
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "261220210800205",
+      "revision": 1,
+      "number": 5,
+      "displayNumber": "綜合5",
+      "bankGroup": "lecture-comprehensive",
+      "section": "講義原題｜三、綜合測驗",
+      "originalQuestionGroup": "三、綜合測驗",
+      "originalQuestionNumber": "綜合5",
+      "q": "下列選項「　」中的字，何者意思說明正確？",
+      "o": [
+        "泥濘不「堪」：足夠",
+        "「甫」經下水：一旦",
+        "互相追「逐」：驅走",
+        "首尾相「連」：接合"
+      ],
+      "a": 3,
+      "e": "相連是接合之意。不堪是不能忍受，甫是剛，追逐的逐是追趕。",
+      "conceptIds": [
+        "chinese-7-1-l08-word-meaning"
+      ],
+      "answerVerified": false,
+      "aiInferredAnswer": true,
+      "answerAuthority": "依講義課文內容與題意推導之解析答案，非出版社官方答案卷；若取得官方答案以官方為準",
+      "fixedOptions": true,
+      "preserveOptionOrder": true,
+      "chapterTags": [
+        "chinese-7-1-lesson-08"
+      ],
+      "type": "mcq",
+      "originalQuestionType": "單選題",
+      "runtimeQuestionType": "mcq",
+      "adaptedForWeb": false,
+      "sourceType": "lecture-workbook",
+      "sourceTitle": "國中國文講義第一冊第八課〈紙船印象〉實力驗收站",
+      "sourcePage": 72,
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "261220210800206",
+      "revision": 1,
+      "number": 6,
+      "displayNumber": "綜合6〔進階〕",
+      "bankGroup": "lecture-comprehensive",
+      "section": "講義原題｜三、綜合測驗",
+      "originalQuestionGroup": "三、綜合測驗",
+      "originalQuestionNumber": "綜合6〔進階〕",
+      "q": "下列選項「　」中的字，何組意思前後相同？",
+      "o": [
+        "「歷」歷在目／「歷」盡滄桑",
+        "讓人「眷」戀／受到「眷」顧",
+        "或急或「緩」／進度「緩」慢",
+        "銀行存「摺」／「摺」紙船"
+      ],
+      "a": 2,
+      "e": "或急或緩、緩慢的「緩」都是慢的意思。歷歷是清楚分明、歷盡是經歷；眷戀是懷念、眷顧是關懷照顧；存摺與摺疊意思不同。",
+      "conceptIds": [
+        "chinese-7-1-l08-word-meaning"
+      ],
+      "answerVerified": false,
+      "aiInferredAnswer": true,
+      "answerAuthority": "依講義課文內容與題意推導之解析答案，非出版社官方答案卷；若取得官方答案以官方為準",
+      "fixedOptions": true,
+      "preserveOptionOrder": true,
+      "chapterTags": [
+        "chinese-7-1-lesson-08"
+      ],
+      "type": "mcq",
+      "originalQuestionType": "單選題",
+      "runtimeQuestionType": "mcq",
+      "adaptedForWeb": false,
+      "sourceType": "lecture-workbook",
+      "sourceTitle": "國中國文講義第一冊第八課〈紙船印象〉實力驗收站",
+      "sourcePage": 72,
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "261220210800207",
+      "revision": 1,
+      "number": 7,
+      "displayNumber": "綜合7",
+      "bankGroup": "lecture-comprehensive",
+      "section": "講義原題｜三、綜合測驗",
+      "originalQuestionGroup": "三、綜合測驗",
+      "originalQuestionNumber": "綜合7",
+      "q": "下列文句「　」中的詞語，何者運用最恰當？",
+      "o": [
+        "那名警察因為「倏忽」職守而遭到記過處分",
+        "做事情時得心思「細碎」，以免因疏忽誤了大事",
+        "爸爸退休後每日蒔花種草，生活相當「充實」",
+        "母親的愛要到「年輕」稍長之後才能體會"
+      ],
+      "a": 2,
+      "e": "充實形容生活豐富不空虛，用法正確。倏忽是極快、不能指疏忽；應為心思細密；應為年事稍長。",
+      "conceptIds": [
+        "chinese-7-1-l08-word-usage"
+      ],
+      "answerVerified": false,
+      "aiInferredAnswer": true,
+      "answerAuthority": "依講義課文內容與題意推導之解析答案，非出版社官方答案卷；若取得官方答案以官方為準",
+      "fixedOptions": true,
+      "preserveOptionOrder": true,
+      "chapterTags": [
+        "chinese-7-1-lesson-08"
+      ],
+      "type": "mcq",
+      "originalQuestionType": "單選題",
+      "runtimeQuestionType": "mcq",
+      "adaptedForWeb": false,
+      "sourceType": "lecture-workbook",
+      "sourceTitle": "國中國文講義第一冊第八課〈紙船印象〉實力驗收站",
+      "sourcePage": 72,
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "261220210800208",
+      "revision": 1,
+      "number": 8,
+      "displayNumber": "綜合8",
+      "bankGroup": "lecture-comprehensive",
+      "section": "講義原題｜三、綜合測驗",
+      "originalQuestionGroup": "三、綜合測驗",
+      "originalQuestionNumber": "綜合8",
+      "q": "「李平博士對於臺灣民俗典故、民間傳說都能□□□□。而他的生花妙筆，描寫事件□□□□，真不愧為臺灣文史學家。」根據文意，句中缺空處依序填入下列哪些成語最恰當？（甲）數見不鮮　（乙）如數家珍　（丙）前塵往事　（丁）歷歷在目",
+      "o": [
+        "甲丙",
+        "甲丁",
+        "乙丙",
+        "乙丁"
+      ],
+      "a": 3,
+      "e": "對典故傳說如數家珍（非常熟悉）；描寫事件歷歷在目（清楚呈現眼前）。",
+      "conceptIds": [
+        "chinese-7-1-l08-idiom"
+      ],
+      "answerVerified": false,
+      "aiInferredAnswer": true,
+      "answerAuthority": "依講義課文內容與題意推導之解析答案，非出版社官方答案卷；若取得官方答案以官方為準",
+      "fixedOptions": true,
+      "preserveOptionOrder": true,
+      "chapterTags": [
+        "chinese-7-1-lesson-08"
+      ],
+      "type": "mcq",
+      "originalQuestionType": "單選題",
+      "runtimeQuestionType": "mcq",
+      "adaptedForWeb": false,
+      "sourceType": "lecture-workbook",
+      "sourceTitle": "國中國文講義第一冊第八課〈紙船印象〉實力驗收站",
+      "sourcePage": 72,
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "261220210800209",
+      "revision": 1,
+      "number": 9,
+      "displayNumber": "綜合9",
+      "bankGroup": "lecture-comprehensive",
+      "section": "講義原題｜三、綜合測驗",
+      "originalQuestionGroup": "三、綜合測驗",
+      "originalQuestionNumber": "綜合9",
+      "q": "下列文句「　」中的成語經替換後，何者意思不變？",
+      "o": [
+        "每個人的一生都會遭遇許多事，有些是「過眼雲煙」，倏忽即逝→滄海一粟",
+        "一旦思想起，便「歷歷如繪」→維妙維肖",
+        "屋頂上的雨水滴落下來，卻「理直氣壯」的在簷下匯成一道水流→慢條斯理",
+        "「形形色色」，蔚為壯觀→各式各樣"
+      ],
+      "a": 3,
+      "e": "形形色色就是各式各樣，意思不變。其餘替換後意思皆改變。",
+      "conceptIds": [
+        "chinese-7-1-l08-idiom"
+      ],
+      "answerVerified": false,
+      "aiInferredAnswer": true,
+      "answerAuthority": "依講義課文內容與題意推導之解析答案，非出版社官方答案卷；若取得官方答案以官方為準",
+      "fixedOptions": true,
+      "preserveOptionOrder": true,
+      "chapterTags": [
+        "chinese-7-1-lesson-08"
+      ],
+      "type": "mcq",
+      "originalQuestionType": "單選題",
+      "runtimeQuestionType": "mcq",
+      "adaptedForWeb": false,
+      "sourceType": "lecture-workbook",
+      "sourceTitle": "國中國文講義第一冊第八課〈紙船印象〉實力驗收站",
+      "sourcePage": 72,
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "261220210800210",
+      "revision": 1,
+      "number": 10,
+      "displayNumber": "綜合10",
+      "bankGroup": "lecture-comprehensive",
+      "section": "講義原題｜三、綜合測驗",
+      "originalQuestionGroup": "三、綜合測驗",
+      "originalQuestionNumber": "綜合10",
+      "q": "下列選項「　」中的詞語經替換後，何者意思改變？",
+      "o": [
+        "他從未「遭遇」過困境→待遇",
+        "這隻貓毛色「斑雜」→斑駁",
+        "兄弟兩人「比肩」而行→並肩",
+        "爺爺「年事」已高→年歲"
+      ],
+      "a": 0,
+      "e": "遭遇是遇到，待遇是對待的方式或條件，意思改變。其餘三組意思相近。",
+      "conceptIds": [
+        "chinese-7-1-l08-word-meaning"
+      ],
+      "answerVerified": false,
+      "aiInferredAnswer": true,
+      "answerAuthority": "依講義課文內容與題意推導之解析答案，非出版社官方答案卷；若取得官方答案以官方為準",
+      "fixedOptions": true,
+      "preserveOptionOrder": true,
+      "chapterTags": [
+        "chinese-7-1-lesson-08"
+      ],
+      "type": "mcq",
+      "originalQuestionType": "單選題",
+      "runtimeQuestionType": "mcq",
+      "adaptedForWeb": false,
+      "sourceType": "lecture-workbook",
+      "sourceTitle": "國中國文講義第一冊第八課〈紙船印象〉實力驗收站",
+      "sourcePage": 72,
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "261220210800211",
+      "revision": 1,
+      "number": 11,
+      "displayNumber": "綜合11〔扣合習作〕",
+      "bankGroup": "lecture-comprehensive",
+      "section": "講義原題｜三、綜合測驗",
+      "originalQuestionGroup": "三、綜合測驗",
+      "originalQuestionNumber": "綜合11〔扣合習作〕",
+      "q": "「有些是過眼雲煙，倏忽即逝；有些是熱鐵烙膚，記憶長存；有些像是飛鳥掠過天邊，漸去漸遠。」這句話使用了排比修辭技巧，下列何者與之相同？",
+      "o": [
+        "從來沒有一寸路面會在她們的掃把底下漏掉",
+        "而有一些事，卻像夏日的小河、冬天的落葉",
+        "花色斑雜者，形態怪異者，氣派儼然者，甫經下水即遭沉沒者",
+        "母親心裡正掛記這些事，煩亂憂愁不堪，但她仍然平靜和氣的為孩子摺船"
+      ],
+      "a": 2,
+      "e": "「……者，……者，……者，……者」四個結構相同的短語並列，是排比。",
+      "conceptIds": [
+        "chinese-7-1-l08-rhetoric"
+      ],
+      "answerVerified": false,
+      "aiInferredAnswer": true,
+      "answerAuthority": "依講義課文內容與題意推導之解析答案，非出版社官方答案卷；若取得官方答案以官方為準",
+      "fixedOptions": true,
+      "preserveOptionOrder": true,
+      "chapterTags": [
+        "chinese-7-1-lesson-08"
+      ],
+      "type": "mcq",
+      "originalQuestionType": "單選題",
+      "runtimeQuestionType": "mcq",
+      "adaptedForWeb": false,
+      "sourceType": "lecture-workbook",
+      "sourceTitle": "國中國文講義第一冊第八課〈紙船印象〉實力驗收站",
+      "sourcePage": 72,
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "261220210800212",
+      "revision": 1,
+      "number": 12,
+      "displayNumber": "綜合12",
+      "bankGroup": "lecture-comprehensive",
+      "section": "講義原題｜三、綜合測驗",
+      "originalQuestionGroup": "三、綜合測驗",
+      "originalQuestionNumber": "綜合12",
+      "q": "下列文句，何者文意通順，用詞最為恰當？",
+      "o": [
+        "國父紀念館建築宏偉，氣派儼然，讓人肅然起敬",
+        "那艘船行駛在無三尺浪的洶湧海面上，險象環生",
+        "裊裊大火冒出陣陣濃煙，消防隊員為了救火疲於奔命",
+        "他向來熱情活潑，對任何人都視而不見，所以很受歡迎"
+      ],
+      "a": 0,
+      "e": "氣派儼然形容莊重威嚴，用法正確。無三尺浪與洶湧矛盾；裊裊形容煙霧輕柔上升、不宜形容大火；視而不見與受歡迎矛盾。",
+      "conceptIds": [
+        "chinese-7-1-l08-word-usage"
+      ],
+      "answerVerified": false,
+      "aiInferredAnswer": true,
+      "answerAuthority": "依講義課文內容與題意推導之解析答案，非出版社官方答案卷；若取得官方答案以官方為準",
+      "fixedOptions": true,
+      "preserveOptionOrder": true,
+      "chapterTags": [
+        "chinese-7-1-lesson-08"
+      ],
+      "type": "mcq",
+      "originalQuestionType": "單選題",
+      "runtimeQuestionType": "mcq",
+      "adaptedForWeb": false,
+      "sourceType": "lecture-workbook",
+      "sourceTitle": "國中國文講義第一冊第八課〈紙船印象〉實力驗收站",
+      "sourcePage": 72,
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "261220210800213",
+      "revision": 1,
+      "number": 13,
+      "displayNumber": "綜合13",
+      "bankGroup": "lecture-comprehensive",
+      "section": "講義原題｜三、綜合測驗",
+      "originalQuestionGroup": "三、綜合測驗",
+      "originalQuestionNumber": "綜合13",
+      "q": "下列文句「　」中的詞語，何者詞性與其他三者不同？",
+      "o": [
+        "我們住的是低矮「簡陋」的農舍",
+        "我們在「水道」上放紙船遊戲",
+        "我們所得到的，是真正的「快樂」",
+        "農作物都有被淋壞、被淹死的「可能」"
+      ],
+      "a": 0,
+      "e": "簡陋是形容詞；水道、快樂、可能在此皆為名詞。",
+      "conceptIds": [
+        "chinese-7-1-l08-grammar"
+      ],
+      "answerVerified": false,
+      "aiInferredAnswer": true,
+      "answerAuthority": "依講義課文內容與題意推導之解析答案，非出版社官方答案卷；若取得官方答案以官方為準",
+      "fixedOptions": true,
+      "preserveOptionOrder": true,
+      "chapterTags": [
+        "chinese-7-1-lesson-08"
+      ],
+      "type": "mcq",
+      "originalQuestionType": "單選題",
+      "runtimeQuestionType": "mcq",
+      "adaptedForWeb": false,
+      "sourceType": "lecture-workbook",
+      "sourceTitle": "國中國文講義第一冊第八課〈紙船印象〉實力驗收站",
+      "sourcePage": 72,
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "261220210800214",
+      "revision": 1,
+      "number": 14,
+      "displayNumber": "綜合14",
+      "bankGroup": "lecture-comprehensive",
+      "section": "講義原題｜三、綜合測驗",
+      "originalQuestionGroup": "三、綜合測驗",
+      "originalQuestionNumber": "綜合14",
+      "q": "「或千里單騎，或比肩齊步，或互相追逐，或者乾脆是曹操的戰艦——首尾相連。」這段文字描繪的主題為何？",
+      "o": [
+        "紙船的花色",
+        "紙船的材質",
+        "紙船航行的姿態",
+        "紙船擁有者的家庭經濟狀況"
+      ],
+      "a": 2,
+      "e": "千里單騎、比肩齊步、互相追逐、首尾相連，寫的都是紙船航行的姿態。",
+      "conceptIds": [
+        "chinese-7-1-l08-text-comprehension"
+      ],
+      "answerVerified": false,
+      "aiInferredAnswer": true,
+      "answerAuthority": "依講義課文內容與題意推導之解析答案，非出版社官方答案卷；若取得官方答案以官方為準",
+      "fixedOptions": true,
+      "preserveOptionOrder": true,
+      "chapterTags": [
+        "chinese-7-1-lesson-08"
+      ],
+      "type": "mcq",
+      "originalQuestionType": "單選題",
+      "runtimeQuestionType": "mcq",
+      "adaptedForWeb": false,
+      "sourceType": "lecture-workbook",
+      "sourceTitle": "國中國文講義第一冊第八課〈紙船印象〉實力驗收站",
+      "sourcePage": 72,
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "261220210800215",
+      "revision": 1,
+      "number": 15,
+      "displayNumber": "綜合15",
+      "bankGroup": "lecture-comprehensive",
+      "section": "講義原題｜三、綜合測驗",
+      "originalQuestionGroup": "三、綜合測驗",
+      "originalQuestionNumber": "綜合15",
+      "q": "紙船印象一文中，作者描寫紙船在水道上航行的各種情景，下列哪一種情景的氣勢看起來最壯觀？",
+      "o": [
+        "千里單騎",
+        "比肩齊步",
+        "互相追逐",
+        "曹操的戰艦"
+      ],
+      "a": 3,
+      "e": "曹操的戰艦首尾相連，船隻連成一片，氣勢最壯觀。",
+      "conceptIds": [
+        "chinese-7-1-l08-text-comprehension"
+      ],
+      "answerVerified": false,
+      "aiInferredAnswer": true,
+      "answerAuthority": "依講義課文內容與題意推導之解析答案，非出版社官方答案卷；若取得官方答案以官方為準",
+      "fixedOptions": true,
+      "preserveOptionOrder": true,
+      "chapterTags": [
+        "chinese-7-1-lesson-08"
+      ],
+      "type": "mcq",
+      "originalQuestionType": "單選題",
+      "runtimeQuestionType": "mcq",
+      "adaptedForWeb": false,
+      "sourceType": "lecture-workbook",
+      "sourceTitle": "國中國文講義第一冊第八課〈紙船印象〉實力驗收站",
+      "sourcePage": 72,
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "261220210800216",
+      "revision": 1,
+      "number": 16,
+      "displayNumber": "綜合16",
+      "bankGroup": "lecture-comprehensive",
+      "section": "講義原題｜三、綜合測驗",
+      "originalQuestionGroup": "三、綜合測驗",
+      "originalQuestionNumber": "綜合16",
+      "q": "紙船印象一文中用了一些比喻來形容生命中的回憶，下列說明何者不恰當？",
+      "o": [
+        "用「過眼雲煙」形容事物消逝極快，不留痕跡",
+        "用「熱鐵烙膚」比喻熱情活潑的青春",
+        "用「飛鳥掠過天邊」形容事情隨著時間的消逝而漸漸被淡忘",
+        "用「夏日的小河、冬天的落葉、春花、秋草」形容看似平凡卻具有一定意義的事物"
+      ],
+      "a": 1,
+      "e": "熱鐵烙膚是比喻印象深刻、記憶長存，不是比喻熱情活潑的青春。",
+      "conceptIds": [
+        "chinese-7-1-l08-text-comprehension"
+      ],
+      "answerVerified": false,
+      "aiInferredAnswer": true,
+      "answerAuthority": "依講義課文內容與題意推導之解析答案，非出版社官方答案卷；若取得官方答案以官方為準",
+      "fixedOptions": true,
+      "preserveOptionOrder": true,
+      "chapterTags": [
+        "chinese-7-1-lesson-08"
+      ],
+      "type": "mcq",
+      "originalQuestionType": "單選題",
+      "runtimeQuestionType": "mcq",
+      "adaptedForWeb": false,
+      "sourceType": "lecture-workbook",
+      "sourceTitle": "國中國文講義第一冊第八課〈紙船印象〉實力驗收站",
+      "sourcePage": 73,
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "261220210800217",
+      "revision": 1,
+      "number": 17,
+      "displayNumber": "綜合17",
+      "bankGroup": "lecture-comprehensive",
+      "section": "講義原題｜三、綜合測驗",
+      "originalQuestionGroup": "三、綜合測驗",
+      "originalQuestionNumber": "綜合17",
+      "q": "「這種美麗的感情要到年事稍長後才能體會出來。」作者有此感觸的原因為何？",
+      "o": [
+        "長大後才真正懂得體會母親的愛",
+        "經過時間沉澱後感情才會顯得美麗",
+        "體會過社會的現實才知道家庭的溫暖",
+        "年事稍長後可以自作主張"
+      ],
+      "a": 0,
+      "e": "小時候只知玩紙船的快樂，長大後才體會紙船中母親的愛。",
+      "conceptIds": [
+        "chinese-7-1-l08-text-comprehension"
+      ],
+      "answerVerified": false,
+      "aiInferredAnswer": true,
+      "answerAuthority": "依講義課文內容與題意推導之解析答案，非出版社官方答案卷；若取得官方答案以官方為準",
+      "fixedOptions": true,
+      "preserveOptionOrder": true,
+      "chapterTags": [
+        "chinese-7-1-lesson-08"
+      ],
+      "type": "mcq",
+      "originalQuestionType": "單選題",
+      "runtimeQuestionType": "mcq",
+      "adaptedForWeb": false,
+      "sourceType": "lecture-workbook",
+      "sourceTitle": "國中國文講義第一冊第八課〈紙船印象〉實力驗收站",
+      "sourcePage": 73,
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "261220210800218",
+      "revision": 1,
+      "number": 18,
+      "displayNumber": "綜合18",
+      "bankGroup": "lecture-comprehensive",
+      "section": "講義原題｜三、綜合測驗",
+      "originalQuestionGroup": "三、綜合測驗",
+      "originalQuestionNumber": "綜合18",
+      "q": "紙船印象一文中，作者認為紙船都是有感情的，其主要的理由是什麼？",
+      "o": [
+        "承載童年歡樂的記憶",
+        "禁得住風吹雨打",
+        "蘊含了豐富的想像",
+        "出自母親的巧思與雙手"
+      ],
+      "a": 3,
+      "e": "原文說紙船有感情，因為它們大都出自母親的巧思和那雙粗糙不堪、結著厚繭的手。",
+      "conceptIds": [
+        "chinese-7-1-l08-text-comprehension"
+      ],
+      "answerVerified": false,
+      "aiInferredAnswer": true,
+      "answerAuthority": "依講義課文內容與題意推導之解析答案，非出版社官方答案卷；若取得官方答案以官方為準",
+      "fixedOptions": true,
+      "preserveOptionOrder": true,
+      "chapterTags": [
+        "chinese-7-1-lesson-08"
+      ],
+      "type": "mcq",
+      "originalQuestionType": "單選題",
+      "runtimeQuestionType": "mcq",
+      "adaptedForWeb": false,
+      "sourceType": "lecture-workbook",
+      "sourceTitle": "國中國文講義第一冊第八課〈紙船印象〉實力驗收站",
+      "sourcePage": 73,
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "261220210800219",
+      "revision": 1,
+      "number": 19,
+      "displayNumber": "綜合19",
+      "bankGroup": "lecture-comprehensive",
+      "section": "講義原題｜三、綜合測驗",
+      "originalQuestionGroup": "三、綜合測驗",
+      "originalQuestionNumber": "綜合19",
+      "q": "「而今早已年過而立，自然不再是涎著臉要求母親摺紙船的年紀。」句中隱含何種情感？",
+      "o": [
+        "伉儷情深",
+        "手足情深",
+        "孺慕情深",
+        "鶼鰈情深"
+      ],
+      "a": 2,
+      "e": "孺慕是子女對父母的思念依戀。伉儷、鶼鰈指夫妻，手足指兄弟姊妹。",
+      "conceptIds": [
+        "chinese-7-1-l08-word-meaning"
+      ],
+      "answerVerified": false,
+      "aiInferredAnswer": true,
+      "answerAuthority": "依講義課文內容與題意推導之解析答案，非出版社官方答案卷；若取得官方答案以官方為準",
+      "fixedOptions": true,
+      "preserveOptionOrder": true,
+      "chapterTags": [
+        "chinese-7-1-lesson-08"
+      ],
+      "type": "mcq",
+      "originalQuestionType": "單選題",
+      "runtimeQuestionType": "mcq",
+      "adaptedForWeb": false,
+      "sourceType": "lecture-workbook",
+      "sourceTitle": "國中國文講義第一冊第八課〈紙船印象〉實力驗收站",
+      "sourcePage": 73,
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "261220210800220",
+      "revision": 1,
+      "number": 20,
+      "displayNumber": "綜合20",
+      "bankGroup": "lecture-comprehensive",
+      "section": "講義原題｜三、綜合測驗",
+      "originalQuestionGroup": "三、綜合測驗",
+      "originalQuestionNumber": "綜合20",
+      "q": "「只盼望自己能以母親的心情，為子女摺出一艘艘未必漂亮但卻堅強的、禁得住風雨的船。」根據這句話，可知作者希望下一代能夠如何？",
+      "o": [
+        "懂得感恩進而惜福",
+        "恪遵祖訓，光耀門楣",
+        "記得祖母辛勤持家的精神",
+        "承受得住生活中種種挫折和磨練"
+      ],
+      "a": 3,
+      "e": "禁得住風雨的船象徵能承受挫折磨練的人生。",
+      "conceptIds": [
+        "chinese-7-1-l08-text-comprehension"
+      ],
+      "answerVerified": false,
+      "aiInferredAnswer": true,
+      "answerAuthority": "依講義課文內容與題意推導之解析答案，非出版社官方答案卷；若取得官方答案以官方為準",
+      "fixedOptions": true,
+      "preserveOptionOrder": true,
+      "chapterTags": [
+        "chinese-7-1-lesson-08"
+      ],
+      "type": "mcq",
+      "originalQuestionType": "單選題",
+      "runtimeQuestionType": "mcq",
+      "adaptedForWeb": false,
+      "sourceType": "lecture-workbook",
+      "sourceTitle": "國中國文講義第一冊第八課〈紙船印象〉實力驗收站",
+      "sourcePage": 73,
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "261220210800221",
+      "revision": 1,
+      "number": 21,
+      "displayNumber": "綜合21",
+      "bankGroup": "lecture-comprehensive",
+      "section": "講義原題｜三、綜合測驗",
+      "originalQuestionGroup": "三、綜合測驗",
+      "originalQuestionNumber": "綜合21",
+      "q": "「如此，便不致愧對紙船了。」句中的「紙船」象徵下列何者？",
+      "o": [
+        "童年時的友情",
+        "父親的教誨",
+        "手足之情",
+        "母親的愛心"
+      ],
+      "a": 3,
+      "e": "紙船出自母親的巧思與雙手，象徵母親的愛心。",
+      "conceptIds": [
+        "chinese-7-1-l08-text-comprehension"
+      ],
+      "answerVerified": false,
+      "aiInferredAnswer": true,
+      "answerAuthority": "依講義課文內容與題意推導之解析答案，非出版社官方答案卷；若取得官方答案以官方為準",
+      "fixedOptions": true,
+      "preserveOptionOrder": true,
+      "chapterTags": [
+        "chinese-7-1-lesson-08"
+      ],
+      "type": "mcq",
+      "originalQuestionType": "單選題",
+      "runtimeQuestionType": "mcq",
+      "adaptedForWeb": false,
+      "sourceType": "lecture-workbook",
+      "sourceTitle": "國中國文講義第一冊第八課〈紙船印象〉實力驗收站",
+      "sourcePage": 73,
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "261220210800222",
+      "revision": 1,
+      "number": 22,
+      "displayNumber": "綜合22",
+      "bankGroup": "lecture-comprehensive",
+      "section": "講義原題｜三、綜合測驗",
+      "originalQuestionGroup": "三、綜合測驗",
+      "originalQuestionNumber": "綜合22",
+      "q": "「只盼望自己能以母親的心情，為子女摺出一艘艘未必漂亮但卻堅強的、禁得住風雨的船。」作者藉這句話表明何種冀望？",
+      "o": [
+        "傳承母親，將愛投注於下一代",
+        "替子女尋求庇蔭，以告慰母親在天之靈",
+        "以母親為榜樣，摺出跟母親一樣的紙船",
+        "營造好的環境，讓母親與子女能無後顧之憂"
+      ],
+      "a": 0,
+      "e": "作者盼望承襲母親的心情，把愛傳給下一代。",
+      "conceptIds": [
+        "chinese-7-1-l08-text-comprehension"
+      ],
+      "answerVerified": false,
+      "aiInferredAnswer": true,
+      "answerAuthority": "依講義課文內容與題意推導之解析答案，非出版社官方答案卷；若取得官方答案以官方為準",
+      "fixedOptions": true,
+      "preserveOptionOrder": true,
+      "chapterTags": [
+        "chinese-7-1-lesson-08"
+      ],
+      "type": "mcq",
+      "originalQuestionType": "單選題",
+      "runtimeQuestionType": "mcq",
+      "adaptedForWeb": false,
+      "sourceType": "lecture-workbook",
+      "sourceTitle": "國中國文講義第一冊第八課〈紙船印象〉實力驗收站",
+      "sourcePage": 73,
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "261220210800223",
+      "revision": 1,
+      "number": 23,
+      "displayNumber": "綜合23",
+      "bankGroup": "lecture-comprehensive",
+      "section": "講義原題｜三、綜合測驗",
+      "originalQuestionGroup": "三、綜合測驗",
+      "originalQuestionNumber": "綜合23",
+      "q": "「如此，便不致愧對紙船了。」此句的含義為何？",
+      "o": [
+        "不愧對子女的期盼",
+        "不愧對母親的慈愛",
+        "後悔自己學不會摺紙船",
+        "對充實童年時光的紙船表達感謝"
+      ],
+      "a": 1,
+      "e": "把母親的愛傳承下去，才不愧對紙船所象徵的母親慈愛。",
+      "conceptIds": [
+        "chinese-7-1-l08-text-comprehension"
+      ],
+      "answerVerified": false,
+      "aiInferredAnswer": true,
+      "answerAuthority": "依講義課文內容與題意推導之解析答案，非出版社官方答案卷；若取得官方答案以官方為準",
+      "fixedOptions": true,
+      "preserveOptionOrder": true,
+      "chapterTags": [
+        "chinese-7-1-lesson-08"
+      ],
+      "type": "mcq",
+      "originalQuestionType": "單選題",
+      "runtimeQuestionType": "mcq",
+      "adaptedForWeb": false,
+      "sourceType": "lecture-workbook",
+      "sourceTitle": "國中國文講義第一冊第八課〈紙船印象〉實力驗收站",
+      "sourcePage": 73,
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "261220210800224",
+      "revision": 1,
+      "number": 24,
+      "displayNumber": "綜合24",
+      "bankGroup": "lecture-comprehensive",
+      "section": "講義原題｜三、綜合測驗",
+      "originalQuestionGroup": "三、綜合測驗",
+      "originalQuestionNumber": "綜合24",
+      "q": "「這種美麗的感情要到年事稍長後才能體會出來。」作者的這種體會，與下列何者最接近？",
+      "o": [
+        "養兒方知父母恩",
+        "子欲養而親不待",
+        "父母恩，重如山",
+        "天下無不是的父母"
+      ],
+      "a": 0,
+      "e": "長大、為人父母後才體會父母的恩情，與養兒方知父母恩最接近。",
+      "conceptIds": [
+        "chinese-7-1-l08-text-comprehension"
+      ],
+      "answerVerified": false,
+      "aiInferredAnswer": true,
+      "answerAuthority": "依講義課文內容與題意推導之解析答案，非出版社官方答案卷；若取得官方答案以官方為準",
+      "fixedOptions": true,
+      "preserveOptionOrder": true,
+      "chapterTags": [
+        "chinese-7-1-lesson-08"
+      ],
+      "type": "mcq",
+      "originalQuestionType": "單選題",
+      "runtimeQuestionType": "mcq",
+      "adaptedForWeb": false,
+      "sourceType": "lecture-workbook",
+      "sourceTitle": "國中國文講義第一冊第八課〈紙船印象〉實力驗收站",
+      "sourcePage": 73,
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "261220210800225",
+      "revision": 1,
+      "number": 25,
+      "displayNumber": "綜合25",
+      "bankGroup": "lecture-comprehensive",
+      "section": "講義原題｜三、綜合測驗",
+      "originalQuestionGroup": "三、綜合測驗",
+      "originalQuestionNumber": "綜合25",
+      "q": "「有些是熱鐵烙膚，記憶長存。」這句話的意境與下列何者最接近？",
+      "o": [
+        "回憶過去，痛苦的相思忘不了",
+        "往事像一場夢，將我的心輕輕觸動",
+        "這些日子以來，突然間變成一片空白",
+        "青春的復刻回憶像一片雲，沒法子抓在手裡"
+      ],
+      "a": 0,
+      "e": "熱鐵烙膚、記憶長存，強調印象深刻難以忘懷，與痛苦的相思忘不了最接近。",
+      "conceptIds": [
+        "chinese-7-1-l08-text-comprehension"
+      ],
+      "answerVerified": false,
+      "aiInferredAnswer": true,
+      "answerAuthority": "依講義課文內容與題意推導之解析答案，非出版社官方答案卷；若取得官方答案以官方為準",
+      "fixedOptions": true,
+      "preserveOptionOrder": true,
+      "chapterTags": [
+        "chinese-7-1-lesson-08"
+      ],
+      "type": "mcq",
+      "originalQuestionType": "單選題",
+      "runtimeQuestionType": "mcq",
+      "adaptedForWeb": false,
+      "sourceType": "lecture-workbook",
+      "sourceTitle": "國中國文講義第一冊第八課〈紙船印象〉實力驗收站",
+      "sourcePage": 73,
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "261220210800226",
+      "revision": 1,
+      "number": 26,
+      "displayNumber": "綜合26",
+      "bankGroup": "lecture-comprehensive",
+      "section": "講義原題｜三、綜合測驗",
+      "originalQuestionGroup": "三、綜合測驗",
+      "originalQuestionNumber": "綜合26",
+      "q": "紙船印象一文中，首段先泛寫往事印象之深淺，第二段再切入主題，這種開頭的寫作方式為何？",
+      "o": [
+        "破題法",
+        "冒題法",
+        "名言錦句法",
+        "開門見山法"
+      ],
+      "a": 1,
+      "e": "先從相關事物談起、再引出主題，是冒題法；開門見山則是一開頭就直接點明主題。",
+      "conceptIds": [
+        "chinese-7-1-l08-writing-technique"
+      ],
+      "answerVerified": false,
+      "aiInferredAnswer": true,
+      "answerAuthority": "依講義課文內容與題意推導之解析答案，非出版社官方答案卷；若取得官方答案以官方為準",
+      "fixedOptions": true,
+      "preserveOptionOrder": true,
+      "chapterTags": [
+        "chinese-7-1-lesson-08"
+      ],
+      "type": "mcq",
+      "originalQuestionType": "單選題",
+      "runtimeQuestionType": "mcq",
+      "adaptedForWeb": false,
+      "sourceType": "lecture-workbook",
+      "sourceTitle": "國中國文講義第一冊第八課〈紙船印象〉實力驗收站",
+      "sourcePage": 73,
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "261220210800227",
+      "revision": 1,
+      "number": 27,
+      "displayNumber": "綜合27〔進階〕",
+      "bankGroup": "lecture-comprehensive",
+      "section": "講義原題｜三、綜合測驗",
+      "originalQuestionGroup": "三、綜合測驗",
+      "originalQuestionNumber": "綜合27〔進階〕",
+      "q": "「我們只有一個母親，當然會把一百分的期望放在她身上；而母親卻有七個子女，她只能平分她的愛。縱使我得到的愛只有七分之一，也遠比我給母親的愛多得太多。」（周芬伶）根據這段文字，下列敘述何者正確？",
+      "o": [
+        "作者認為母親愛著每一個孩子",
+        "作者走不出幼時缺乏母愛的陰影",
+        "作者認為自己比起其他兄弟姊妹更愛母親",
+        "作者認為自己無法滿足母親的期待"
+      ],
+      "a": 0,
+      "e": "母親把愛平分給七個子女，每個孩子都得到母親的愛。",
+      "conceptIds": [
+        "chinese-7-1-l08-reading-comprehension"
+      ],
+      "answerVerified": false,
+      "aiInferredAnswer": true,
+      "answerAuthority": "依講義課文內容與題意推導之解析答案，非出版社官方答案卷；若取得官方答案以官方為準",
+      "fixedOptions": true,
+      "preserveOptionOrder": true,
+      "chapterTags": [
+        "chinese-7-1-lesson-08"
+      ],
+      "type": "mcq",
+      "originalQuestionType": "單選題",
+      "runtimeQuestionType": "mcq",
+      "adaptedForWeb": false,
+      "sourceType": "lecture-workbook",
+      "sourceTitle": "國中國文講義第一冊第八課〈紙船印象〉實力驗收站",
+      "sourcePage": 73,
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "261220210800228",
+      "revision": 1,
+      "number": 28,
+      "displayNumber": "綜合28〔進階〕",
+      "bankGroup": "lecture-comprehensive",
+      "section": "講義原題｜三、綜合測驗",
+      "originalQuestionGroup": "三、綜合測驗",
+      "originalQuestionNumber": "綜合28〔進階〕",
+      "q": "「舊的事物之所以可愛，往往是因為它有內容，能喚起人的回憶。例如，陽曆儘管是我們正式採用的曆法，在民間則陰曆仍不能廢，每年要過兩個新年，而且只有在舊年才肯『新桃換舊符』。」（梁實秋）根據這段文字，下列何者最符合作者的觀點？",
+      "o": [
+        "無法大破大立者，就不可能有所創新",
+        "懂得緬懷過往者，能從傳統中開創新局",
+        "時代不斷變遷，有內涵的傳統仍能存續",
+        "唯有從傳統中創新，才能夠突破窠臼"
+      ],
+      "a": 2,
+      "e": "舊事物因有內容、能喚起回憶而存續，如陰曆與舊年習俗。",
+      "conceptIds": [
+        "chinese-7-1-l08-reading-comprehension"
+      ],
+      "answerVerified": false,
+      "aiInferredAnswer": true,
+      "answerAuthority": "依講義課文內容與題意推導之解析答案，非出版社官方答案卷；若取得官方答案以官方為準",
+      "fixedOptions": true,
+      "preserveOptionOrder": true,
+      "chapterTags": [
+        "chinese-7-1-lesson-08"
+      ],
+      "type": "mcq",
+      "originalQuestionType": "單選題",
+      "runtimeQuestionType": "mcq",
+      "adaptedForWeb": false,
+      "sourceType": "lecture-workbook",
+      "sourceTitle": "國中國文講義第一冊第八課〈紙船印象〉實力驗收站",
+      "sourcePage": 74,
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "261220210800229",
+      "revision": 1,
+      "number": 29,
+      "displayNumber": "綜合29〔素養〕",
+      "bankGroup": "lecture-comprehensive",
+      "section": "講義原題｜三、綜合測驗",
+      "originalQuestionGroup": "三、綜合測驗",
+      "originalQuestionNumber": "綜合29〔素養〕",
+      "q": "「母親在親友間的外號叫『博士』，是個什麼都會做的人：針黹女紅，修水電、馬桶都會，連我父親蓋房子時，她也可以去幫忙，因為她會看藍圖。她常說：『＿＿＿＿，我們都非常佩服她。』」（洪蘭）畫線處填入下列何者，最符合這段文字描寫的母親特質？",
+      "o": [
+        "學會做小事，才能開創大事業",
+        "人只要肯學，沒有什麼學不會的事",
+        "生命自有出口，勿因一時挫敗失意",
+        "懂得分配合作，才能創造最大效益"
+      ],
+      "a": 1,
+      "e": "母親什麼都會做，是因為肯學，正合「人只要肯學，沒有什麼學不會的事」。",
+      "conceptIds": [
+        "chinese-7-1-l08-reading-comprehension"
+      ],
+      "answerVerified": false,
+      "aiInferredAnswer": true,
+      "answerAuthority": "依講義課文內容與題意推導之解析答案，非出版社官方答案卷；若取得官方答案以官方為準",
+      "fixedOptions": true,
+      "preserveOptionOrder": true,
+      "chapterTags": [
+        "chinese-7-1-lesson-08"
+      ],
+      "type": "mcq",
+      "originalQuestionType": "單選題",
+      "runtimeQuestionType": "mcq",
+      "adaptedForWeb": false,
+      "sourceType": "lecture-workbook",
+      "sourceTitle": "國中國文講義第一冊第八課〈紙船印象〉實力驗收站",
+      "sourcePage": 74,
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "261220210800230",
+      "revision": 1,
+      "number": 30,
+      "displayNumber": "綜合30〔進階〕",
+      "bankGroup": "lecture-comprehensive",
+      "section": "講義原題｜三、綜合測驗",
+      "originalQuestionGroup": "三、綜合測驗",
+      "originalQuestionNumber": "綜合30〔進階〕",
+      "q": "「四海之內，南資①舟而北資車，梯航②萬國，能使帝京元氣充然。何其始造舟車者，不享戶祝之報③也？浮海長年，視萬頃波如平地，此與列子④所謂御冷風者無異。傳所稱奚仲⑤之流，倘所謂神人者，非耶？」這段文字的主旨，最有可能是下列何者？\n①資：憑藉。②梯航：比喻歷經險阻的長途跋涉。③不享戶祝之報：指得不到後人的崇敬。④列子：列禦寇，傳說他能御風飛行。⑤奚仲：相傳是發明馬車的人。",
+      "o": [
+        "說明始造舟車者的師承",
+        "凸顯駕馭舟與車的方法不同",
+        "肯定始造舟車者的貢獻",
+        "強調舟與車皆有悠久歷史"
+      ],
+      "a": 2,
+      "e": "舟車使交通便利、帝京繁盛，作者為始造舟車者未受崇敬抱不平，肯定其貢獻。",
+      "conceptIds": [
+        "chinese-7-1-l08-classical-reading"
+      ],
+      "answerVerified": false,
+      "aiInferredAnswer": true,
+      "answerAuthority": "依講義課文內容與題意推導之解析答案，非出版社官方答案卷；若取得官方答案以官方為準",
+      "fixedOptions": true,
+      "preserveOptionOrder": true,
+      "chapterTags": [
+        "chinese-7-1-lesson-08"
+      ],
+      "type": "mcq",
+      "originalQuestionType": "單選題",
+      "runtimeQuestionType": "mcq",
+      "adaptedForWeb": false,
+      "sourceType": "lecture-workbook",
+      "sourceTitle": "國中國文講義第一冊第八課〈紙船印象〉實力驗收站",
+      "sourcePage": 74,
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "261220210800231",
+      "revision": 1,
+      "number": 31,
+      "displayNumber": "綜合31〔進階〕",
+      "bankGroup": "lecture-comprehensive",
+      "section": "講義原題｜三、綜合測驗",
+      "originalQuestionGroup": "三、綜合測驗",
+      "originalQuestionNumber": "綜合31〔進階〕",
+      "q": "「現在的我，儼然當年放心不下女兒離家的母親，拉著風箏的線，想鬆手又不敢放；兒子，就似昔日之我的翻版，想離開安逸的窩巢，嘗試自己能飛多遠、跳多高。如今我所能做的，就如母親當年一般，將所有的思念化為祝福，放手讓兒子去創造自己的王國。『養兒方知父母心』，這一生，直至此刻，我頭一次感覺到自己如此貼近母親的心。」根據這段文字，下列敘述何者正確？",
+      "o": [
+        "作者的母親過於寵愛孫子，讓作者不知所措",
+        "兒子的叛逆行為讓作者難以向母親交代",
+        "作者成為人母後才理解母親的心境",
+        "作者的母親反對作者嚴厲管教兒子"
+      ],
+      "a": 2,
+      "e": "作者在兒子離家時，才體會當年母親放心不下的心情。",
+      "conceptIds": [
+        "chinese-7-1-l08-reading-comprehension"
+      ],
+      "answerVerified": false,
+      "aiInferredAnswer": true,
+      "answerAuthority": "依講義課文內容與題意推導之解析答案，非出版社官方答案卷；若取得官方答案以官方為準",
+      "fixedOptions": true,
+      "preserveOptionOrder": true,
+      "chapterTags": [
+        "chinese-7-1-lesson-08"
+      ],
+      "type": "mcq",
+      "originalQuestionType": "單選題",
+      "runtimeQuestionType": "mcq",
+      "adaptedForWeb": false,
+      "sourceType": "lecture-workbook",
+      "sourceTitle": "國中國文講義第一冊第八課〈紙船印象〉實力驗收站",
+      "sourcePage": 74,
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "261220210800232",
+      "revision": 1,
+      "number": 32,
+      "displayNumber": "綜合32",
+      "bankGroup": "lecture-comprehensive",
+      "section": "講義原題｜三、綜合測驗",
+      "originalQuestionGroup": "三、綜合測驗",
+      "originalQuestionNumber": "綜合32",
+      "q": "「原來母親年輕時，是如此絕色，儘管年華老去，風韻不再，骨子裡仍存留美女的優越感，對少女的容貌特別挑剔，看見面貌醜陋的女人，總要尖酸的調侃，忘了她已失去諷刺別人的資格，不到五十歲，已全身是病，三天兩頭要打針吃藥。只要有鄰居坐月子，炒麻油雞，或者滿月送來油飯，母親總會抱怨：這些人真好命，哪像我早上四點生孩子，八點就得起來劈柴煮飯！」（賴瑞卿）根據這段文字，下列何者無法明確得知？",
+      "o": [
+        "作者母親評價人的方式",
+        "作者母親早年的辛勞",
+        "作者母親身體的狀況",
+        "作者母親的家世背景"
+      ],
+      "a": 3,
+      "e": "文中寫了母親挑剔容貌、早年辛勞、全身是病，但未提家世背景。",
+      "conceptIds": [
+        "chinese-7-1-l08-reading-comprehension"
+      ],
+      "answerVerified": false,
+      "aiInferredAnswer": true,
+      "answerAuthority": "依講義課文內容與題意推導之解析答案，非出版社官方答案卷；若取得官方答案以官方為準",
+      "fixedOptions": true,
+      "preserveOptionOrder": true,
+      "chapterTags": [
+        "chinese-7-1-lesson-08"
+      ],
+      "type": "mcq",
+      "originalQuestionType": "單選題",
+      "runtimeQuestionType": "mcq",
+      "adaptedForWeb": false,
+      "sourceType": "lecture-workbook",
+      "sourceTitle": "國中國文講義第一冊第八課〈紙船印象〉實力驗收站",
+      "sourcePage": 74,
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "261220210800233",
+      "revision": 1,
+      "number": 33,
+      "displayNumber": "綜合33〔素養〕",
+      "bankGroup": "lecture-comprehensive",
+      "section": "講義原題｜三、綜合測驗",
+      "originalQuestionGroup": "三、綜合測驗",
+      "originalQuestionNumber": "綜合33〔素養〕",
+      "q": "某一親子遊樂園為提高人氣，推出促銷方案：只要一家人的年齡總和在一百歲以上，即可購買優待票。張先生今年是不惑之年又多五歲，張太太則是而立過八載，兒子距志學之年尚差兩年。關於張先生一家人能否購買優待票的敘述，下列何者正確？",
+      "o": [
+        "剛好屆滿，可以購買",
+        "尚差四歲，不能購買",
+        "還差十歲，不能購買",
+        "已超過兩歲，可以購買"
+      ],
+      "a": 1,
+      "e": "不惑40歲多5是45，而立30歲過8是38，志學15歲差2是13，總和96歲，尚差4歲。",
+      "conceptIds": [
+        "chinese-7-1-l08-age-terms"
+      ],
+      "answerVerified": false,
+      "aiInferredAnswer": true,
+      "answerAuthority": "依講義課文內容與題意推導之解析答案，非出版社官方答案卷；若取得官方答案以官方為準",
+      "fixedOptions": true,
+      "preserveOptionOrder": true,
+      "chapterTags": [
+        "chinese-7-1-lesson-08"
+      ],
+      "type": "mcq",
+      "originalQuestionType": "單選題",
+      "runtimeQuestionType": "mcq",
+      "adaptedForWeb": false,
+      "sourceType": "lecture-workbook",
+      "sourceTitle": "國中國文講義第一冊第八課〈紙船印象〉實力驗收站",
+      "sourcePage": 74,
+      "lifecycle": "active"
+    }
+  ]
+}

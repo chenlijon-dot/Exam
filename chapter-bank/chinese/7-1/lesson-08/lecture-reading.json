@@ -1,0 +1,303 @@
+{
+  "schemaVersion": 3,
+  "exam": {
+    "key": "chinese-7-1-l08-lecture-reading",
+    "difficulty": "chinese-7-1-l08-lecture-reading",
+    "examType": "chinese-lecture-lesson",
+    "examTypeLabel": "國文七上 第八課〈紙船印象〉｜講義題庫｜閱讀測驗",
+    "title": "第八課〈紙船印象〉｜講義閱讀測驗",
+    "subtitle": "國文第一冊｜講義原題｜閱讀測驗｜7 題",
+    "subject": "chinese",
+    "subjectLabel": "國文",
+    "semester": "7-1",
+    "semesterLabel": "七年級上學期",
+    "unitGroup": "book-1",
+    "unitGroupLabel": "第一冊",
+    "section": "lesson-08",
+    "unit": "第八課〈紙船印象〉",
+    "difficultyLabel": "講義閱讀測驗",
+    "scoreMode": "percent",
+    "analysisEligible": true,
+    "preserveOptionOrder": true,
+    "sourceType": "lecture-workbook",
+    "lifecycle": "active",
+    "questionCount": 7,
+    "answerAuthority": "依講義課文內容與題意推導之解析答案，非出版社官方答案卷；若取得官方答案以官方為準",
+    "sourceNote": "依 Google Drive 國中教材參考資料國文第一冊第八課〈紙船印象〉講義照片（p.71–76）轉錄實力驗收站原題，保留原題號與原選項順序；國字注音填寫題與語文練習非選擇題改為選擇形式以便線上作答，已逐題標示 adaptedForWeb。答案為依課文與題意推導，非官方答案卷。"
+  },
+  "questions": [
+    {
+      "questionId": "261220210800301",
+      "revision": 1,
+      "number": 1,
+      "displayNumber": "閱讀（一）1",
+      "bankGroup": "lecture-reading",
+      "section": "講義原題｜四、閱讀測驗",
+      "originalQuestionGroup": "四、閱讀測驗",
+      "originalQuestionNumber": "閱讀（一）1",
+      "q": "本文主要在描寫作者母親的何種特質？",
+      "o": [
+        "篤信佛教",
+        "慈愛敦厚",
+        "學富五車",
+        "克勤克儉"
+      ],
+      "a": 1,
+      "e": "母親喜愛不開花的枇杷樹、稱它菩提樹，展現慈愛敦厚、尊重生命的心腸。",
+      "conceptIds": [
+        "chinese-7-1-l08-reading-comprehension"
+      ],
+      "answerVerified": false,
+      "aiInferredAnswer": true,
+      "answerAuthority": "依講義課文內容與題意推導之解析答案，非出版社官方答案卷；若取得官方答案以官方為準",
+      "fixedOptions": true,
+      "preserveOptionOrder": true,
+      "chapterTags": [
+        "chinese-7-1-lesson-08"
+      ],
+      "type": "mcq",
+      "originalQuestionType": "單選題",
+      "runtimeQuestionType": "mcq",
+      "adaptedForWeb": false,
+      "sourceType": "lecture-workbook",
+      "sourceTitle": "國中國文講義第一冊第八課〈紙船印象〉實力驗收站",
+      "sourcePage": 75,
+      "lifecycle": "active",
+      "intro": "我的小院落裡，有一株九重葛。是一位好朋友送的。剛捧來時，開著滿樹的紫紅花朵，可是不多久，花兒就一朵朵的萎謝，謝到後來，就只見綠葉不見花了。\n\n一位朋友說，把它扔掉吧，免得操心。可是看看它綠雲如蓋，怎麼忍心扔呢？何況九重葛也不是非開花不可的呀。它硬是不開花不是也滿性格的嗎？我怎麼可以因為一株樹不開花而扔掉它、枯死它呢？\n\n想起故鄉後院中，有一株長年不開花、不結果的枇杷樹。母親不但沒對它抱怨過一句，還特別的喜愛它，稱它為「菩提樹」呢。\n\n「小春的爸爸告訴我說：釋迦牟尼佛在菩提樹下面悟道發宏願，普渡眾生。所以我們多看看菩提樹，心腸會變好，人會聰明起來，煩惱憂愁也會沒有了。」母親解釋給白姑娘（修女）聽，很有學問的樣子。\n\n原來母親心中，一直有一株既開花、又結子的菩提樹。我漸漸長大了，母親心中的菩提樹，也漸漸根植在我心中。現在，對著這株無花九重葛，我也要把它叫做「菩提樹」。\n\n（改寫自琦君〈媽媽的菩提樹〉）"
+    },
+    {
+      "questionId": "261220210800302",
+      "revision": 1,
+      "number": 2,
+      "displayNumber": "閱讀（一）2",
+      "bankGroup": "lecture-reading",
+      "section": "講義原題｜四、閱讀測驗",
+      "originalQuestionGroup": "四、閱讀測驗",
+      "originalQuestionNumber": "閱讀（一）2",
+      "q": "根據本文，作者不忍心扔掉九重葛的原因最有可能為何？",
+      "o": [
+        "認為九重葛必定會再開花",
+        "九重葛雖不開花，茂盛的綠葉也別具姿態",
+        "九重葛是好友送的禮物",
+        "九重葛的紫紅花朵十分美麗"
+      ],
+      "a": 1,
+      "e": "作者說它綠雲如蓋、不開花也滿性格，怎麼忍心扔掉枯死它。",
+      "conceptIds": [
+        "chinese-7-1-l08-reading-comprehension"
+      ],
+      "answerVerified": false,
+      "aiInferredAnswer": true,
+      "answerAuthority": "依講義課文內容與題意推導之解析答案，非出版社官方答案卷；若取得官方答案以官方為準",
+      "fixedOptions": true,
+      "preserveOptionOrder": true,
+      "chapterTags": [
+        "chinese-7-1-lesson-08"
+      ],
+      "type": "mcq",
+      "originalQuestionType": "單選題",
+      "runtimeQuestionType": "mcq",
+      "adaptedForWeb": false,
+      "sourceType": "lecture-workbook",
+      "sourceTitle": "國中國文講義第一冊第八課〈紙船印象〉實力驗收站",
+      "sourcePage": 75,
+      "lifecycle": "active",
+      "intro": "我的小院落裡，有一株九重葛。是一位好朋友送的。剛捧來時，開著滿樹的紫紅花朵，可是不多久，花兒就一朵朵的萎謝，謝到後來，就只見綠葉不見花了。\n\n一位朋友說，把它扔掉吧，免得操心。可是看看它綠雲如蓋，怎麼忍心扔呢？何況九重葛也不是非開花不可的呀。它硬是不開花不是也滿性格的嗎？我怎麼可以因為一株樹不開花而扔掉它、枯死它呢？\n\n想起故鄉後院中，有一株長年不開花、不結果的枇杷樹。母親不但沒對它抱怨過一句，還特別的喜愛它，稱它為「菩提樹」呢。\n\n「小春的爸爸告訴我說：釋迦牟尼佛在菩提樹下面悟道發宏願，普渡眾生。所以我們多看看菩提樹，心腸會變好，人會聰明起來，煩惱憂愁也會沒有了。」母親解釋給白姑娘（修女）聽，很有學問的樣子。\n\n原來母親心中，一直有一株既開花、又結子的菩提樹。我漸漸長大了，母親心中的菩提樹，也漸漸根植在我心中。現在，對著這株無花九重葛，我也要把它叫做「菩提樹」。\n\n（改寫自琦君〈媽媽的菩提樹〉）"
+    },
+    {
+      "questionId": "261220210800303",
+      "revision": 1,
+      "number": 3,
+      "displayNumber": "閱讀（一）3",
+      "bankGroup": "lecture-reading",
+      "section": "講義原題｜四、閱讀測驗",
+      "originalQuestionGroup": "四、閱讀測驗",
+      "originalQuestionNumber": "閱讀（一）3",
+      "q": "根據本文，下列敘述何者正確？",
+      "o": [
+        "作者在故鄉的後院，種了一棵菩提樹",
+        "作者最終聽從朋友建議，將九重葛扔掉",
+        "作者母親捨不得砍掉不開花的九重葛",
+        "文中的「菩提樹」代表了對生命的尊重"
+      ],
+      "a": 3,
+      "e": "菩提樹是母親對不開花枇杷樹的稱呼，象徵尊重生命、慈悲待物。九重葛是作者的，不是母親的。",
+      "conceptIds": [
+        "chinese-7-1-l08-reading-comprehension"
+      ],
+      "answerVerified": false,
+      "aiInferredAnswer": true,
+      "answerAuthority": "依講義課文內容與題意推導之解析答案，非出版社官方答案卷；若取得官方答案以官方為準",
+      "fixedOptions": true,
+      "preserveOptionOrder": true,
+      "chapterTags": [
+        "chinese-7-1-lesson-08"
+      ],
+      "type": "mcq",
+      "originalQuestionType": "單選題",
+      "runtimeQuestionType": "mcq",
+      "adaptedForWeb": false,
+      "sourceType": "lecture-workbook",
+      "sourceTitle": "國中國文講義第一冊第八課〈紙船印象〉實力驗收站",
+      "sourcePage": 75,
+      "lifecycle": "active",
+      "intro": "我的小院落裡，有一株九重葛。是一位好朋友送的。剛捧來時，開著滿樹的紫紅花朵，可是不多久，花兒就一朵朵的萎謝，謝到後來，就只見綠葉不見花了。\n\n一位朋友說，把它扔掉吧，免得操心。可是看看它綠雲如蓋，怎麼忍心扔呢？何況九重葛也不是非開花不可的呀。它硬是不開花不是也滿性格的嗎？我怎麼可以因為一株樹不開花而扔掉它、枯死它呢？\n\n想起故鄉後院中，有一株長年不開花、不結果的枇杷樹。母親不但沒對它抱怨過一句，還特別的喜愛它，稱它為「菩提樹」呢。\n\n「小春的爸爸告訴我說：釋迦牟尼佛在菩提樹下面悟道發宏願，普渡眾生。所以我們多看看菩提樹，心腸會變好，人會聰明起來，煩惱憂愁也會沒有了。」母親解釋給白姑娘（修女）聽，很有學問的樣子。\n\n原來母親心中，一直有一株既開花、又結子的菩提樹。我漸漸長大了，母親心中的菩提樹，也漸漸根植在我心中。現在，對著這株無花九重葛，我也要把它叫做「菩提樹」。\n\n（改寫自琦君〈媽媽的菩提樹〉）"
+    },
+    {
+      "questionId": "261220210800304",
+      "revision": 1,
+      "number": 4,
+      "displayNumber": "閱讀（二）4",
+      "bankGroup": "lecture-reading",
+      "section": "講義原題｜四、閱讀測驗",
+      "originalQuestionGroup": "四、閱讀測驗",
+      "originalQuestionNumber": "閱讀（二）4",
+      "q": "詩中的含羞草用以象徵下列何者？",
+      "o": [
+        "童年",
+        "中年",
+        "現在",
+        "未來"
+      ],
+      "a": 0,
+      "e": "詩中直言「他們是我的童年」，含羞草象徵童年。",
+      "conceptIds": [
+        "chinese-7-1-l08-reading-comprehension"
+      ],
+      "answerVerified": false,
+      "aiInferredAnswer": true,
+      "answerAuthority": "依講義課文內容與題意推導之解析答案，非出版社官方答案卷；若取得官方答案以官方為準",
+      "fixedOptions": true,
+      "preserveOptionOrder": true,
+      "chapterTags": [
+        "chinese-7-1-lesson-08"
+      ],
+      "type": "mcq",
+      "originalQuestionType": "單選題",
+      "runtimeQuestionType": "mcq",
+      "adaptedForWeb": false,
+      "sourceType": "lecture-workbook",
+      "sourceTitle": "國中國文講義第一冊第八課〈紙船印象〉實力驗收站",
+      "sourcePage": 75,
+      "lifecycle": "active",
+      "intro": "含羞草都是故鄉的小孩啊！我在返鄉的路途中，他們躲藏在逐漸消失的風景裡，偷偷瞧著我，避開我的腳步和身影，卻一路忽左忽右的跟蹤著我。\n\n我是返鄉的人，含羞草都應該認得我哪！我放下行李，彎下腰，仔細看著家鄉這一群小孩，疑慮的神情，不眨的眼睛，張開的小嘴，呆立的身軀，他們從來都是這樣子的嗎？還是因為我的，陌生。他們不認得我，我是這故鄉的人啊！\n\n他們是我的童年，我試著伸手去撫觸，可是，童年卻一再的畏縮，脆弱得萎謝了，葉片閉合下垂，枝梗軟傾，童年倒在地上哭了。我驚懼，縮回我的手，拭著自己眼角的淚。\n\n（蘇紹連〈含羞草〉）"
+    },
+    {
+      "questionId": "261220210800305",
+      "revision": 1,
+      "number": 5,
+      "displayNumber": "閱讀（二）5〔進階〕",
+      "bankGroup": "lecture-reading",
+      "section": "講義原題｜四、閱讀測驗",
+      "originalQuestionGroup": "四、閱讀測驗",
+      "originalQuestionNumber": "閱讀（二）5〔進階〕",
+      "q": "關於本詩的分析，下列敘述何者正確？",
+      "o": [
+        "首段描寫作者近鄉情怯的心態，害怕被他人發現憔悴的自己",
+        "次段寫作者看見含羞草的反應，驚訝自己竟不認得家鄉事物",
+        "末段寫作者觸摸含羞草後的心情，藉此聯想到逝去的童年",
+        "全詩以含羞草為主線，抒發個人對過去社會中樸實與天真的思念"
+      ],
+      "a": 2,
+      "e": "末段伸手撫觸、含羞草畏縮萎謝，作者驚懼拭淚，寫觸摸後聯想到逝去的童年。",
+      "conceptIds": [
+        "chinese-7-1-l08-reading-comprehension"
+      ],
+      "answerVerified": false,
+      "aiInferredAnswer": true,
+      "answerAuthority": "依講義課文內容與題意推導之解析答案，非出版社官方答案卷；若取得官方答案以官方為準",
+      "fixedOptions": true,
+      "preserveOptionOrder": true,
+      "chapterTags": [
+        "chinese-7-1-lesson-08"
+      ],
+      "type": "mcq",
+      "originalQuestionType": "單選題",
+      "runtimeQuestionType": "mcq",
+      "adaptedForWeb": false,
+      "sourceType": "lecture-workbook",
+      "sourceTitle": "國中國文講義第一冊第八課〈紙船印象〉實力驗收站",
+      "sourcePage": 75,
+      "lifecycle": "active",
+      "intro": "含羞草都是故鄉的小孩啊！我在返鄉的路途中，他們躲藏在逐漸消失的風景裡，偷偷瞧著我，避開我的腳步和身影，卻一路忽左忽右的跟蹤著我。\n\n我是返鄉的人，含羞草都應該認得我哪！我放下行李，彎下腰，仔細看著家鄉這一群小孩，疑慮的神情，不眨的眼睛，張開的小嘴，呆立的身軀，他們從來都是這樣子的嗎？還是因為我的，陌生。他們不認得我，我是這故鄉的人啊！\n\n他們是我的童年，我試著伸手去撫觸，可是，童年卻一再的畏縮，脆弱得萎謝了，葉片閉合下垂，枝梗軟傾，童年倒在地上哭了。我驚懼，縮回我的手，拭著自己眼角的淚。\n\n（蘇紹連〈含羞草〉）"
+    },
+    {
+      "questionId": "261220210800306",
+      "revision": 1,
+      "number": 6,
+      "displayNumber": "閱讀（三）6〔會考111〕",
+      "bankGroup": "lecture-reading",
+      "section": "講義原題｜四、閱讀測驗",
+      "originalQuestionGroup": "四、閱讀測驗",
+      "originalQuestionNumber": "閱讀（三）6〔會考111〕",
+      "q": "根據本文，關於畫雙線處所象徵的意義，下列說明何者最不恰當？",
+      "o": [
+        "甲句中「每一個坑洞」：人生不同的挑戰",
+        "乙句中「方正的直角」：作者獨特的個性",
+        "丙句中「紙」：作者自己的本質",
+        "丁句中「蟑螂」：卑鄙惡劣的個人特質"
+      ],
+      "a": 3,
+      "e": "蟑螂、老鼠指能在叢林般職場生存、適應力強的人，不是卑鄙惡劣。",
+      "conceptIds": [
+        "chinese-7-1-l08-reading-comprehension"
+      ],
+      "answerVerified": false,
+      "aiInferredAnswer": true,
+      "answerAuthority": "依講義課文內容與題意推導之解析答案，非出版社官方答案卷；若取得官方答案以官方為準",
+      "fixedOptions": true,
+      "preserveOptionOrder": true,
+      "chapterTags": [
+        "chinese-7-1-lesson-08"
+      ],
+      "type": "mcq",
+      "originalQuestionType": "單選題",
+      "runtimeQuestionType": "mcq",
+      "adaptedForWeb": false,
+      "sourceType": "lecture-workbook",
+      "sourceTitle": "國中國文講義第一冊第八課〈紙船印象〉實力驗收站",
+      "sourcePage": 76,
+      "lifecycle": "active",
+      "intro": "摺紙必須精準，切忌反覆翻弄，將紙摺磨得失去挺度。若紙起皺，邊線就會失去俐落的線條，摺出來的物件都會像失了精神般的軟癱。\n\n小學時認識了一位大哥哥，手極巧，曾摺了一隻立體獨角仙給我。它有著厚實而層疊的腹部，擎起的獨角末端還如鹿角分岔。我珍藏多年，直至年長搬家方不知去向。\n\n我從未能重現這隻獨角仙，人生也不若它的摺線一般乾淨俐落。我反覆把自己摺成不同的生物，試圖符合人生為我準備的每一個坑洞。\n\n一群圓滑形狀的人們聚在一起談天，我小心翼翼斂起方正的直角，化為類似的圓體，悄悄滾近。另外也會遇上有稜有角的人們，我則對摺自己，讓角度更加突出。然而時間一長便洩了底，他們看穿，他們草草應付，藉機散去，剩下我獨自揣摩下次該變成哪種樣子。幾次把紙弄得殘破不堪後，勉強找到約略符合自己形狀的角落，適應下來了。\n\n但當我決定把自己送往另一個城市，困惑又悄悄蔓延。以往公司宣告「我們要的是稀有動物」，因此我們的生活宗旨是特立獨行、轟轟烈烈。但向新單位報到的第一天，主管卻說：「這是一個叢林！那些需要特殊照顧與環境才能生存的稀有動物，比如說大象、孔雀，在這裡是無法生存的！我們需要的是蟑螂、是老鼠！」雖然明白他的誇飾，但還是受到了極大的震撼。\n\n我又慌張了，這次，我應該把自己摺成什麼呢？\n\n（改寫自謝子凡〈摺疊人生〉）"
+    },
+    {
+      "questionId": "261220210800307",
+      "revision": 1,
+      "number": 7,
+      "displayNumber": "閱讀（三）7〔會考111〕",
+      "bankGroup": "lecture-reading",
+      "section": "講義原題｜四、閱讀測驗",
+      "originalQuestionGroup": "四、閱讀測驗",
+      "originalQuestionNumber": "閱讀（三）7〔會考111〕",
+      "q": "作者透過本文所抒發的感慨，與下列何者最接近？",
+      "o": [
+        "要到失去之後，才知道曾經擁有的美好",
+        "為了他人而改變自己，最後卻迷失自我",
+        "年輕時未確定方向，等到一事無成才後悔莫及",
+        "曾經轟轟烈烈的絢爛，誰知到頭來都是一場空"
+      ],
+      "a": 1,
+      "e": "作者反覆把自己摺成不同樣子迎合環境，困惑該變成什麼，是為他人改變而迷失自我。",
+      "conceptIds": [
+        "chinese-7-1-l08-reading-comprehension"
+      ],
+      "answerVerified": false,
+      "aiInferredAnswer": true,
+      "answerAuthority": "依講義課文內容與題意推導之解析答案，非出版社官方答案卷；若取得官方答案以官方為準",
+      "fixedOptions": true,
+      "preserveOptionOrder": true,
+      "chapterTags": [
+        "chinese-7-1-lesson-08"
+      ],
+      "type": "mcq",
+      "originalQuestionType": "單選題",
+      "runtimeQuestionType": "mcq",
+      "adaptedForWeb": false,
+      "sourceType": "lecture-workbook",
+      "sourceTitle": "國中國文講義第一冊第八課〈紙船印象〉實力驗收站",
+      "sourcePage": 76,
+      "lifecycle": "active",
+      "intro": "摺紙必須精準，切忌反覆翻弄，將紙摺磨得失去挺度。若紙起皺，邊線就會失去俐落的線條，摺出來的物件都會像失了精神般的軟癱。\n\n小學時認識了一位大哥哥，手極巧，曾摺了一隻立體獨角仙給我。它有著厚實而層疊的腹部，擎起的獨角末端還如鹿角分岔。我珍藏多年，直至年長搬家方不知去向。\n\n我從未能重現這隻獨角仙，人生也不若它的摺線一般乾淨俐落。我反覆把自己摺成不同的生物，試圖符合人生為我準備的每一個坑洞。\n\n一群圓滑形狀的人們聚在一起談天，我小心翼翼斂起方正的直角，化為類似的圓體，悄悄滾近。另外也會遇上有稜有角的人們，我則對摺自己，讓角度更加突出。然而時間一長便洩了底，他們看穿，他們草草應付，藉機散去，剩下我獨自揣摩下次該變成哪種樣子。幾次把紙弄得殘破不堪後，勉強找到約略符合自己形狀的角落，適應下來了。\n\n但當我決定把自己送往另一個城市，困惑又悄悄蔓延。以往公司宣告「我們要的是稀有動物」，因此我們的生活宗旨是特立獨行、轟轟烈烈。但向新單位報到的第一天，主管卻說：「這是一個叢林！那些需要特殊照顧與環境才能生存的稀有動物，比如說大象、孔雀，在這裡是無法生存的！我們需要的是蟑螂、是老鼠！」雖然明白他的誇飾，但還是受到了極大的震撼。\n\n我又慌張了，這次，我應該把自己摺成什麼呢？\n\n（改寫自謝子凡〈摺疊人生〉）"
+    }
+  ]
+}

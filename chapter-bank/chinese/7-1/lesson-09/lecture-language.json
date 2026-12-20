@@ -1,0 +1,215 @@
+{
+  "schemaVersion": 3,
+  "exam": {
+    "key": "chinese-7-1-l09-lecture-language",
+    "difficulty": "chinese-7-1-l09-lecture-language",
+    "examType": "chinese-lecture-lesson",
+    "examTypeLabel": "國文七上 第九課〈下雨天，真好〉｜講義題庫｜語文練習",
+    "title": "第九課〈下雨天，真好〉｜講義語文練習",
+    "subtitle": "國文第一冊｜講義原題｜語文練習｜5 題",
+    "subject": "chinese",
+    "subjectLabel": "國文",
+    "semester": "7-1",
+    "semesterLabel": "七年級上學期",
+    "unitGroup": "book-1",
+    "unitGroupLabel": "第一冊",
+    "section": "lesson-09",
+    "unit": "第九課〈下雨天，真好〉",
+    "difficultyLabel": "講義語文練習",
+    "scoreMode": "percent",
+    "analysisEligible": true,
+    "preserveOptionOrder": true,
+    "sourceType": "lecture-workbook",
+    "lifecycle": "active",
+    "questionCount": 5,
+    "answerAuthority": "依講義課文內容與題意推導之解析答案，非出版社官方答案卷；若取得官方答案以官方為準",
+    "sourceNote": "依 Google Drive 國中教材參考資料國文第一冊第九課〈下雨天，真好〉講義照片（p.79–84）轉錄實力驗收站原題，保留原題號與原選項順序；國字注音填寫題與語文練習非選擇題改為選擇形式以便線上作答，已逐題標示 adaptedForWeb。答案為依課文與題意推導，非官方答案卷。"
+  },
+  "questions": [
+    {
+      "questionId": "261220210900101",
+      "revision": 1,
+      "number": 1,
+      "displayNumber": "語文練習1",
+      "bankGroup": "lecture-language",
+      "section": "講義原題｜二、語文練習",
+      "originalQuestionGroup": "二、語文練習",
+      "originalQuestionNumber": "語文練習1",
+      "q": "山中靜「悄悄」的，連蝴蝶振翅的聲音都聽得見。「悄悄」是否為狀聲詞？",
+      "o": [
+        "○，是狀聲詞",
+        "×，不是狀聲詞"
+      ],
+      "a": 1,
+      "e": "悄悄形容安靜無聲，不是摹擬聲音的狀聲詞。",
+      "conceptIds": [
+        "chinese-7-1-l09-onomatopoeia"
+      ],
+      "answerVerified": false,
+      "aiInferredAnswer": true,
+      "answerAuthority": "依講義課文內容與題意推導之解析答案，非出版社官方答案卷；若取得官方答案以官方為準",
+      "fixedOptions": true,
+      "preserveOptionOrder": true,
+      "chapterTags": [
+        "chinese-7-1-lesson-09"
+      ],
+      "type": "mcq",
+      "originalQuestionType": "○×判斷",
+      "runtimeQuestionType": "mcq",
+      "adaptedForWeb": true,
+      "sourceType": "lecture-workbook",
+      "sourceTitle": "國中國文講義第一冊第九課〈下雨天，真好〉實力驗收站",
+      "sourcePage": 79,
+      "lifecycle": "active",
+      "intro": "下列文句「　」中的詞語，屬於狀聲詞的請打○，不屬於狀聲詞的請打×。（原○×題改為選擇形式）"
+    },
+    {
+      "questionId": "261220210900102",
+      "revision": 1,
+      "number": 2,
+      "displayNumber": "語文練習2",
+      "bankGroup": "lecture-language",
+      "section": "講義原題｜二、語文練習",
+      "originalQuestionGroup": "二、語文練習",
+      "originalQuestionNumber": "語文練習2",
+      "q": "連日趕工令人疲憊，他一躺上床便「呼呼」大睡。「呼呼」是否為狀聲詞？",
+      "o": [
+        "○，是狀聲詞",
+        "×，不是狀聲詞"
+      ],
+      "a": 0,
+      "e": "呼呼摹擬熟睡的鼾聲，是狀聲詞。",
+      "conceptIds": [
+        "chinese-7-1-l09-onomatopoeia"
+      ],
+      "answerVerified": false,
+      "aiInferredAnswer": true,
+      "answerAuthority": "依講義課文內容與題意推導之解析答案，非出版社官方答案卷；若取得官方答案以官方為準",
+      "fixedOptions": true,
+      "preserveOptionOrder": true,
+      "chapterTags": [
+        "chinese-7-1-lesson-09"
+      ],
+      "type": "mcq",
+      "originalQuestionType": "○×判斷",
+      "runtimeQuestionType": "mcq",
+      "adaptedForWeb": true,
+      "sourceType": "lecture-workbook",
+      "sourceTitle": "國中國文講義第一冊第九課〈下雨天，真好〉實力驗收站",
+      "sourcePage": 79,
+      "lifecycle": "active",
+      "intro": "下列文句「　」中的詞語，屬於狀聲詞的請打○，不屬於狀聲詞的請打×。（原○×題改為選擇形式）"
+    },
+    {
+      "questionId": "261220210900103",
+      "revision": 1,
+      "number": 3,
+      "displayNumber": "語文練習3",
+      "bankGroup": "lecture-language",
+      "section": "講義原題｜二、語文練習",
+      "originalQuestionGroup": "二、語文練習",
+      "originalQuestionNumber": "語文練習3",
+      "q": "機場大廳熙熙「攘攘」，原來是有航班臨時取消。「攘攘」是否為狀聲詞？",
+      "o": [
+        "○，是狀聲詞",
+        "×，不是狀聲詞"
+      ],
+      "a": 1,
+      "e": "熙熙攘攘形容人多擁擠雜亂，攘攘不是摹擬聲音。",
+      "conceptIds": [
+        "chinese-7-1-l09-onomatopoeia"
+      ],
+      "answerVerified": false,
+      "aiInferredAnswer": true,
+      "answerAuthority": "依講義課文內容與題意推導之解析答案，非出版社官方答案卷；若取得官方答案以官方為準",
+      "fixedOptions": true,
+      "preserveOptionOrder": true,
+      "chapterTags": [
+        "chinese-7-1-lesson-09"
+      ],
+      "type": "mcq",
+      "originalQuestionType": "○×判斷",
+      "runtimeQuestionType": "mcq",
+      "adaptedForWeb": true,
+      "sourceType": "lecture-workbook",
+      "sourceTitle": "國中國文講義第一冊第九課〈下雨天，真好〉實力驗收站",
+      "sourcePage": 79,
+      "lifecycle": "active",
+      "intro": "下列文句「　」中的詞語，屬於狀聲詞的請打○，不屬於狀聲詞的請打×。（原○×題改為選擇形式）"
+    },
+    {
+      "questionId": "261220210900104",
+      "revision": 1,
+      "number": 4,
+      "displayNumber": "語文練習4",
+      "bankGroup": "lecture-language",
+      "section": "講義原題｜二、語文練習",
+      "originalQuestionGroup": "二、語文練習",
+      "originalQuestionNumber": "語文練習4",
+      "q": "施工大樓傳來轟「隆隆」的地鳴，令附近居民不得安寧。「隆隆」是否為狀聲詞？",
+      "o": [
+        "○，是狀聲詞",
+        "×，不是狀聲詞"
+      ],
+      "a": 0,
+      "e": "隆隆摹擬巨大的轟鳴聲，是狀聲詞。",
+      "conceptIds": [
+        "chinese-7-1-l09-onomatopoeia"
+      ],
+      "answerVerified": false,
+      "aiInferredAnswer": true,
+      "answerAuthority": "依講義課文內容與題意推導之解析答案，非出版社官方答案卷；若取得官方答案以官方為準",
+      "fixedOptions": true,
+      "preserveOptionOrder": true,
+      "chapterTags": [
+        "chinese-7-1-lesson-09"
+      ],
+      "type": "mcq",
+      "originalQuestionType": "○×判斷",
+      "runtimeQuestionType": "mcq",
+      "adaptedForWeb": true,
+      "sourceType": "lecture-workbook",
+      "sourceTitle": "國中國文講義第一冊第九課〈下雨天，真好〉實力驗收站",
+      "sourcePage": 79,
+      "lifecycle": "active",
+      "intro": "下列文句「　」中的詞語，屬於狀聲詞的請打○，不屬於狀聲詞的請打×。（原○×題改為選擇形式）"
+    },
+    {
+      "questionId": "261220210900105",
+      "revision": 1,
+      "number": 5,
+      "displayNumber": "語文練習5",
+      "bankGroup": "lecture-language",
+      "section": "講義原題｜二、語文練習",
+      "originalQuestionGroup": "二、語文練習",
+      "originalQuestionNumber": "語文練習5",
+      "q": "貼春聯時塗了太多膠，溢出的膠水將牆面弄得「黏答答」。「黏答答」是否為狀聲詞？",
+      "o": [
+        "○，是狀聲詞",
+        "×，不是狀聲詞"
+      ],
+      "a": 1,
+      "e": "黏答答形容黏膩的觸感，不是摹擬聲音。",
+      "conceptIds": [
+        "chinese-7-1-l09-onomatopoeia"
+      ],
+      "answerVerified": false,
+      "aiInferredAnswer": true,
+      "answerAuthority": "依講義課文內容與題意推導之解析答案，非出版社官方答案卷；若取得官方答案以官方為準",
+      "fixedOptions": true,
+      "preserveOptionOrder": true,
+      "chapterTags": [
+        "chinese-7-1-lesson-09"
+      ],
+      "type": "mcq",
+      "originalQuestionType": "○×判斷",
+      "runtimeQuestionType": "mcq",
+      "adaptedForWeb": true,
+      "sourceType": "lecture-workbook",
+      "sourceTitle": "國中國文講義第一冊第九課〈下雨天，真好〉實力驗收站",
+      "sourcePage": 79,
+      "lifecycle": "active",
+      "intro": "下列文句「　」中的詞語，屬於狀聲詞的請打○，不屬於狀聲詞的請打×。（原○×題改為選擇形式）"
+    }
+  ]
+}
