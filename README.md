@@ -1530,13 +1530,18 @@ chapter-bank/social/7-1/geography/
 │  ├─ practice-easy.json          # 20 題
 │  ├─ practice-medium.json        # 20 題
 │  └─ practice-hard.json          # 20 題
-└─ chapter-04/                    # 第4章 海岸與島嶼
-   ├─ practice-easy.json          # 20 題
-   ├─ practice-medium.json        # 20 題
-   └─ practice-hard.json          # 20 題
+├─ chapter-04/                    # 第4章 海岸與島嶼
+│  ├─ practice-easy.json          # 20 題
+│  ├─ practice-medium.json        # 20 題
+│  └─ practice-hard.json          # 20 題
+└─ chapter-05/                    # 第5章 天氣與氣候（講義題庫，非三級自編）
+   ├─ reference.json              # 講義重點整理（p.40–42，8 sections）
+   ├─ lecture-basic.json          # 講義基礎實力題 17 題
+   ├─ lecture-advanced.json       # 講義精熟思考題 20 題
+   └─ lecture-literacy.json       # 講義素養 UP 題組 5 題
 ```
 
-目前地理正式題庫共 **210 題**。第 5 章〈天氣與氣候〉、第 6 章〈水文〉仍存在於正式 chapter tree，但目前尚未建立並接入上述正式題庫。
+目前地理三級自編正式題庫共 **210 題**；第 5 章〈天氣與氣候〉另建講義原題題庫 **42 題**（基礎17＋精熟20＋素養5，附 WebP 圖，答案依講義推導、非官方答案卷）與教材參考資料，已接入網站。第 6 章〈水文〉仍存在於正式 chapter tree，尚未建立題庫。
 
 ### 18.1.2 歷史
 

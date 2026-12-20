@@ -45,6 +45,18 @@
       questionCount: 20,
       pointsPerQuestion: 5
     },
+    'geo-05': {
+      title: '第5章　天氣與氣候',
+      subtitle: '天氣與氣候｜講義題庫',
+      path: 'chapter-bank/social/7-1/geography/chapter-05',
+      hidePractice: true,
+      supplementalBanks: [
+        { label: '講義基礎實力題', icon: '📗', count: 17, paths: ['lecture-basic.json'], desc: '填充2＋選擇15｜講義原題，答案依講義推導非官方' },
+        { label: '講義精熟思考題', icon: '📘', count: 20, paths: ['lecture-advanced.json'], desc: '單題20｜含會考題，答案依講義推導非官方' },
+        { label: '講義素養 UP 題組', icon: '📙', count: 5, paths: ['lecture-literacy.json'], desc: '題組5｜答案依講義推導非官方' },
+        { label: '講義原題全部', icon: '📚', count: 42, key: 'social-7-1-geo05-lecture-all', title: '第5章 天氣與氣候｜講義原題全部', subtitle: '社會七上｜地理｜講義原題｜42 題', paths: ['lecture-basic.json', 'lecture-advanced.json', 'lecture-literacy.json'], desc: '基礎17＋精熟20＋素養5 一次作答，答案依講義推導非官方' }
+      ]
+    },
     'hist-01': {
       title: '第1章　史前臺灣與原住民文化',
       subtitle: '導言＋第1章｜選擇難度',
@@ -218,11 +230,13 @@
       if (!questions.length) throw new Error('題庫沒有可作答題目');
       if (typeof banks === 'undefined' || typeof startExam !== 'function') throw new Error('題庫引擎尚未就緒');
 
-      const key = data.exam?.difficulty || data.exam?.key || `social-7-1-${currentChapterKey}-school`;
+      const key = bankConfig?.key || data.exam?.difficulty || data.exam?.key || `social-7-1-${currentChapterKey}-school`;
       banks[key] = questions;
       window.examContexts = window.examContexts || {};
       window.examContexts[key] = {
         ...(data.exam || {}),
+        ...(bankConfig?.title ? { title: bankConfig.title } : {}),
+        ...(bankConfig?.subtitle ? { subtitle: bankConfig.subtitle } : {}),
         key,
         reviewOnly: !!bankConfig?.reviewOnly,
         analysisEligible: bankConfig?.reviewOnly ? false : (data.exam?.analysisEligible ?? true),
@@ -305,9 +319,9 @@
       <button class="catalog-back" id="backSocialGeo01Btn">← 返回${backText}</button>
       <div class="catalog-path">社會　›　${pathLabel}　›　七年級上學期（一上）　›　第一冊　›　${chapter.title}</div>
       <h2 class="catalog-title">${chapter.title}</h2>
-      <p class="catalog-sub">目前先以文字選擇題為主；${chapter.questionCounts ? `簡易 ${chapter.questionCounts.easy} 題、中等 ${chapter.questionCounts.medium} 題、困難 ${chapter.questionCounts.hard} 題，採百分制。` : `每個難度 ${chapter.questionCount} 題，每題 ${chapter.pointsPerQuestion} 分。`}</p>
+      <p class="catalog-sub">${chapter.hidePractice ? '講義原題共 42 題，可分段作答或一次全部作答，採百分制；答案依講義重點推導，非官方答案卷。' : `目前先以文字選擇題為主；${chapter.questionCounts ? `簡易 ${chapter.questionCounts.easy} 題、中等 ${chapter.questionCounts.medium} 題、困難 ${chapter.questionCounts.hard} 題，採百分制。` : `每個難度 ${chapter.questionCount} 題，每題 ${chapter.pointsPerQuestion} 分。`}`}</p>
       <div class="catalog-grid">
-        ${Object.entries(LEVELS).map(([key, item]) => `
+        ${chapter.hidePractice ? '' : Object.entries(LEVELS).map(([key, item]) => `
           <button class="catalog-card" id="socialGeo01${key[0].toUpperCase() + key.slice(1)}Btn">
             <span class="top"><span class="icon">${item.icon}</span><strong>${item.label}</strong><span class="catalog-badge">${chapter.questionCounts?.[key] ?? chapter.questionCount} 題</span></span>
             <span class="desc">${item.desc}</span>
@@ -336,6 +350,8 @@
   function showSocialGeo01MenuAfterExam() {
     renderSocialGeo01Menu();
   }
+
+  window.openSocialChapterBank = openSocialGeo01Menu;
 
   document.addEventListener('click', event => {
     const chapter = event.target.closest?.('[data-social-chapter="geo-01"], [data-social-chapter="geo-02"], [data-social-chapter="geo-03"], [data-social-chapter="geo-04"], [data-social-chapter="hist-01"], [data-social-chapter="hist-02"], [data-social-chapter="hist-03"], [data-social-chapter="hist-05"], [data-social-chapter="civics-01"], [data-social-chapter="civics-02"], [data-social-chapter="civics-03"]');

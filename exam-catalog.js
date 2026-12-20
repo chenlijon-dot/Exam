@@ -311,7 +311,7 @@
         { key: 'geo-03', code: '第3章', title: '地形', page: 34, type: 'chapter', referenceReady: true, detail: 'p.34～47 教材已收錄；辨識檔與 canonical 教材知識庫已建立' },
         { key: 'geo-04', code: '第4章', title: '海岸與島嶼', page: 48, type: 'chapter', referenceReady: true, detail: 'p.48～59 教材已收錄；辨識檔與 canonical 教材知識庫已建立' },
         { key: 'geo-inquiry-02', code: '問題探究', title: '從高山高麗菜看臺灣山地的開發與影響', page: 58, type: 'inquiry' },
-        { key: 'geo-05', code: '第5章', title: '天氣與氣候', page: 60, type: 'chapter' },
+        { key: 'geo-05', code: '第5章', title: '天氣與氣候', page: 60, type: 'chapter', referenceReady: true, referencePath: 'chapter-bank/social/7-1/geography/chapter-05/reference.json', bankReady: true, bankCount: 42, detail: '講義 p.40～47 已收錄；教材參考資料與講義原題 42 題已建立' },
         { key: 'geo-06', code: '第6章', title: '水文', page: 76, type: 'chapter' },
         { key: 'geo-inquiry-03', code: '問題探究', title: '颱風與生活', page: 88, type: 'inquiry' }
       ]
@@ -614,18 +614,62 @@
       <button class="catalog-back" id="backSocial71ChaptersBtn">← 返回章節</button>
       <div class="catalog-path">社會　›　${area.name}　›　七年級上學期（一上）　›　第一冊　›　${chapter.code} ${chapter.title}</div>
       <h2 class="catalog-title">${chapter.code}　${chapter.title}</h2>
-      <p class="catalog-sub">課本起始頁 p.${chapter.page}｜${chapter.referenceReady ? '教材原圖、辨識檔與 canonical 教材知識庫已建立；題庫待後續建置。' : '目前僅完成目錄定位，教材內容與題庫待後續收錄。'}</p>
+      <p class="catalog-sub">課本起始頁 p.${chapter.page}｜${chapter.bankReady ? '講義教材參考資料與講義原題題庫已建立。' : (chapter.referenceReady ? '教材原圖、辨識檔與 canonical 教材知識庫已建立；題庫待後續建置。' : '目前僅完成目錄定位，教材內容與題庫待後續收錄。')}</p>
       <div class="catalog-grid">
-        <button class="catalog-card chapter-card" disabled>
+        <button class="catalog-card chapter-card" id="socialChapterReferenceBtn" ${chapter.referencePath ? '' : 'disabled'}>
           <span class="top"><strong>📚 教材參考資料</strong><span class="catalog-badge ${chapter.referenceReady ? 'reference' : 'soon'}">${chapter.referenceReady ? '已收錄' : '待收錄'}</span></span>
-          <span class="desc">${chapter.referenceReady ? '原始教材影像已歸檔，教材辨識檔與 canonical 教材知識庫已建立。' : '收到本章課本／講義後，依教材整理 SOP 建立辨識檔與 canonical 教材知識庫。'}</span>
+          <span class="desc">${chapter.referencePath ? '講義重點整理：天氣要素、降水與鋒面、氣候名詞、臺灣氣候特徵與氣象災害。' : (chapter.referenceReady ? '原始教材影像已歸檔，教材辨識檔與 canonical 教材知識庫已建立。' : '收到本章課本／講義後，依教材整理 SOP 建立辨識檔與 canonical 教材知識庫。')}</span>
         </button>
-        <button class="catalog-card chapter-card" disabled>
-          <span class="top"><strong>📝 章節題庫</strong><span class="catalog-badge soon">待建</span></span>
-          <span class="desc">教材內容確認後，再建立自編題與各校段考拆解題。</span>
+        <button class="catalog-card chapter-card" id="socialChapterBankBtn" ${chapter.bankReady ? '' : 'disabled'}>
+          <span class="top"><strong>📝 章節題庫</strong><span class="catalog-badge ${chapter.bankReady ? 'reference' : 'soon'}">${chapter.bankReady ? `${chapter.bankCount || ''} 題已建立` : '待建'}</span></span>
+          <span class="desc">${chapter.bankReady ? '講義原題：基礎實力17＋精熟思考20＋素養 UP 5，附圖與逐題解析；答案依講義推導，非官方答案卷。' : '教材內容確認後，再建立自編題與各校段考拆解題。'}</span>
         </button>
       </div>`;
     $('#backSocial71ChaptersBtn')?.addEventListener('click', () => showSocial71Chapters(areaKey));
+    $('#socialChapterReferenceBtn')?.addEventListener('click', () => showSocialChapterReference(areaKey, chapter.key));
+    $('#socialChapterBankBtn')?.addEventListener('click', () => window.openSocialChapterBank?.(chapter.key));
+  }
+
+  async function showSocialChapterReference(areaKey, chapterKey) {
+    const area = SOCIAL_7_1_AREAS[areaKey];
+    const chapter = area?.chapters.find(item => item.key === chapterKey);
+    if (!area || !chapter?.referencePath) return;
+    setHeader(`${area.name}第一冊｜${chapter.code}`, '教材參考資料');
+    document.title = `${chapter.code} ${chapter.title} 教材參考資料｜${area.name}第一冊`;
+    $('#catalogContent').innerHTML = `
+      <button class="catalog-back" id="backSocialChapterBtn">← 返回${chapter.code}</button>
+      <div class="catalog-path">社會　›　${area.name}　›　七年級上學期（一上）　›　第一冊　›　${chapter.code} ${chapter.title}　›　教材參考資料</div>
+      <h2 class="catalog-title">${chapter.code}　${chapter.title}</h2>
+      <p class="catalog-sub">教材參考資料載入中…</p>`;
+    $('#backSocialChapterBtn')?.addEventListener('click', () => showSocial71Chapter(areaKey, chapterKey));
+    try {
+      const response = await fetch(chapter.referencePath, { cache: 'no-store' });
+      if (!response.ok) throw new Error(`HTTP ${response.status}`);
+      const data = await response.json();
+      const contentEl = $('#catalogContent');
+      if (!contentEl) return;
+      contentEl.innerHTML = `
+        <button class="catalog-back" id="backSocialChapterBtn">← 返回${chapter.code}</button>
+        <div class="catalog-path">社會　›　${area.name}　›　七年級上學期（一上）　›　第一冊　›　${chapter.code} ${chapter.title}　›　教材參考資料</div>
+        <h2 class="catalog-title">${data.lessonCode || chapter.code}　${data.title || chapter.title}</h2>
+        <p class="catalog-sub">${data.pageRange || ''}${data.theme ? '｜' + data.theme : ''}</p>
+        <section class="english-reference-section">
+          <h3>本章學習重點</h3>
+          <ul class="english-reference-list">${(data.learningGoals || []).map(item => `<li>${item}</li>`).join('')}</ul>
+        </section>
+        ${(data.sections || []).map(renderEnglishReferenceSection).join('')}
+        ${data.sourceNote ? `<div class="english-reference-source">${data.sourceNote}</div>` : ''}`;
+      $('#backSocialChapterBtn')?.addEventListener('click', () => showSocial71Chapter(areaKey, chapterKey));
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    } catch (error) {
+      console.error('[social-reference] load failed', error);
+      $('#catalogContent').innerHTML = `
+        <button class="catalog-back" id="backSocialChapterBtn">← 返回${chapter.code}</button>
+        <div class="catalog-path">社會　›　${area.name}　›　七年級上學期（一上）　›　第一冊　›　${chapter.code} ${chapter.title}　›　教材參考資料</div>
+        <h2 class="catalog-title">教材參考資料載入失敗</h2>
+        <p class="catalog-sub">請重新整理後再試一次。</p>`;
+      $('#backSocialChapterBtn')?.addEventListener('click', () => showSocial71Chapter(areaKey, chapterKey));
+    }
   }
 
   let englishDictionaryScriptPromise = null;
@@ -1030,10 +1074,12 @@
       body = `<ul class="english-reference-list">${(section.items || []).map(item => `<li>${item}</li>`).join('')}</ul>`;
     }
 
+    const image = section.image ? `<div class="question-media"><img src="${section.image}" alt="${section.imageAlt || section.title || '教材附圖'}" loading="lazy" style="max-width:100%;height:auto"></div>` : '';
     return `
       <section class="english-reference-section">
         <h3>${section.title || ''}${page}</h3>
         ${body}
+        ${image}
       </section>`;
   }
 
