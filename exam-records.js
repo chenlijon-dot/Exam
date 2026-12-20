@@ -4,7 +4,7 @@
   const RECORDS_KEY = 'examRecords.v1';
   const TOKEN_KEY = 'examRecords.githubToken.session';
   const RECORD_REPO = 'chenlijon-dot/Exam-Record';
-  const LETTERS = ['A','B','C','D'];
+  const LETTERS = ['A','B','C','D','E','F'];
 
   let examStartedAt = null;
   let lastRecordedSignature = '';

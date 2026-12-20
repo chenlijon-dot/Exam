@@ -22,7 +22,7 @@
     .difficulty:hover{transform:translateY(-2px);border-color:#93b4fb;box-shadow:0 7px 20px rgba(37,99,235,.1)}
     .difficulty strong{display:block;font-size:1.25rem;margin-bottom:5px}.difficulty span{display:block;color:var(--muted);font-size:.94rem}
     .easy strong{color:#15803d}.medium strong{color:#b45309}.hard strong{color:#b91c1c}
-    .qtitle{font-weight:750;margin-bottom:12px}.num{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--soft);color:var(--brand);margin-right:8px}
+    .qtitle{font-weight:750;margin-bottom:12px}.num{display:inline-grid;place-items:center;min-width:30px;height:30px;padding:0 8px;border-radius:999px;background:var(--soft);color:var(--brand);margin-right:8px;white-space:nowrap;vertical-align:middle}
     label.option{display:block;border:1px solid var(--line);border-radius:12px;padding:11px 12px;margin:8px 0;cursor:pointer;transition:.15s;background:#fff}
     label.option:hover{border-color:#9db9fb;background:#f8fbff}label.option:has(input:checked){border-color:var(--brand);background:#eff6ff}
     input[type=radio]{margin-right:8px;transform:scale(1.12)}
@@ -136,7 +136,7 @@ const banks={
   {questionId:'260921095121087',revision:1,q:'科學結論最理想的態度是？',o:['依現有證據暫時接受，遇到新證據可修正','一旦發表永遠不能改','只相信權威','只保留符合直覺的結果'],a:0,e:'科學知識會依新證據持續檢驗與修正。'}
  ]
 };
-const letters=['A','B','C','D']; const names={easy:'簡易',medium:'中等',hard:'困難'}; let level=null,questions=[],graded=false;
+const letters=['A','B','C','D','E','F']; const names={easy:'簡易',medium:'中等',hard:'困難'}; let level=null,questions=[],graded=false;
 const startScreen=document.getElementById('startScreen'),examScreen=document.getElementById('examScreen'),quiz=document.getElementById('quiz'),result=document.getElementById('result');
 function startExam(selected){
  level=selected; questions=banks[level]; graded=false;
