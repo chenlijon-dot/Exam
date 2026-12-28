@@ -203,8 +203,8 @@
     },
     {
       key: 'chinese-7-1-self-03', code: '自學三', title: '曹操掉下去了', author: '王文華', page: 184,
-      type: 'self', referenceReady: false, bankMenuReady: false,
-      desc: '自學篇章；目錄已確認，題庫待建。'
+      type: 'self', referenceReady: false, bankMenuReady: true,
+      desc: '講義實力驗收站 35 題已收錄（綜合測驗 30／閱讀測驗 5）；答案為依課文推導，非官方答案卷。'
     }
   ];
 

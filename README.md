@@ -1230,6 +1230,8 @@ chapter-bank/chinese/7-1/lesson-06/practice-hard.json
 
 2026-12-20：第八課〈紙船印象〉、第九課〈下雨天，真好〉講義題庫各新增 55 題（國字注音 10／語文練習 5／綜合測驗 33／閱讀測驗 7），為講義實力驗收站原題，非自編題、非各校段考題。資料位於 `chapter-bank/chinese/7-1/lesson-08/lecture-{zhuyin,language,comprehensive,reading}.json` 與 `lesson-09/` 同名檔案，透過 `exam-chinese-school.js` 載入，可分段作答或一次作答全部 55 題；國字注音填寫題與語文練習非選擇題改為選擇形式並逐題標示 `adaptedForWeb`。答案為依課文與題意推導之解析（`answerVerified: false`、`aiInferredAnswer: true`），非出版社官方答案卷。
 
+2026-12-28：自學三〈曹操掉下去了〉講義題庫新增 35 題（綜合測驗 30／閱讀測驗 5），為講義實力驗收站原題（p.108–113），非自編題、非各校段考題，全部為標準四選一、無格式轉換。資料位於 `chapter-bank/chinese/7-1/self-03/lecture-{comprehensive,reading}.json`，透過 `exam-chinese-school.js` 載入，可分段作答或一次作答全部 35 題。答案為依課文與題意推導之解析（`answerVerified: false`、`aiInferredAnswer: true`），非出版社官方答案卷；綜合第 5 題列命題疑義，詳解已註明。
+
 # 17. 自然七上 chapter tree
 
 目前 authority 章節樹：

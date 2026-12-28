@@ -1,0 +1,1171 @@
+{
+  "schemaVersion": 3,
+  "exam": {
+    "key": "chinese-7-1-self03-lecture-comprehensive",
+    "difficulty": "chinese-7-1-self03-lecture-comprehensive",
+    "examType": "chinese-lecture-lesson",
+    "examTypeLabel": "國文七上 自學三〈曹操掉下去了〉｜講義題庫｜綜合測驗",
+    "title": "自學三〈曹操掉下去了〉｜講義綜合測驗",
+    "subtitle": "國文第一冊｜講義原題｜綜合測驗｜30 題",
+    "subject": "chinese",
+    "subjectLabel": "國文",
+    "semester": "7-1",
+    "semesterLabel": "七年級上學期",
+    "unitGroup": "book-1",
+    "unitGroupLabel": "第一冊",
+    "section": "self-03",
+    "unit": "自學三〈曹操掉下去了〉",
+    "difficultyLabel": "講義綜合測驗",
+    "scoreMode": "percent",
+    "analysisEligible": true,
+    "preserveOptionOrder": true,
+    "sourceType": "lecture-workbook",
+    "lifecycle": "active",
+    "questionCount": 30,
+    "answerAuthority": "依講義課文內容與題意推導之解析答案，非出版社官方答案卷；若取得官方答案以官方為準",
+    "sourceNote": "依 Google Drive 國中教材參考資料國文第一冊自學三〈曹操掉下去了〉講義照片（p.108–113）轉錄實力驗收站原題，保留原題號與原選項順序；全部為標準四選一單選題，無格式轉換。答案為依課文與題意推導，非官方答案卷。"
+  },
+  "questions": [
+    {
+      "questionId": "261228230302001",
+      "revision": 1,
+      "number": 1,
+      "displayNumber": "綜合1",
+      "bankGroup": "lecture-comprehensive",
+      "section": "講義原題｜一、綜合測驗",
+      "originalQuestionGroup": "一、綜合測驗",
+      "originalQuestionNumber": "綜合1",
+      "q": "下列文句，何者用字完全正確？",
+      "o": [
+        "趙雲廝殺了一整天，筋疲力盡的來到長阪橋",
+        "身後殺聲震天，正感到驚徨時，抬頭便見張飛一人",
+        "只見張飛手提著長矛，曹操心想又是孔明的槍計，不敢貿然前進",
+        "張飛大喝一聲，眾人看張飛如此氣概，便想退兵了。"
+      ],
+      "a": 3,
+      "e": "(A)「筋疲力盡的來到」是動詞前修飾，應用「地」。(B)「驚徨」的「徨」是徬徨的徨（彳部，徘徊不定），應作「驚惶」（心部，恐懼不安）；「驚惶」本身是正確詞語，錯的是原題用了形近的「徨」。(C)「槍」是武器，計謀不能寫成「槍計」，用字錯誤。(D)用字全對，「大喝」讀ㄏㄜˋ，正是講義字音辨析的用法。",
+      "conceptIds": [
+        "chinese-7-1-self03-comprehensive"
+      ],
+      "answerVerified": false,
+      "aiInferredAnswer": true,
+      "answerAuthority": "依講義課文內容與題意推導之解析答案，非出版社官方答案卷；若取得官方答案以官方為準",
+      "fixedOptions": true,
+      "preserveOptionOrder": true,
+      "chapterTags": [
+        "chinese-7-1-self-03"
+      ],
+      "type": "mcq",
+      "originalQuestionType": "單選題",
+      "runtimeQuestionType": "mcq",
+      "adaptedForWeb": false,
+      "sourceType": "lecture-workbook",
+      "sourceTitle": "國中國文講義第一冊自學三〈曹操掉下去了〉實力驗收站",
+      "sourcePage": 109,
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "261228230302002",
+      "revision": 1,
+      "number": 2,
+      "displayNumber": "綜合2",
+      "bankGroup": "lecture-comprehensive",
+      "section": "講義原題｜一、綜合測驗",
+      "originalQuestionGroup": "一、綜合測驗",
+      "originalQuestionNumber": "綜合2",
+      "q": "下列選項「　」中的形近字，何組讀音前後相同？",
+      "o": [
+        "驚「嚇」／身世顯「赫」",
+        "剪「黏」技巧／「玷」汙",
+        "「拼」貼／合「併」",
+        "「擺」布／裙「襬」。"
+      ],
+      "a": 3,
+      "e": "(A)嚇ㄒㄧㄚˋ／赫ㄏㄜˋ。(B)黏ㄋㄧㄢˊ／玷ㄉㄧㄢˋ。(C)拼ㄆㄧㄣ／併ㄅㄧㄥˋ。(D)擺、襬都讀ㄅㄞˇ，讀音相同。",
+      "conceptIds": [
+        "chinese-7-1-self03-comprehensive"
+      ],
+      "answerVerified": false,
+      "aiInferredAnswer": true,
+      "answerAuthority": "依講義課文內容與題意推導之解析答案，非出版社官方答案卷；若取得官方答案以官方為準",
+      "fixedOptions": true,
+      "preserveOptionOrder": true,
+      "chapterTags": [
+        "chinese-7-1-self-03"
+      ],
+      "type": "mcq",
+      "originalQuestionType": "單選題",
+      "runtimeQuestionType": "mcq",
+      "adaptedForWeb": false,
+      "sourceType": "lecture-workbook",
+      "sourceTitle": "國中國文講義第一冊自學三〈曹操掉下去了〉實力驗收站",
+      "sourcePage": 110,
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "261228230302003",
+      "revision": 1,
+      "number": 3,
+      "displayNumber": "綜合3",
+      "bankGroup": "lecture-comprehensive",
+      "section": "講義原題｜一、綜合測驗",
+      "originalQuestionGroup": "一、綜合測驗",
+      "originalQuestionNumber": "綜合3",
+      "q": "下列「　」中的注音寫成國字後，何組字形前後相同？",
+      "o": [
+        "「ㄏㄨˊ」疑／「ㄏㄨˊ」假虎威",
+        "飛「ㄧㄢˊ」走壁／千「ㄧㄢˊ」萬壑",
+        "吆「ㄏㄜˋ」／恐「ㄏㄜˋ」",
+        "雕「ㄌㄧㄤˊ」／「ㄌㄧㄤˊ」溪。"
+      ],
+      "a": 0,
+      "e": "(A)狐疑、狐假虎威，都是「狐」，正是講義字形辨析的字。(B)飛簷走壁的「簷」／千巖萬壑的「巖」。(C)吆喝的「喝」／恐嚇的「嚇」。(D)雕樑的「樑」／梁溪的「梁」。",
+      "conceptIds": [
+        "chinese-7-1-self03-comprehensive"
+      ],
+      "answerVerified": false,
+      "aiInferredAnswer": true,
+      "answerAuthority": "依講義課文內容與題意推導之解析答案，非出版社官方答案卷；若取得官方答案以官方為準",
+      "fixedOptions": true,
+      "preserveOptionOrder": true,
+      "chapterTags": [
+        "chinese-7-1-self-03"
+      ],
+      "type": "mcq",
+      "originalQuestionType": "單選題",
+      "runtimeQuestionType": "mcq",
+      "adaptedForWeb": false,
+      "sourceType": "lecture-workbook",
+      "sourceTitle": "國中國文講義第一冊自學三〈曹操掉下去了〉實力驗收站",
+      "sourcePage": 110,
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "261228230302004",
+      "revision": 1,
+      "number": 4,
+      "displayNumber": "綜合4",
+      "bankGroup": "lecture-comprehensive",
+      "section": "講義原題｜一、綜合測驗",
+      "originalQuestionGroup": "一、綜合測驗",
+      "originalQuestionNumber": "綜合4",
+      "q": "下列選項「　」中的字，何組讀音前後相同？",
+      "o": [
+        "「溜」滑梯／話說得挺「溜」",
+        "「磨」損／「磨」蹭",
+        "「省」時／反「省」",
+        "當頭棒「喝」／「喝」西北風。"
+      ],
+      "a": 1,
+      "e": "(A)溜滑梯ㄌㄧㄡ／挺溜ㄌㄧㄡˋ。(B)磨損、磨蹭都讀ㄇㄛˊ，讀音相同。(C)省時ㄕㄥˇ／反省ㄒㄧㄥˇ。(D)當頭棒喝讀ㄏㄜˋ（高聲呵斥），喝西北風讀ㄏㄜ（與喝水同音），不同。",
+      "conceptIds": [
+        "chinese-7-1-self03-comprehensive"
+      ],
+      "answerVerified": false,
+      "aiInferredAnswer": true,
+      "answerAuthority": "依講義課文內容與題意推導之解析答案，非出版社官方答案卷；若取得官方答案以官方為準",
+      "fixedOptions": true,
+      "preserveOptionOrder": true,
+      "chapterTags": [
+        "chinese-7-1-self-03"
+      ],
+      "type": "mcq",
+      "originalQuestionType": "單選題",
+      "runtimeQuestionType": "mcq",
+      "adaptedForWeb": false,
+      "sourceType": "lecture-workbook",
+      "sourceTitle": "國中國文講義第一冊自學三〈曹操掉下去了〉實力驗收站",
+      "sourcePage": 110,
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "261228230302005",
+      "revision": 1,
+      "number": 5,
+      "displayNumber": "綜合5",
+      "bankGroup": "lecture-comprehensive",
+      "section": "講義原題｜一、綜合測驗",
+      "originalQuestionGroup": "一、綜合測驗",
+      "originalQuestionNumber": "綜合5",
+      "q": "下列選項「　」中的字，何組意思前後相同？",
+      "o": [
+        "統「領」軍隊／「領」會",
+        "廟「頂」／「頂」著小雨",
+        "「絕」技／「絕」響",
+        "盔「甲」／指「甲」。"
+      ],
+      "a": 3,
+      "e": "(A)統領是統率，領會是曉悟。(B)廟頂是最高處，頂著是支撐、冒著。(C)絕技是獨特的技藝，絕響是斷絕、消失。(D)盔甲的「甲」是護身衣物，指甲的「甲」是角質硬殼，辭典分列不同義項；但兩者都有「保護作用的外層」共同概念，命題者應以此歸為相同，故暫採D，列為命題疑義，待出版社答案確認。",
+      "conceptIds": [
+        "chinese-7-1-self03-comprehensive"
+      ],
+      "answerVerified": false,
+      "aiInferredAnswer": true,
+      "answerAuthority": "依講義課文內容與題意推導之解析答案，非出版社官方答案卷；若取得官方答案以官方為準",
+      "fixedOptions": true,
+      "preserveOptionOrder": true,
+      "chapterTags": [
+        "chinese-7-1-self-03"
+      ],
+      "type": "mcq",
+      "originalQuestionType": "單選題",
+      "runtimeQuestionType": "mcq",
+      "adaptedForWeb": false,
+      "sourceType": "lecture-workbook",
+      "sourceTitle": "國中國文講義第一冊自學三〈曹操掉下去了〉實力驗收站",
+      "sourcePage": 110,
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "261228230302006",
+      "revision": 1,
+      "number": 6,
+      "displayNumber": "綜合6",
+      "bankGroup": "lecture-comprehensive",
+      "section": "講義原題｜一、綜合測驗",
+      "originalQuestionGroup": "一、綜合測驗",
+      "originalQuestionNumber": "綜合6",
+      "q": "「那有誰能修好我的娃娃？」句中「修」字的意思，與下列哪個「修」字相同？",
+      "o": [
+        "維「修」",
+        "「修」飾",
+        "「修」身",
+        "進「修」。"
+      ],
+      "a": 0,
+      "e": "題幹的「修」是修理、修復。(A)維修也是修理。(B)修飾是裝飾、潤飾。(C)修身是培養品德。(D)進修是學習、研習。",
+      "conceptIds": [
+        "chinese-7-1-self03-comprehensive"
+      ],
+      "answerVerified": false,
+      "aiInferredAnswer": true,
+      "answerAuthority": "依講義課文內容與題意推導之解析答案，非出版社官方答案卷；若取得官方答案以官方為準",
+      "fixedOptions": true,
+      "preserveOptionOrder": true,
+      "chapterTags": [
+        "chinese-7-1-self-03"
+      ],
+      "type": "mcq",
+      "originalQuestionType": "單選題",
+      "runtimeQuestionType": "mcq",
+      "adaptedForWeb": false,
+      "sourceType": "lecture-workbook",
+      "sourceTitle": "國中國文講義第一冊自學三〈曹操掉下去了〉實力驗收站",
+      "sourcePage": 110,
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "261228230302007",
+      "revision": 1,
+      "number": 7,
+      "displayNumber": "綜合7",
+      "bankGroup": "lecture-comprehensive",
+      "section": "講義原題｜一、綜合測驗",
+      "originalQuestionGroup": "一、綜合測驗",
+      "originalQuestionNumber": "綜合7",
+      "q": "下列文句「　」中的詞語，何者使用正確？",
+      "o": [
+        "這座石像以太極為「刻漏」主題",
+        "「研磨」許久，他才決定出國深造",
+        "地震後，店內的陳設全部「傾倒」在地",
+        "嬌小的她為了被看見，只好「跳腳」把手舉高。"
+      ],
+      "a": 2,
+      "e": "(A)刻漏是古代計時器，不能當雕刻主題，應說「雕刻」。(B)研磨是磨碎或深入研究，思考猶豫應說「琢磨」。(C)傾倒是倒下，使用正確。(D)跳腳是著急跺腳，踮高應說「踮腳」。",
+      "conceptIds": [
+        "chinese-7-1-self03-comprehensive"
+      ],
+      "answerVerified": false,
+      "aiInferredAnswer": true,
+      "answerAuthority": "依講義課文內容與題意推導之解析答案，非出版社官方答案卷；若取得官方答案以官方為準",
+      "fixedOptions": true,
+      "preserveOptionOrder": true,
+      "chapterTags": [
+        "chinese-7-1-self-03"
+      ],
+      "type": "mcq",
+      "originalQuestionType": "單選題",
+      "runtimeQuestionType": "mcq",
+      "adaptedForWeb": false,
+      "sourceType": "lecture-workbook",
+      "sourceTitle": "國中國文講義第一冊自學三〈曹操掉下去了〉實力驗收站",
+      "sourcePage": 110,
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "261228230302008",
+      "revision": 1,
+      "number": 8,
+      "displayNumber": "綜合8",
+      "bankGroup": "lecture-comprehensive",
+      "section": "講義原題｜一、綜合測驗",
+      "originalQuestionGroup": "一、綜合測驗",
+      "originalQuestionNumber": "綜合8",
+      "q": "下列文句「　」中的疊字詞，何者使用最不恰當？",
+      "o": [
+        "廟頂泥偶被風吹落幾個後，顯得「密密麻麻」",
+        "古代技藝全靠「子子孫孫」口耳相授",
+        "金龍師做剪黏的時候，總是「孜孜矻矻」",
+        "師傅仔細「挑挑選選」，才找到合適的素材。"
+      ],
+      "a": 0,
+      "e": "「密密麻麻」形容又多又密；泥偶被吹落幾個之後只會變稀疏，前後矛盾，最不恰當。(B)子子孫孫指世世代代。(C)孜孜矻矻形容勤勉不懈。(D)挑挑選選是課文原句，用法正確。",
+      "conceptIds": [
+        "chinese-7-1-self03-comprehensive"
+      ],
+      "answerVerified": false,
+      "aiInferredAnswer": true,
+      "answerAuthority": "依講義課文內容與題意推導之解析答案，非出版社官方答案卷；若取得官方答案以官方為準",
+      "fixedOptions": true,
+      "preserveOptionOrder": true,
+      "chapterTags": [
+        "chinese-7-1-self-03"
+      ],
+      "type": "mcq",
+      "originalQuestionType": "單選題",
+      "runtimeQuestionType": "mcq",
+      "adaptedForWeb": false,
+      "sourceType": "lecture-workbook",
+      "sourceTitle": "國中國文講義第一冊自學三〈曹操掉下去了〉實力驗收站",
+      "sourcePage": 110,
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "261228230302009",
+      "revision": 1,
+      "number": 9,
+      "displayNumber": "綜合9〔進階〕",
+      "bankGroup": "lecture-comprehensive",
+      "section": "講義原題｜一、綜合測驗",
+      "originalQuestionGroup": "一、綜合測驗",
+      "originalQuestionNumber": "綜合9〔進階〕",
+      "q": "「太魯閣國家公園景色壯麗，教人目不暇給，真可說是□□□□！」句中缺空處填入下列何者最恰當？",
+      "o": [
+        "異曲同工",
+        "鬼斧神工",
+        "巧奪天工",
+        "偷工減料。"
+      ],
+      "a": 1,
+      "e": "太魯閣是天然景觀。「鬼斧神工」形容天然的精巧神妙，最恰當。(A)異曲同工指方法不同效果相同。(C)巧奪天工形容人工技藝勝過天然，用在人造作品。(D)偷工減料是負面批評。",
+      "conceptIds": [
+        "chinese-7-1-self03-comprehensive"
+      ],
+      "answerVerified": false,
+      "aiInferredAnswer": true,
+      "answerAuthority": "依講義課文內容與題意推導之解析答案，非出版社官方答案卷；若取得官方答案以官方為準",
+      "fixedOptions": true,
+      "preserveOptionOrder": true,
+      "chapterTags": [
+        "chinese-7-1-self-03"
+      ],
+      "type": "mcq",
+      "originalQuestionType": "單選題",
+      "runtimeQuestionType": "mcq",
+      "adaptedForWeb": false,
+      "sourceType": "lecture-workbook",
+      "sourceTitle": "國中國文講義第一冊自學三〈曹操掉下去了〉實力驗收站",
+      "sourcePage": 110,
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "261228230302010",
+      "revision": 1,
+      "number": 10,
+      "displayNumber": "綜合10",
+      "bankGroup": "lecture-comprehensive",
+      "section": "講義原題｜一、綜合測驗",
+      "originalQuestionGroup": "一、綜合測驗",
+      "originalQuestionNumber": "綜合10",
+      "q": "下列文句「　」中的詞語經替換後，何者意思不變？",
+      "o": [
+        "清晨時分，一陣「地動天搖」→天旋地轉",
+        "金龍師祖的做工精細，人物造型「栩栩如生」→活靈活現",
+        "曹操統領百萬大軍，「志得意滿」→澹泊明志",
+        "哪還能「爬高鑽低」到廟頂去做剪黏→眼高手低。"
+      ],
+      "a": 1,
+      "e": "(B)栩栩如生與活靈活現都形容逼真，意思不變。(A)地動天搖是地震搖晃，天旋地轉多形容頭暈。(C)志得意滿是得意滿足，澹泊明志是淡泊名利，意思相反。(D)爬高鑽低是到處攀爬，眼高手低是要求高但能力低。",
+      "conceptIds": [
+        "chinese-7-1-self03-comprehensive"
+      ],
+      "answerVerified": false,
+      "aiInferredAnswer": true,
+      "answerAuthority": "依講義課文內容與題意推導之解析答案，非出版社官方答案卷；若取得官方答案以官方為準",
+      "fixedOptions": true,
+      "preserveOptionOrder": true,
+      "chapterTags": [
+        "chinese-7-1-self-03"
+      ],
+      "type": "mcq",
+      "originalQuestionType": "單選題",
+      "runtimeQuestionType": "mcq",
+      "adaptedForWeb": false,
+      "sourceType": "lecture-workbook",
+      "sourceTitle": "國中國文講義第一冊自學三〈曹操掉下去了〉實力驗收站",
+      "sourcePage": 110,
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "261228230302011",
+      "revision": 1,
+      "number": 11,
+      "displayNumber": "綜合11",
+      "bankGroup": "lecture-comprehensive",
+      "section": "講義原題｜一、綜合測驗",
+      "originalQuestionGroup": "一、綜合測驗",
+      "originalQuestionNumber": "綜合11",
+      "q": "下列文句，何者有冗詞贅字？",
+      "o": [
+        "朝偉演技精湛爐火純青，奪得影帝實至名歸",
+        "金龍師的泥偶栩栩如生，舉世無雙",
+        "見識到老翁身懷絕技，小陳心悅誠服",
+        "準備一桌年菜對母親而言游刃有餘。"
+      ],
+      "a": 0,
+      "e": "「精湛」與「爐火純青」都形容技藝高超，疊在一起是冗詞，留一個即可。(B)(C)(D)用詞不重複，沒有贅字。",
+      "conceptIds": [
+        "chinese-7-1-self03-comprehensive"
+      ],
+      "answerVerified": false,
+      "aiInferredAnswer": true,
+      "answerAuthority": "依講義課文內容與題意推導之解析答案，非出版社官方答案卷；若取得官方答案以官方為準",
+      "fixedOptions": true,
+      "preserveOptionOrder": true,
+      "chapterTags": [
+        "chinese-7-1-self-03"
+      ],
+      "type": "mcq",
+      "originalQuestionType": "單選題",
+      "runtimeQuestionType": "mcq",
+      "adaptedForWeb": false,
+      "sourceType": "lecture-workbook",
+      "sourceTitle": "國中國文講義第一冊自學三〈曹操掉下去了〉實力驗收站",
+      "sourcePage": 110,
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "261228230302012",
+      "revision": 1,
+      "number": 12,
+      "displayNumber": "綜合12",
+      "bankGroup": "lecture-comprehensive",
+      "section": "講義原題｜一、綜合測驗",
+      "originalQuestionGroup": "一、綜合測驗",
+      "originalQuestionNumber": "綜合12",
+      "q": "下列文句「　」中的詞語，何者的詞性與其他三者不同？",
+      "o": [
+        "你看他有多「英武」",
+        "哪還能爬高鑽低到廟頂去做「剪黏」",
+        "張飛和曹操心裡也有「疑問」",
+        "張飛將軍缺「頭盔」。"
+      ],
+      "a": 0,
+      "e": "「英武」是形容詞，形容威武的樣子；「剪黏」「疑問」「頭盔」都是名詞。詞性不同的是(A)。",
+      "conceptIds": [
+        "chinese-7-1-self03-comprehensive"
+      ],
+      "answerVerified": false,
+      "aiInferredAnswer": true,
+      "answerAuthority": "依講義課文內容與題意推導之解析答案，非出版社官方答案卷；若取得官方答案以官方為準",
+      "fixedOptions": true,
+      "preserveOptionOrder": true,
+      "chapterTags": [
+        "chinese-7-1-self-03"
+      ],
+      "type": "mcq",
+      "originalQuestionType": "單選題",
+      "runtimeQuestionType": "mcq",
+      "adaptedForWeb": false,
+      "sourceType": "lecture-workbook",
+      "sourceTitle": "國中國文講義第一冊自學三〈曹操掉下去了〉實力驗收站",
+      "sourcePage": 110,
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "261228230302013",
+      "revision": 1,
+      "number": 13,
+      "displayNumber": "綜合13",
+      "bankGroup": "lecture-comprehensive",
+      "section": "講義原題｜一、綜合測驗",
+      "originalQuestionGroup": "一、綜合測驗",
+      "originalQuestionNumber": "綜合13",
+      "q": "「廟前人山人海。」這句話使用了誇飾修辭技巧，下列何者與之相同？",
+      "o": [
+        "那一粒醜陋的砂礫已變成美麗的珍珠",
+        "只有夜風還醒著，／從竹林裡跑出來",
+        "早晨的印象像鳥兒整日在腦海迴旋",
+        "從來沒有一寸路面會在她們的掃把底下漏掉。"
+      ],
+      "a": 3,
+      "e": "「人山人海」是把人多誇大。(D)「沒有一寸路面漏掉」也是誇大掃得徹底，同屬誇飾。(A)是比喻。(B)夜風醒著、跑出來是轉化（擬人）。(C)「像鳥兒」是譬喻。",
+      "conceptIds": [
+        "chinese-7-1-self03-comprehensive"
+      ],
+      "answerVerified": false,
+      "aiInferredAnswer": true,
+      "answerAuthority": "依講義課文內容與題意推導之解析答案，非出版社官方答案卷；若取得官方答案以官方為準",
+      "fixedOptions": true,
+      "preserveOptionOrder": true,
+      "chapterTags": [
+        "chinese-7-1-self-03"
+      ],
+      "type": "mcq",
+      "originalQuestionType": "單選題",
+      "runtimeQuestionType": "mcq",
+      "adaptedForWeb": false,
+      "sourceType": "lecture-workbook",
+      "sourceTitle": "國中國文講義第一冊自學三〈曹操掉下去了〉實力驗收站",
+      "sourcePage": 110,
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "261228230302014",
+      "revision": 1,
+      "number": 14,
+      "displayNumber": "綜合14",
+      "bankGroup": "lecture-comprehensive",
+      "section": "講義原題｜一、綜合測驗",
+      "originalQuestionGroup": "一、綜合測驗",
+      "originalQuestionNumber": "綜合14",
+      "q": "「金龍師祖的做工精細，人物造型栩栩如生，我可不敢修他的作品。」由此可知，年輕叔叔為何不願修復泥偶？",
+      "o": [
+        "擔心作品缺乏個人風格",
+        "對於金龍師的作品感覺陌生",
+        "敬老尊賢，不願強出風頭",
+        "對自己的手藝缺乏自信。"
+      ],
+      "a": 3,
+      "e": "他說「我不敢修」，後來又說「我還沒學好」，是自認手藝還不到師祖的水準，缺乏自信。(A)(B)(C)課文都沒有這樣寫。",
+      "conceptIds": [
+        "chinese-7-1-self03-comprehensive"
+      ],
+      "answerVerified": false,
+      "aiInferredAnswer": true,
+      "answerAuthority": "依講義課文內容與題意推導之解析答案，非出版社官方答案卷；若取得官方答案以官方為準",
+      "fixedOptions": true,
+      "preserveOptionOrder": true,
+      "chapterTags": [
+        "chinese-7-1-self-03"
+      ],
+      "type": "mcq",
+      "originalQuestionType": "單選題",
+      "runtimeQuestionType": "mcq",
+      "adaptedForWeb": false,
+      "sourceType": "lecture-workbook",
+      "sourceTitle": "國中國文講義第一冊自學三〈曹操掉下去了〉實力驗收站",
+      "sourcePage": 110,
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "261228230302015",
+      "revision": 1,
+      "number": 15,
+      "displayNumber": "綜合15",
+      "bankGroup": "lecture-comprehensive",
+      "section": "講義原題｜一、綜合測驗",
+      "originalQuestionGroup": "一、綜合測驗",
+      "originalQuestionNumber": "綜合15",
+      "q": "「張飛回過神，發現自己卡在屋簷上，還有一張大白臉黏著他，那是曹操。『張飛，走開啦！』『曹操，你才離我遠一點。』」關於這段文字，下列分析何者正確？",
+      "o": [
+        "用泥偶的對話表現剪黏的精美",
+        "以對比手法，凸顯兩人能力的高下",
+        "用逗趣的語言，使文句輕鬆活潑",
+        "以譬喻手法，具體表現角色的個性。"
+      ],
+      "a": 2,
+      "e": "兩個泥偶像小孩一樣鬥嘴，語言逗趣，讓故事輕鬆活潑。(A)這段沒有寫剪黏做工。(B)沒有比較兩人能力。(D)沒有用譬喻。",
+      "conceptIds": [
+        "chinese-7-1-self03-comprehensive"
+      ],
+      "answerVerified": false,
+      "aiInferredAnswer": true,
+      "answerAuthority": "依講義課文內容與題意推導之解析答案，非出版社官方答案卷；若取得官方答案以官方為準",
+      "fixedOptions": true,
+      "preserveOptionOrder": true,
+      "chapterTags": [
+        "chinese-7-1-self-03"
+      ],
+      "type": "mcq",
+      "originalQuestionType": "單選題",
+      "runtimeQuestionType": "mcq",
+      "adaptedForWeb": false,
+      "sourceType": "lecture-workbook",
+      "sourceTitle": "國中國文講義第一冊自學三〈曹操掉下去了〉實力驗收站",
+      "sourcePage": 110,
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "261228230302016",
+      "revision": 1,
+      "number": 16,
+      "displayNumber": "綜合16",
+      "bankGroup": "lecture-comprehensive",
+      "section": "講義原題｜一、綜合測驗",
+      "originalQuestionGroup": "一、綜合測驗",
+      "originalQuestionNumber": "綜合16",
+      "q": "「他做槓槌，要把瓷片剪成火柴棒大小」、「我師傅一天最多剪出十來根」。這兩句話的含義為何？",
+      "o": [
+        "強調製作的精細與難度",
+        "誇耀剪黏的稀有珍貴",
+        "說明雕塑的造型華麗",
+        "感嘆手藝傳承的困難。"
+      ],
+      "a": 0,
+      "e": "瓷片剪到火柴棒大小、一天只剪十來根，寫的是做工精細、難度高、耗時。(B)沒有談稀有珍貴。(C)沒有寫造型華麗。(D)傳承困難是後文老爺爺鼓勵年輕叔叔的段落，不是這兩句。",
+      "conceptIds": [
+        "chinese-7-1-self03-comprehensive"
+      ],
+      "answerVerified": false,
+      "aiInferredAnswer": true,
+      "answerAuthority": "依講義課文內容與題意推導之解析答案，非出版社官方答案卷；若取得官方答案以官方為準",
+      "fixedOptions": true,
+      "preserveOptionOrder": true,
+      "chapterTags": [
+        "chinese-7-1-self-03"
+      ],
+      "type": "mcq",
+      "originalQuestionType": "單選題",
+      "runtimeQuestionType": "mcq",
+      "adaptedForWeb": false,
+      "sourceType": "lecture-workbook",
+      "sourceTitle": "國中國文講義第一冊自學三〈曹操掉下去了〉實力驗收站",
+      "sourcePage": 111,
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "261228230302017",
+      "revision": 1,
+      "number": 17,
+      "displayNumber": "綜合17",
+      "bankGroup": "lecture-comprehensive",
+      "section": "講義原題｜一、綜合測驗",
+      "originalQuestionGroup": "一、綜合測驗",
+      "originalQuestionNumber": "綜合17",
+      "q": "「師傅做的活，很細很難，要慢慢的磨。他做槓槌，要把瓷片剪成火柴棒大小」、「我師傅一天最多剪出十來根」。這兩句話的意旨，最適合用下列何者來詮釋？",
+      "o": [
+        "天賦異稟才能習得高深技術",
+        "精緻的藝術源於細膩的功夫",
+        "唯有不怕吃苦才能高人一等",
+        "傳世經典也是由平凡人打造。"
+      ],
+      "a": 1,
+      "e": "重點在「很細很難，要慢慢的磨」，精緻作品來自細膩功夫，正是(B)。(A)課文強調的是磨工夫，不是天賦。(C)沒有比較高人一等。(D)沒有談平凡人。",
+      "conceptIds": [
+        "chinese-7-1-self03-comprehensive"
+      ],
+      "answerVerified": false,
+      "aiInferredAnswer": true,
+      "answerAuthority": "依講義課文內容與題意推導之解析答案，非出版社官方答案卷；若取得官方答案以官方為準",
+      "fixedOptions": true,
+      "preserveOptionOrder": true,
+      "chapterTags": [
+        "chinese-7-1-self-03"
+      ],
+      "type": "mcq",
+      "originalQuestionType": "單選題",
+      "runtimeQuestionType": "mcq",
+      "adaptedForWeb": false,
+      "sourceType": "lecture-workbook",
+      "sourceTitle": "國中國文講義第一冊自學三〈曹操掉下去了〉實力驗收站",
+      "sourcePage": 111,
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "261228230302018",
+      "revision": 1,
+      "number": 18,
+      "displayNumber": "綜合18",
+      "bankGroup": "lecture-comprehensive",
+      "section": "講義原題｜一、綜合測驗",
+      "originalQuestionGroup": "一、綜合測驗",
+      "originalQuestionNumber": "綜合18",
+      "q": "「自古英雄出少年，你可以啦！」這句話的含義，與下列何者最接近？",
+      "o": [
+        "不以成敗論英雄",
+        "強中自有強中手",
+        "死馬當活馬醫",
+        "長江後浪催前浪。"
+      ],
+      "a": 3,
+      "e": "老爺爺鼓勵年輕人接手，說年輕人能超越前輩，與「長江後浪催前浪，一代新人換舊人」最接近。(A)談不以成敗評價。(B)談高手之外還有高手。(C)談絕境中勉力一試。",
+      "conceptIds": [
+        "chinese-7-1-self03-comprehensive"
+      ],
+      "answerVerified": false,
+      "aiInferredAnswer": true,
+      "answerAuthority": "依講義課文內容與題意推導之解析答案，非出版社官方答案卷；若取得官方答案以官方為準",
+      "fixedOptions": true,
+      "preserveOptionOrder": true,
+      "chapterTags": [
+        "chinese-7-1-self-03"
+      ],
+      "type": "mcq",
+      "originalQuestionType": "單選題",
+      "runtimeQuestionType": "mcq",
+      "adaptedForWeb": false,
+      "sourceType": "lecture-workbook",
+      "sourceTitle": "國中國文講義第一冊自學三〈曹操掉下去了〉實力驗收站",
+      "sourcePage": 111,
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "261228230302019",
+      "revision": 1,
+      "number": 19,
+      "displayNumber": "綜合19",
+      "bankGroup": "lecture-comprehensive",
+      "section": "講義原題｜一、綜合測驗",
+      "originalQuestionGroup": "一、綜合測驗",
+      "originalQuestionNumber": "綜合19",
+      "q": "年輕叔叔：「我可以問我師公，他是金龍師的大弟子。」由此可知年輕叔叔與金龍師的關係為何？",
+      "o": [
+        "年輕叔叔是金龍師的大弟子",
+        "金龍師的大弟子是年輕叔叔的師傅",
+        "年輕叔叔的師傅是金龍師的再傳弟子",
+        "年輕叔叔跟金龍師沒有關係。"
+      ],
+      "a": 2,
+      "e": "先分清輩分：「師公」是師傅的師傅。師公（老爺爺）是金龍師的大弟子，所以年輕叔叔的師傅是老爺爺的弟子，也就是金龍師的再傳弟子。(A)大弟子是老爺爺，不是年輕叔叔。(B)把師公誤認成師傅。(D)兩人有師承關係。",
+      "conceptIds": [
+        "chinese-7-1-self03-comprehensive"
+      ],
+      "answerVerified": false,
+      "aiInferredAnswer": true,
+      "answerAuthority": "依講義課文內容與題意推導之解析答案，非出版社官方答案卷；若取得官方答案以官方為準",
+      "fixedOptions": true,
+      "preserveOptionOrder": true,
+      "chapterTags": [
+        "chinese-7-1-self-03"
+      ],
+      "type": "mcq",
+      "originalQuestionType": "單選題",
+      "runtimeQuestionType": "mcq",
+      "adaptedForWeb": false,
+      "sourceType": "lecture-workbook",
+      "sourceTitle": "國中國文講義第一冊自學三〈曹操掉下去了〉實力驗收站",
+      "sourcePage": 111,
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "261228230302020",
+      "revision": 1,
+      "number": 20,
+      "displayNumber": "綜合20",
+      "bankGroup": "lecture-comprehensive",
+      "section": "講義原題｜一、綜合測驗",
+      "originalQuestionGroup": "一、綜合測驗",
+      "originalQuestionNumber": "綜合20",
+      "q": "「武將身上的盔甲，一般人用碗胡亂拼一拼，但是金龍師不是，他是用鐵剪，一根一根剪，剪完還要修，光做個張飛，就要一個月。」作者寫這段話的用意為何？",
+      "o": [
+        "說明金龍師平日的為人",
+        "顯示金龍師技藝的精細之處",
+        "誇飾金龍師神奇的功力",
+        "強調材料的精美高貴。"
+      ],
+      "a": 1,
+      "e": "用「一般人胡亂拼」對照「一根一根剪，剪完還要修」，是映襯手法，凸顯技藝精細。(A)寫的是做工，不是為人。(C)是寫實對照，不是誇飾。(D)材料只是普通的碗盤，不高貴。",
+      "conceptIds": [
+        "chinese-7-1-self03-comprehensive"
+      ],
+      "answerVerified": false,
+      "aiInferredAnswer": true,
+      "answerAuthority": "依講義課文內容與題意推導之解析答案，非出版社官方答案卷；若取得官方答案以官方為準",
+      "fixedOptions": true,
+      "preserveOptionOrder": true,
+      "chapterTags": [
+        "chinese-7-1-self-03"
+      ],
+      "type": "mcq",
+      "originalQuestionType": "單選題",
+      "runtimeQuestionType": "mcq",
+      "adaptedForWeb": false,
+      "sourceType": "lecture-workbook",
+      "sourceTitle": "國中國文講義第一冊自學三〈曹操掉下去了〉實力驗收站",
+      "sourcePage": 111,
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "261228230302021",
+      "revision": 1,
+      "number": 21,
+      "displayNumber": "綜合21〔進階〕",
+      "bankGroup": "lecture-comprehensive",
+      "section": "講義原題｜一、綜合測驗",
+      "originalQuestionGroup": "一、綜合測驗",
+      "originalQuestionNumber": "綜合21〔進階〕",
+      "q": "「『美』是需要時間磨出來的。」這句話所說明的道理，與下列何者最接近？",
+      "o": [
+        "百尺竿頭，更進一步",
+        "一寸光陰一寸金",
+        "慢工出細活",
+        "吃得苦中苦，方為人上人。"
+      ],
+      "a": 2,
+      "e": "美要花時間慢慢磨，就是「慢工出細活」。(A)勉勵再求進步。(B)珍惜時間。(D)吃苦才能出人頭地，都不是這句話的重點。",
+      "conceptIds": [
+        "chinese-7-1-self03-comprehensive"
+      ],
+      "answerVerified": false,
+      "aiInferredAnswer": true,
+      "answerAuthority": "依講義課文內容與題意推導之解析答案，非出版社官方答案卷；若取得官方答案以官方為準",
+      "fixedOptions": true,
+      "preserveOptionOrder": true,
+      "chapterTags": [
+        "chinese-7-1-self-03"
+      ],
+      "type": "mcq",
+      "originalQuestionType": "單選題",
+      "runtimeQuestionType": "mcq",
+      "adaptedForWeb": false,
+      "sourceType": "lecture-workbook",
+      "sourceTitle": "國中國文講義第一冊自學三〈曹操掉下去了〉實力驗收站",
+      "sourcePage": 111,
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "261228230302022",
+      "revision": 1,
+      "number": 22,
+      "displayNumber": "綜合22",
+      "bankGroup": "lecture-comprehensive",
+      "section": "講義原題｜一、綜合測驗",
+      "originalQuestionGroup": "一、綜合測驗",
+      "originalQuestionNumber": "綜合22",
+      "q": "「張飛瞪大了眼，一副嚇退百萬雄軍的樣子，這才能嚇跑曹操啊。」下列何者最適合形容句中張飛的氣魄？",
+      "o": [
+        "火眼金睛",
+        "氣沖霄漢",
+        "故弄玄虛",
+        "忍氣吞聲。"
+      ],
+      "a": 1,
+      "e": "瞪眼嚇退百萬雄軍，氣勢盛大，是「氣沖霄漢」。(A)火眼金睛指眼力敏銳、能辨真偽。(C)故弄玄虛是故意裝神秘。(D)忍氣吞聲是受氣不敢出聲，意思相反。",
+      "conceptIds": [
+        "chinese-7-1-self03-comprehensive"
+      ],
+      "answerVerified": false,
+      "aiInferredAnswer": true,
+      "answerAuthority": "依講義課文內容與題意推導之解析答案，非出版社官方答案卷；若取得官方答案以官方為準",
+      "fixedOptions": true,
+      "preserveOptionOrder": true,
+      "chapterTags": [
+        "chinese-7-1-self-03"
+      ],
+      "type": "mcq",
+      "originalQuestionType": "單選題",
+      "runtimeQuestionType": "mcq",
+      "adaptedForWeb": false,
+      "sourceType": "lecture-workbook",
+      "sourceTitle": "國中國文講義第一冊自學三〈曹操掉下去了〉實力驗收站",
+      "sourcePage": 111,
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "261228230302023",
+      "revision": 1,
+      "number": 23,
+      "displayNumber": "綜合23",
+      "bankGroup": "lecture-comprehensive",
+      "section": "講義原題｜一、綜合測驗",
+      "originalQuestionGroup": "一、綜合測驗",
+      "originalQuestionNumber": "綜合23",
+      "q": "「別的師傅搗灰泥，一天就硬了；金龍師的灰泥，過三天再拿來用，還能上色。」可知金龍師的泥偶特色為何？",
+      "o": [
+        "肢體生動",
+        "造型立體",
+        "質地不同",
+        "色彩鮮豔。"
+      ],
+      "a": 2,
+      "e": "這句寫的是灰泥材料本身不一樣：別人的放一天就硬，金龍師的放三天還能用，所以是質地（材料）不同。(A)(B)(D)這句都沒有提到。",
+      "conceptIds": [
+        "chinese-7-1-self03-comprehensive"
+      ],
+      "answerVerified": false,
+      "aiInferredAnswer": true,
+      "answerAuthority": "依講義課文內容與題意推導之解析答案，非出版社官方答案卷；若取得官方答案以官方為準",
+      "fixedOptions": true,
+      "preserveOptionOrder": true,
+      "chapterTags": [
+        "chinese-7-1-self-03"
+      ],
+      "type": "mcq",
+      "originalQuestionType": "單選題",
+      "runtimeQuestionType": "mcq",
+      "adaptedForWeb": false,
+      "sourceType": "lecture-workbook",
+      "sourceTitle": "國中國文講義第一冊自學三〈曹操掉下去了〉實力驗收站",
+      "sourcePage": 111,
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "261228230302024",
+      "revision": 1,
+      "number": 24,
+      "displayNumber": "綜合24〔素養〕",
+      "bankGroup": "lecture-comprehensive",
+      "section": "講義原題｜一、綜合測驗",
+      "originalQuestionGroup": "一、綜合測驗",
+      "originalQuestionNumber": "綜合24〔素養〕",
+      "q": "「布袋戲大師陳錫煌憂心坦言，布袋戲文化不能只是被保存，而應該根植於生活中被欣賞、傳承，才能維持傳統文化的活水源頭。陽明山平等國小的小朋友努力學習布袋戲，但是學校老師也憂慮上國中後，孩子們將因課業壓力面臨學習斷層，要將布袋戲傳承下去將面臨嚴峻挑戰。遠從荷蘭慕名而來的偶戲博物館館長，提出『臺灣的藝術大學可以學習各國藝術，卻學不到自己的傳統文化。』這個評論值得大家省思。」根據這段文字，關於布袋戲文化所面臨的困境，不包含下列何者？",
+      "o": [
+        "布袋戲文化難以被國外人士認同",
+        "孩子對布袋戲的學習不易維持",
+        "缺乏能讓布袋戲傳承的生活環境",
+        "布袋戲未受國內藝術大學重視。"
+      ],
+      "a": 0,
+      "e": "逐項對回原文：(B)上國中後因課業壓力面臨學習斷層，有寫。(C)不能只是被保存、要根植於生活，就是缺乏傳承的生活環境，有寫。(D)藝術大學學不到自己的傳統文化，有寫。(A)荷蘭館長是「慕名而來」，表示國外人士認同欣賞，與選項相反，原文沒有這個困境。",
+      "conceptIds": [
+        "chinese-7-1-self03-comprehensive"
+      ],
+      "answerVerified": false,
+      "aiInferredAnswer": true,
+      "answerAuthority": "依講義課文內容與題意推導之解析答案，非出版社官方答案卷；若取得官方答案以官方為準",
+      "fixedOptions": true,
+      "preserveOptionOrder": true,
+      "chapterTags": [
+        "chinese-7-1-self-03"
+      ],
+      "type": "mcq",
+      "originalQuestionType": "單選題",
+      "runtimeQuestionType": "mcq",
+      "adaptedForWeb": false,
+      "sourceType": "lecture-workbook",
+      "sourceTitle": "國中國文講義第一冊自學三〈曹操掉下去了〉實力驗收站",
+      "sourcePage": 111,
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "261228230302025",
+      "revision": 1,
+      "number": 25,
+      "displayNumber": "綜合25",
+      "bankGroup": "lecture-comprehensive",
+      "section": "講義原題｜一、綜合測驗",
+      "originalQuestionGroup": "一、綜合測驗",
+      "originalQuestionNumber": "綜合25",
+      "q": "「傳統建築裝飾融入了儒、道、釋三種精神及天人合一的倫理次序，注重貶惡揚善，強調人民最直接的祈福教化。」這段文字說明了傳統建築裝飾的何種重點？",
+      "o": [
+        "表達出匠師個人的獨特風格",
+        "只傳達忠孝節義的精神",
+        "透過肢體動作傳達人性",
+        "是傳統文化的具體表現。"
+      ],
+      "a": 3,
+      "e": "融入儒道釋、天人合一、祈福教化，說的是裝飾承載傳統文化內涵，是傳統文化的具體表現。(A)沒有談匠師個人風格。(B)「只」太絕對，原文還包含祈福等。(C)沒有談肢體動作。",
+      "conceptIds": [
+        "chinese-7-1-self03-comprehensive"
+      ],
+      "answerVerified": false,
+      "aiInferredAnswer": true,
+      "answerAuthority": "依講義課文內容與題意推導之解析答案，非出版社官方答案卷；若取得官方答案以官方為準",
+      "fixedOptions": true,
+      "preserveOptionOrder": true,
+      "chapterTags": [
+        "chinese-7-1-self-03"
+      ],
+      "type": "mcq",
+      "originalQuestionType": "單選題",
+      "runtimeQuestionType": "mcq",
+      "adaptedForWeb": false,
+      "sourceType": "lecture-workbook",
+      "sourceTitle": "國中國文講義第一冊自學三〈曹操掉下去了〉實力驗收站",
+      "sourcePage": 111,
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "261228230302026",
+      "revision": 1,
+      "number": 26,
+      "displayNumber": "綜合26〔進階〕",
+      "bankGroup": "lecture-comprehensive",
+      "section": "講義原題｜一、綜合測驗",
+      "originalQuestionGroup": "一、綜合測驗",
+      "originalQuestionNumber": "綜合26〔進階〕",
+      "q": "「曹操微時，人莫知者，嘗往候橋玄，玄見而異焉，謂曰：『今天下將亂，安生民者，其在君乎！』」根據這段文字，下列敘述何者正確？",
+      "o": [
+        "橋玄對曹操寄予厚望",
+        "曹操對橋玄賦予重任",
+        "橋玄對曹操授予權柄",
+        "曹操對橋玄賜予名位。"
+      ],
+      "a": 0,
+      "e": "先翻譯：曹操還沒出名時，沒有人知道他，曾去拜訪橋玄，橋玄見了覺得他不平凡，說：「天下將要大亂，能安定百姓的人，就是你啊！」這是橋玄看重曹操、寄予厚望。(B)(C)(D)方向都反了，橋玄沒有給曹操官位權柄。",
+      "conceptIds": [
+        "chinese-7-1-self03-comprehensive"
+      ],
+      "answerVerified": false,
+      "aiInferredAnswer": true,
+      "answerAuthority": "依講義課文內容與題意推導之解析答案，非出版社官方答案卷；若取得官方答案以官方為準",
+      "fixedOptions": true,
+      "preserveOptionOrder": true,
+      "chapterTags": [
+        "chinese-7-1-self-03"
+      ],
+      "type": "mcq",
+      "originalQuestionType": "單選題",
+      "runtimeQuestionType": "mcq",
+      "adaptedForWeb": false,
+      "sourceType": "lecture-workbook",
+      "sourceTitle": "國中國文講義第一冊自學三〈曹操掉下去了〉實力驗收站",
+      "sourcePage": 111,
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "261228230302027",
+      "revision": 1,
+      "number": 27,
+      "displayNumber": "綜合27",
+      "bankGroup": "lecture-comprehensive",
+      "section": "講義原題｜一、綜合測驗",
+      "originalQuestionGroup": "一、綜合測驗",
+      "originalQuestionNumber": "綜合27",
+      "q": "「利用破損的陶瓷成品拼組後，進行剪黏，不僅省事，同時因瓷片的曲度、形式及色澤變化較多，信手拈來，往往有意料之外的效果。」根據這段話，下列說明何者正確？",
+      "o": [
+        "剪黏的材料最好是特製陶片",
+        "破損的陶瓷拼出的剪黏作品較為單調",
+        "因為材料相同，所以剪黏成品大同小異",
+        "陶瓷剪黏往往有出人意表的藝術美。"
+      ],
+      "a": 3,
+      "e": "原文說瓷片曲度、形式、色澤變化多，「往往有意料之外的效果」，就是(D)出人意表的藝術美。(A)原文用的是破損陶瓷，不是特製陶片。(B)(C)與「變化較多」相反。",
+      "conceptIds": [
+        "chinese-7-1-self03-comprehensive"
+      ],
+      "answerVerified": false,
+      "aiInferredAnswer": true,
+      "answerAuthority": "依講義課文內容與題意推導之解析答案，非出版社官方答案卷；若取得官方答案以官方為準",
+      "fixedOptions": true,
+      "preserveOptionOrder": true,
+      "chapterTags": [
+        "chinese-7-1-self-03"
+      ],
+      "type": "mcq",
+      "originalQuestionType": "單選題",
+      "runtimeQuestionType": "mcq",
+      "adaptedForWeb": false,
+      "sourceType": "lecture-workbook",
+      "sourceTitle": "國中國文講義第一冊自學三〈曹操掉下去了〉實力驗收站",
+      "sourcePage": 112,
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "261228230302028",
+      "revision": 1,
+      "number": 28,
+      "displayNumber": "綜合28",
+      "bankGroup": "lecture-comprehensive",
+      "section": "講義原題｜一、綜合測驗",
+      "originalQuestionGroup": "一、綜合測驗",
+      "originalQuestionNumber": "綜合28",
+      "q": "「臺灣最早的媽祖廟是澎湖的天后宮，其建立時間在明神宗萬曆以前。因為澎湖群島很早便有大量的中國漁民定居，而臺灣本島的媽祖廟，則以安平的開臺天后宮最早。」根據這段文字，下列說明何者正確？",
+      "o": [
+        "澎湖的天后宮比開臺天后宮晚建立",
+        "開臺天后宮建立於明神宗萬曆以前",
+        "澎湖的天后宮建立的主因是大量農民移居",
+        "開臺天后宮是臺灣本島最早的媽祖廟。"
+      ],
+      "a": 3,
+      "e": "原文最後一句直接說臺灣本島以安平開臺天后宮最早，(D)正確。(A)澎湖天后宮是臺灣最早，比開臺天后宮早。(B)萬曆以前的是澎湖天后宮，不是開臺天后宮。(C)是漁民定居，不是農民。",
+      "conceptIds": [
+        "chinese-7-1-self03-comprehensive"
+      ],
+      "answerVerified": false,
+      "aiInferredAnswer": true,
+      "answerAuthority": "依講義課文內容與題意推導之解析答案，非出版社官方答案卷；若取得官方答案以官方為準",
+      "fixedOptions": true,
+      "preserveOptionOrder": true,
+      "chapterTags": [
+        "chinese-7-1-self-03"
+      ],
+      "type": "mcq",
+      "originalQuestionType": "單選題",
+      "runtimeQuestionType": "mcq",
+      "adaptedForWeb": false,
+      "sourceType": "lecture-workbook",
+      "sourceTitle": "國中國文講義第一冊自學三〈曹操掉下去了〉實力驗收站",
+      "sourcePage": 112,
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "261228230302029",
+      "revision": 1,
+      "number": 29,
+      "displayNumber": "綜合29〔素養〕",
+      "bankGroup": "lecture-comprehensive",
+      "section": "講義原題｜一、綜合測驗",
+      "originalQuestionGroup": "一、綜合測驗",
+      "originalQuestionNumber": "綜合29〔素養〕",
+      "q": "根據這則交趾陶課程訊息，下列敘述何者正確？",
+      "o": [
+        "若能於首堂課程中完成上釉者，只需繳交一堂課的費用",
+        "完整參加兩堂課程者，就有機會創作自己的交趾陶作品",
+        "欲報名課程者若已年滿十三歲，則無須繳交報名費用",
+        "第二堂課程中學員將體驗釉燒階段，感受到成品之美。"
+      ],
+      "a": 1,
+      "e": "逐項核對：(A)上釉是第二堂的事，費用也沒有分堂收的規定。(B)兩堂做完土坯、上釉，確實完成自己的作品，正確。(C)十三歲以上是參加資格，仍須繳費才算報名完成。(D)釉燒在課後由工作坊完成再寄回，學員不體驗釉燒。",
+      "conceptIds": [
+        "chinese-7-1-self03-comprehensive"
+      ],
+      "answerVerified": false,
+      "aiInferredAnswer": true,
+      "answerAuthority": "依講義課文內容與題意推導之解析答案，非出版社官方答案卷；若取得官方答案以官方為準",
+      "fixedOptions": true,
+      "preserveOptionOrder": true,
+      "chapterTags": [
+        "chinese-7-1-self-03"
+      ],
+      "type": "mcq",
+      "originalQuestionType": "單選題",
+      "runtimeQuestionType": "mcq",
+      "adaptedForWeb": false,
+      "sourceType": "lecture-workbook",
+      "sourceTitle": "國中國文講義第一冊自學三〈曹操掉下去了〉實力驗收站",
+      "sourcePage": 112,
+      "lifecycle": "active",
+      "intro": "交趾陶體驗工作坊\n\n★課程內容\n1. 第一堂：認識交趾陶、完成土坯。\n2. 第二堂：作品素燒完成、上釉。作品將在完成釉燒後再行寄回。\n\n★注意事項\n1. 本課程適合十三歲以上之民眾參加。\n2. 欲參加本課程者須繳費後才算完成報名。\n3. 報名費用：一千八百元／人。"
+    },
+    {
+      "questionId": "261228230302030",
+      "revision": 1,
+      "number": 30,
+      "displayNumber": "綜合30〔進階〕",
+      "bankGroup": "lecture-comprehensive",
+      "section": "講義原題｜一、綜合測驗",
+      "originalQuestionGroup": "一、綜合測驗",
+      "originalQuestionNumber": "綜合30〔進階〕",
+      "q": "「一日，曹操見關公所穿綠錦戰袍已舊，即度其身品，作戰袍一領相贈。關公受之，穿於衣底，上仍用舊袍罩之。曹操笑曰：『雲長何如此之儉乎？』關公曰：『某非儉也。舊袍乃劉皇叔所賜，某穿之如見兄面，不敢以丞相之新賜，而忘兄長之舊賜，故穿於上。』曹操嘆曰：『真義士也！』然口雖稱羨，心實不悅。」根據這則故事，下列敘述何者正確？",
+      "o": [
+        "曹操具備過人的雅量",
+        "曹操無法收買關公",
+        "在關公心中，劉備與曹操同等重要",
+        "關公較喜愛舊戰袍的功能。"
+      ],
+      "a": 1,
+      "e": "曹操送新袍想拉攏關公，關公把新袍穿在裡面、舊袍罩在外面，明說不敢忘劉備的舊賜，表示收買不動，(B)正確。(A)曹操「口雖稱羨，心實不悅」，沒有雅量。(C)關公明顯把劉備放在曹操之上。(D)他重的是舊袍代表的情義，不是功能。",
+      "conceptIds": [
+        "chinese-7-1-self03-comprehensive"
+      ],
+      "answerVerified": false,
+      "aiInferredAnswer": true,
+      "answerAuthority": "依講義課文內容與題意推導之解析答案，非出版社官方答案卷；若取得官方答案以官方為準",
+      "fixedOptions": true,
+      "preserveOptionOrder": true,
+      "chapterTags": [
+        "chinese-7-1-self-03"
+      ],
+      "type": "mcq",
+      "originalQuestionType": "單選題",
+      "runtimeQuestionType": "mcq",
+      "adaptedForWeb": false,
+      "sourceType": "lecture-workbook",
+      "sourceTitle": "國中國文講義第一冊自學三〈曹操掉下去了〉實力驗收站",
+      "sourcePage": 112,
+      "lifecycle": "active"
+    }
+  ]
+}

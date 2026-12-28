@@ -1,0 +1,225 @@
+{
+  "schemaVersion": 3,
+  "exam": {
+    "key": "chinese-7-1-self03-lecture-reading",
+    "difficulty": "chinese-7-1-self03-lecture-reading",
+    "examType": "chinese-lecture-lesson",
+    "examTypeLabel": "國文七上 自學三〈曹操掉下去了〉｜講義題庫｜閱讀測驗",
+    "title": "自學三〈曹操掉下去了〉｜講義閱讀測驗",
+    "subtitle": "國文第一冊｜講義原題｜閱讀測驗｜5 題",
+    "subject": "chinese",
+    "subjectLabel": "國文",
+    "semester": "7-1",
+    "semesterLabel": "七年級上學期",
+    "unitGroup": "book-1",
+    "unitGroupLabel": "第一冊",
+    "section": "self-03",
+    "unit": "自學三〈曹操掉下去了〉",
+    "difficultyLabel": "講義閱讀測驗",
+    "scoreMode": "percent",
+    "analysisEligible": true,
+    "preserveOptionOrder": true,
+    "sourceType": "lecture-workbook",
+    "lifecycle": "active",
+    "questionCount": 5,
+    "answerAuthority": "依講義課文內容與題意推導之解析答案，非出版社官方答案卷；若取得官方答案以官方為準",
+    "sourceNote": "依 Google Drive 國中教材參考資料國文第一冊自學三〈曹操掉下去了〉講義照片（p.108–113）轉錄實力驗收站原題，保留原題號與原選項順序；全部為標準四選一單選題，無格式轉換。答案為依課文與題意推導，非官方答案卷。"
+  },
+  "questions": [
+    {
+      "questionId": "261228230303001",
+      "revision": 1,
+      "number": 1,
+      "displayNumber": "閱讀（一）1",
+      "bankGroup": "lecture-reading",
+      "section": "講義原題｜二、閱讀測驗",
+      "originalQuestionGroup": "二、閱讀測驗",
+      "originalQuestionNumber": "閱讀（一）1",
+      "q": "根據本文，秦俑與漢俑之間的差異，不包括下列何者？",
+      "o": [
+        "漢俑較具氣勢",
+        "秦俑尺寸較大",
+        "漢俑題材較多元",
+        "秦俑表現陽剛肅殺之氣，漢俑表情動作變化多。"
+      ],
+      "a": 0,
+      "e": "這題問「不包括」，要找原文沒說、甚至說反的。原文依據：「漢俑尺寸縮到了原先的三分之一，氣勢乍看下不是那麼堂皇」——氣勢較強的是秦俑，所以(A)「漢俑較具氣勢」與原文相反，是要選的。(B)秦俑照真人比例、漢俑只有三分之一，秦俑尺寸較大，原文有寫。(C)漢俑有女俑、宦官俑、家畜俑、陶倉瓦當，題材較多元，有寫。(D)秦俑剛硬肅殺、漢俑表情有微笑怒哀樂、動作輕鬆多元，有寫。",
+      "conceptIds": [
+        "chinese-7-1-self03-reading-comprehension"
+      ],
+      "answerVerified": false,
+      "aiInferredAnswer": true,
+      "answerAuthority": "依講義課文內容與題意推導之解析答案，非出版社官方答案卷；若取得官方答案以官方為準",
+      "fixedOptions": true,
+      "preserveOptionOrder": true,
+      "chapterTags": [
+        "chinese-7-1-self-03"
+      ],
+      "type": "mcq",
+      "originalQuestionType": "單選題",
+      "runtimeQuestionType": "mcq",
+      "adaptedForWeb": false,
+      "sourceType": "lecture-workbook",
+      "sourceTitle": "國中國文講義第一冊自學三〈曹操掉下去了〉實力驗收站",
+      "sourcePage": 112,
+      "lifecycle": "active",
+      "intro": "與照真人比例塑造的始皇陵兵馬俑相比，漢景帝陵墓的陪葬俑尺寸，雖縮到了原先的三分之一，氣勢乍看下不是那麼堂皇。但相較秦俑剛硬的線條和肅殺的軍陣之氣，漢俑的線條明顯的柔和，表情多為溫和的微笑，兼有怒、哀、樂等情緒，動作也趨於輕鬆多元，包括行進間的動態在內。此外漢俑的題材也更加多樣，人俑部分就出現了秦俑未曾見過的女俑與宦官俑。又如犬、馬、豬、雞、牛、羊等家畜俑，不但製作精良，造型深富古樸的趣味，數量更是空前龐大。此外還有大量的陶倉、瓦當等建築模型。這些遺跡，都成為漢代生產技術進步，以及人民生活自在富足景象，最具代表性的寫照。\n\n（改寫自〈微笑彩俑——漢景帝的地下王國〉）"
+    },
+    {
+      "questionId": "261228230303002",
+      "revision": 1,
+      "number": 2,
+      "displayNumber": "閱讀（一）2〔素養〕",
+      "bankGroup": "lecture-reading",
+      "section": "講義原題｜二、閱讀測驗",
+      "originalQuestionGroup": "二、閱讀測驗",
+      "originalQuestionNumber": "閱讀（一）2〔素養〕",
+      "q": "根據本文，下列敘述何者正確？",
+      "o": [
+        "秦俑由民間製作，以表達對國君施政的滿意度",
+        "漢俑反映當時工藝的精良，也呈現社會風貌",
+        "國力愈強，陪葬俑就愈逼真",
+        "彩俑原為建物的模型，後來才引入宮廷。"
+      ],
+      "a": 1,
+      "e": "(B)原文依據：家畜俑「不但製作精良，造型深富古樸的趣味」，遺跡是「漢代生產技術進步，以及人民生活自在富足景象，最具代表性的寫照」——前半是工藝精良，後半是社會風貌，完全對應。(A)原文沒說秦俑由民間製作，也沒提對國君施政滿意度，是自己加的。(C)原文沒有比較國力與逼真程度，秦俑大而肅殺、漢俑小而柔和，差異在風格不在國力。(D)陶倉、瓦當是建築模型，但原文沒說彩俑先是建物模型、後來引入宮廷，順序是捏造的。",
+      "conceptIds": [
+        "chinese-7-1-self03-reading-comprehension"
+      ],
+      "answerVerified": false,
+      "aiInferredAnswer": true,
+      "answerAuthority": "依講義課文內容與題意推導之解析答案，非出版社官方答案卷；若取得官方答案以官方為準",
+      "fixedOptions": true,
+      "preserveOptionOrder": true,
+      "chapterTags": [
+        "chinese-7-1-self-03"
+      ],
+      "type": "mcq",
+      "originalQuestionType": "單選題",
+      "runtimeQuestionType": "mcq",
+      "adaptedForWeb": false,
+      "sourceType": "lecture-workbook",
+      "sourceTitle": "國中國文講義第一冊自學三〈曹操掉下去了〉實力驗收站",
+      "sourcePage": 113,
+      "lifecycle": "active",
+      "intro": "與照真人比例塑造的始皇陵兵馬俑相比，漢景帝陵墓的陪葬俑尺寸，雖縮到了原先的三分之一，氣勢乍看下不是那麼堂皇。但相較秦俑剛硬的線條和肅殺的軍陣之氣，漢俑的線條明顯的柔和，表情多為溫和的微笑，兼有怒、哀、樂等情緒，動作也趨於輕鬆多元，包括行進間的動態在內。此外漢俑的題材也更加多樣，人俑部分就出現了秦俑未曾見過的女俑與宦官俑。又如犬、馬、豬、雞、牛、羊等家畜俑，不但製作精良，造型深富古樸的趣味，數量更是空前龐大。此外還有大量的陶倉、瓦當等建築模型。這些遺跡，都成為漢代生產技術進步，以及人民生活自在富足景象，最具代表性的寫照。\n\n（改寫自〈微笑彩俑——漢景帝的地下王國〉）"
+    },
+    {
+      "questionId": "261228230303003",
+      "revision": 1,
+      "number": 3,
+      "displayNumber": "閱讀（二）3",
+      "bankGroup": "lecture-reading",
+      "section": "講義原題｜二、閱讀測驗",
+      "originalQuestionGroup": "二、閱讀測驗",
+      "originalQuestionNumber": "閱讀（二）3",
+      "q": "在班馬先生加入前，焦糖布丁交響樂團是個什麼樣的樂團？",
+      "o": [
+        "炙手可熱的樂團",
+        "小有名氣的樂團",
+        "才藝精湛的樂團",
+        "籍籍無名的樂團。"
+      ],
+      "a": 3,
+      "e": "原文依據：「排在全世界第六萬六千五百三十九名，那時沒人知道焦糖布丁交響樂團」，練習還被鄰居抗議音樂吵得煮不出好菜、刷不了浴室、小孩功課寫不好——沒名氣、演奏還被嫌吵，就是(D)籍籍無名。(A)炙手可熱是加入後才有的光景。(B)小有名氣與「沒人知道」矛盾。(C)才藝精湛與鄰居抗議矛盾。",
+      "conceptIds": [
+        "chinese-7-1-self03-reading-comprehension"
+      ],
+      "answerVerified": false,
+      "aiInferredAnswer": true,
+      "answerAuthority": "依講義課文內容與題意推導之解析答案，非出版社官方答案卷；若取得官方答案以官方為準",
+      "fixedOptions": true,
+      "preserveOptionOrder": true,
+      "chapterTags": [
+        "chinese-7-1-self-03"
+      ],
+      "type": "mcq",
+      "originalQuestionType": "單選題",
+      "runtimeQuestionType": "mcq",
+      "adaptedForWeb": false,
+      "sourceType": "lecture-workbook",
+      "sourceTitle": "國中國文講義第一冊自學三〈曹操掉下去了〉實力驗收站",
+      "sourcePage": 113,
+      "lifecycle": "active",
+      "intro": "在班馬先生還沒加入焦糖布丁交響樂團前，這個樂團排在全世界第六萬六千五百三十九名，那時沒人知道焦糖布丁交響樂團。練習時，鄰居常來抗議：嫌他們的音樂吵得媽媽煮不出好菜、爸爸沒法子刷浴室，還害他們家小孩功課寫不好。自從班馬先生加入後，樂團排名跳到世界第三。一聽到他們要演出，音樂廳附近的交通都會打結，想買到焦糖布丁交響樂團的票，比登陸月球還困難一百倍。\n\n「班馬先生，真帥啊。」年輕的女孩跟著他。「你是我們永遠的首席大提琴手。」小城的市長說。「我愛你，你是我的巧克力。」歐巴桑粉絲團的團員們送著飛吻。\n\n班馬先生人紅要求多，他要求要有加長型的禮車，加上專用的司機。巡迴表演時，他要住最豪華的旅館，有大片落地窗，有管家，還有專屬於他的鮮甜水果。大家本來叫他「首席大提琴手」，後來只稱他「首席」。首席的脾氣大：加長型禮車遲到了，他生氣；旅館不夠頂級，他會罵人；有人忘了叫他首席，他的臉會整整臭上一天。樂迷想要簽名？一場最多三位。他穿燕尾服，其他團員不行，因為——他是首席。\n\n（王文華〈首席大提琴手〉）"
+    },
+    {
+      "questionId": "261228230303004",
+      "revision": 1,
+      "number": 4,
+      "displayNumber": "閱讀（二）4",
+      "bankGroup": "lecture-reading",
+      "section": "講義原題｜二、閱讀測驗",
+      "originalQuestionGroup": "二、閱讀測驗",
+      "originalQuestionNumber": "閱讀（二）4",
+      "q": "根據本文，下列敘述何者正確？",
+      "o": [
+        "樂團高水準的演奏和班馬先生的大提琴相得益彰",
+        "班馬先生的知名度高於樂團本身",
+        "班馬先生人紅是非多，負面傳聞也不斷",
+        "在眾人眼中，班馬先生十分平易近人。"
+      ],
+      "a": 1,
+      "e": "(B)原文依據：追捧的對象全是班馬個人——年輕女孩跟著他、市長說「你是我們永遠的首席大提琴手」、歐巴桑粉絲團送飛吻說「我愛你，你是我的巧克力」；樂團是靠他加入才從第六萬多名跳到世界第三，他的知名度高於樂團本身。(A)「相得益彰」是互相襯托都好，但原文寫的是樂團靠班馬翻身，沒有寫樂團本身演奏高水準。(C)脾氣大、要求多是作者直接敘述的行為，不是「負面傳聞」，原文也沒寫是非傳聞不斷。(D)他生氣罵人、臉臭一整天，完全不平易近人，意思相反。",
+      "conceptIds": [
+        "chinese-7-1-self03-reading-comprehension"
+      ],
+      "answerVerified": false,
+      "aiInferredAnswer": true,
+      "answerAuthority": "依講義課文內容與題意推導之解析答案，非出版社官方答案卷；若取得官方答案以官方為準",
+      "fixedOptions": true,
+      "preserveOptionOrder": true,
+      "chapterTags": [
+        "chinese-7-1-self-03"
+      ],
+      "type": "mcq",
+      "originalQuestionType": "單選題",
+      "runtimeQuestionType": "mcq",
+      "adaptedForWeb": false,
+      "sourceType": "lecture-workbook",
+      "sourceTitle": "國中國文講義第一冊自學三〈曹操掉下去了〉實力驗收站",
+      "sourcePage": 113,
+      "lifecycle": "active",
+      "intro": "在班馬先生還沒加入焦糖布丁交響樂團前，這個樂團排在全世界第六萬六千五百三十九名，那時沒人知道焦糖布丁交響樂團。練習時，鄰居常來抗議：嫌他們的音樂吵得媽媽煮不出好菜、爸爸沒法子刷浴室，還害他們家小孩功課寫不好。自從班馬先生加入後，樂團排名跳到世界第三。一聽到他們要演出，音樂廳附近的交通都會打結，想買到焦糖布丁交響樂團的票，比登陸月球還困難一百倍。\n\n「班馬先生，真帥啊。」年輕的女孩跟著他。「你是我們永遠的首席大提琴手。」小城的市長說。「我愛你，你是我的巧克力。」歐巴桑粉絲團的團員們送著飛吻。\n\n班馬先生人紅要求多，他要求要有加長型的禮車，加上專用的司機。巡迴表演時，他要住最豪華的旅館，有大片落地窗，有管家，還有專屬於他的鮮甜水果。大家本來叫他「首席大提琴手」，後來只稱他「首席」。首席的脾氣大：加長型禮車遲到了，他生氣；旅館不夠頂級，他會罵人；有人忘了叫他首席，他的臉會整整臭上一天。樂迷想要簽名？一場最多三位。他穿燕尾服，其他團員不行，因為——他是首席。\n\n（王文華〈首席大提琴手〉）"
+    },
+    {
+      "questionId": "261228230303005",
+      "revision": 1,
+      "number": 5,
+      "displayNumber": "閱讀（二）5〔進階〕",
+      "bankGroup": "lecture-reading",
+      "section": "講義原題｜二、閱讀測驗",
+      "originalQuestionGroup": "二、閱讀測驗",
+      "originalQuestionNumber": "閱讀（二）5〔進階〕",
+      "q": "關於本文的寫作手法，下列敘述何者正確？",
+      "o": [
+        "先描述樂團的出色表現，再寫班馬先生加入後使樂團更融洽",
+        "先寫班馬先生成名前後的謙卑，對比成名後的盛氣凌人",
+        "藉由描述班馬先生的要求與脾氣，呈現其傲慢的態度",
+        "以班馬先生訂下的規矩，凸顯他對工作的嚴謹。"
+      ],
+      "a": 2,
+      "e": "(C)原文依據：加長型禮車加專用司機、最豪華旅館、管家、專屬鮮甜水果、只准叫他「首席」、禮車遲到生氣、旅館不夠頂級罵人、忘了叫首席臉臭一天、簽名一場最多三位、只有他能穿燕尾服——這一串要求與脾氣，就是在呈現傲慢。(A)加入前樂團被鄰居嫌吵，不是出色表現；加入後也沒有寫樂團更融洽。(B)原文沒有寫班馬成名前謙卑，他一出場就是走紅的首席，謙卑是自己加的。(D)他的規矩是耍大牌的排場，不是對工作的嚴謹；嚴謹會寫練琴、要求音準之類，原文都沒有。",
+      "conceptIds": [
+        "chinese-7-1-self03-reading-comprehension"
+      ],
+      "answerVerified": false,
+      "aiInferredAnswer": true,
+      "answerAuthority": "依講義課文內容與題意推導之解析答案，非出版社官方答案卷；若取得官方答案以官方為準",
+      "fixedOptions": true,
+      "preserveOptionOrder": true,
+      "chapterTags": [
+        "chinese-7-1-self-03"
+      ],
+      "type": "mcq",
+      "originalQuestionType": "單選題",
+      "runtimeQuestionType": "mcq",
+      "adaptedForWeb": false,
+      "sourceType": "lecture-workbook",
+      "sourceTitle": "國中國文講義第一冊自學三〈曹操掉下去了〉實力驗收站",
+      "sourcePage": 113,
+      "lifecycle": "active",
+      "intro": "在班馬先生還沒加入焦糖布丁交響樂團前，這個樂團排在全世界第六萬六千五百三十九名，那時沒人知道焦糖布丁交響樂團。練習時，鄰居常來抗議：嫌他們的音樂吵得媽媽煮不出好菜、爸爸沒法子刷浴室，還害他們家小孩功課寫不好。自從班馬先生加入後，樂團排名跳到世界第三。一聽到他們要演出，音樂廳附近的交通都會打結，想買到焦糖布丁交響樂團的票，比登陸月球還困難一百倍。\n\n「班馬先生，真帥啊。」年輕的女孩跟著他。「你是我們永遠的首席大提琴手。」小城的市長說。「我愛你，你是我的巧克力。」歐巴桑粉絲團的團員們送著飛吻。\n\n班馬先生人紅要求多，他要求要有加長型的禮車，加上專用的司機。巡迴表演時，他要住最豪華的旅館，有大片落地窗，有管家，還有專屬於他的鮮甜水果。大家本來叫他「首席大提琴手」，後來只稱他「首席」。首席的脾氣大：加長型禮車遲到了，他生氣；旅館不夠頂級，他會罵人；有人忘了叫他首席，他的臉會整整臭上一天。樂迷想要簽名？一場最多三位。他穿燕尾服，其他團員不行，因為——他是首席。\n\n（王文華〈首席大提琴手〉）"
+    }
+  ]
+}
