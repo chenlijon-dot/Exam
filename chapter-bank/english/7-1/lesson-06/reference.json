@@ -1,0 +1,403 @@
+{
+  "schemaVersion": 1,
+  "key": "english-7-1-lesson-06-reference",
+  "lessonKey": "english-7-1-lesson-06",
+  "subject": "english",
+  "grade": 7,
+  "semester": 1,
+  "volume": "第一冊",
+  "publisher": "康軒",
+  "schoolYear": "115 學年度",
+  "lessonCode": "Lesson 6",
+  "title": "Are There Any Shelves Outside the Door?",
+  "pageRange": "自修 p.221–254",
+  "theme": [
+    "學校設施",
+    "轉學生的第一天",
+    "文化差異",
+    "There is / are"
+  ],
+  "learningGoals": [
+    "熟悉學校設施與校園生活相關字彙。",
+    "正確使用 There is / are 肯定、否定與問答句描述某處有／沒有某物。",
+    "能分辨 some 與 any 在肯定、否定、疑問句的用法。",
+    "能理解 Dialogue 校園參觀與 Reading Brian 書信內容。",
+    "能分辨 /l/ /r/ /m/ /n/ 發音，並用 this is＋人名 在電話與演講場合介紹。"
+  ],
+  "sections": [
+    {
+      "id": "word-bank",
+      "title": "字彙解析｜25 個單字",
+      "page": "自修 p.223–231",
+      "type": "table",
+      "columns": [
+        "單字",
+        "音標・詞性",
+        "中文",
+        "重點用法"
+      ],
+      "rows": [
+        [
+          "1. gate",
+          "[get] 名",
+          "大門",
+          "at the school gate 在校門口"
+        ],
+        [
+          "2. sports field",
+          "[ˋsports ˏfild] 名",
+          "運動場；操場",
+          "field 戶外場地；court 球場；course 高爾夫球場；rink 溜冰場"
+        ],
+        [
+          "3. basketball court",
+          "[ˋbæskɪtˏbɔl ˏkɔrt] 名",
+          "籃球場",
+          "on the basketball court"
+        ],
+        [
+          "4. library",
+          "[ˋlaɪˏbrɛrɪ] 名",
+          "圖書館",
+          "in the library；複數 libraries"
+        ],
+        [
+          "5. swing",
+          "[swɪŋ] 名",
+          "秋千",
+          "play on the swing 盪鞦韆"
+        ],
+        [
+          "6. slide",
+          "[slaɪd] 名",
+          "滑梯",
+          "play on the slide 玩滑梯"
+        ],
+        [
+          "7. garden",
+          "[ˋgardn] 名",
+          "花園",
+          "in the garden"
+        ],
+        [
+          "8. basket",
+          "[ˋbæskɪt] 名",
+          "籃子",
+          "in the basket"
+        ],
+        [
+          "9. rest",
+          "[rɛst] 名；動",
+          "休息",
+          "have / take a rest 休息一下；restroom 廁所"
+        ],
+        [
+          "10. show...around",
+          "[ʃo əˋraʊnd]",
+          "帶……參觀",
+          "show you around the school 帶你參觀學校"
+        ],
+        [
+          "11. building",
+          "[ˋbɪldɪŋ] 名",
+          "建築物",
+          "the white building 白色建築物"
+        ],
+        [
+          "12. gym",
+          "[dʒɪm] 名",
+          "體育館",
+          "in the gym；work out in the gym"
+        ],
+        [
+          "13. work out",
+          "[ˏwɝk ˋaʊt]",
+          "鍛鍊身體",
+          "work out after school 放學後鍛鍊"
+        ],
+        [
+          "14. after school",
+          "[ˏæftɚ ˋskul]",
+          "放學後",
+          "反義 before school 上學前"
+        ],
+        [
+          "15. large",
+          "[lardʒ] 形",
+          "大的；大量的",
+          "a large cafeteria 大型自助餐廳"
+        ],
+        [
+          "16. classmate",
+          "[ˋklæsˏmet] 名",
+          "同班同學",
+          "new classmates 新同學"
+        ],
+        [
+          "17. shelf",
+          "[ʃɛlf] 名",
+          "架子",
+          "複數 shelves；on the shelf"
+        ],
+        [
+          "18. worry",
+          "[ˋwɝi] 動",
+          "擔心",
+          "worry about＋人／事；Don't worry."
+        ],
+        [
+          "19. wear",
+          "[wɛr] 動",
+          "穿；戴",
+          "wear shoes 穿鞋；put on 穿上（動作）"
+        ],
+        [
+          "20. find",
+          "[faɪnd] 動",
+          "找到；發現",
+          "look for 尋找（過程）；find 找到（結果）"
+        ],
+        [
+          "21. feet",
+          "[fit] 名",
+          "腳",
+          "foot 單數、feet 複數；find one's feet 適應新環境"
+        ],
+        [
+          "22. hungry",
+          "[ˋhʌŋgrɪ] 形",
+          "飢餓的",
+          "I'm hungry. 我餓了"
+        ],
+        [
+          "23. sandwich",
+          "[ˋsændwɪtʃ] 名",
+          "三明治",
+          "複數 sandwiches"
+        ],
+        [
+          "24. a lot of",
+          "[ə ˋlat əv]",
+          "許多的",
+          "＝lots of；可數（＝many）與不可數（＝much）皆可"
+        ],
+        [
+          "25. however",
+          "[haʊˋɛvɚ] 副",
+          "然而",
+          "副詞不能連接兩句；but 是連接詞"
+        ]
+      ],
+      "notes": [
+        "字彙整理另含：restroom 廁所、playground 遊樂場、seesaw 蹺蹺板、put 放置、outside 在外面、still 仍然、meaning 意思、think 想、thing 事物、friendly 友善的。",
+        "知識＋：運動場地 field（戶外大場地）／court（球場）／course（高爾夫）／rink（溜冰）；圖書館的歷史；三明治的由來（英國三明治伯爵）。"
+      ]
+    },
+    {
+      "id": "dialogue",
+      "title": "Dialogue｜參觀校園",
+      "page": "自修 p.233–236",
+      "type": "points",
+      "items": [
+        "早上八點：Ann 帶 Min-Ho 與 Brian 參觀校園（show you around the school），藍色大建築是體育館，Brian 放學後可以在那裡鍛鍊（work out there after school）。",
+        "學校沒有自助餐廳（There isn't one.），在教室吃午餐；南韓學校有大型 cafeteria，這裡沒有（There aren't any here.）。",
+        "教室門外沒有鞋架，Min-Ho 不用脫鞋：We can wear our shoes inside. 他說自己還在適應新環境（I'm still finding my feet!）。",
+        "中午：午餐時間到了（It's time for lunch.），Brian 到處找不到午餐（I can't find it anywhere.），原來在蒸飯箱（warming cabinet）裡，裡面是三明治和蘋果。",
+        "對話解析重點：go for a walk 去散步；can＋原形動詞；one 代替單數名詞、ones 代替複數；inside 在裡面；It's time for＋名詞。"
+      ]
+    },
+    {
+      "id": "reading",
+      "title": "Reading｜Brian 給媽媽的信",
+      "page": "自修 p.237–239",
+      "type": "points",
+      "items": [
+        "Brian 在台灣寫信給英國的媽媽：我很好，但一直想著妳（I'm thinking about you all the time.）。",
+        "台灣有很多不同的事物，他仍在適應新環境（I'm still finding my feet.），請媽媽不要擔心（don't worry about me）。",
+        "學校裡每個人都對他很好（Everyone at school is really nice to me.），然而有個南韓學生 Min-Ho 對他不太友善（He isn't very friendly to me.）。",
+        "合照裡 Min-Ho 比 V 型手勢（V-sign），Brian 問媽媽：What can I do?",
+        "閱讀解析重點：all the time 一直；find one's feet 適應新環境；worry about 擔心；everyone 搭配單數 is；be nice to＋人；be from＋國名。"
+      ]
+    },
+    {
+      "id": "grammar-affirmative",
+      "title": "Grammar 1｜There is / are 肯定句",
+      "page": "自修 p.240",
+      "type": "patterns",
+      "patterns": [
+        {
+          "label": "There is＋a(n)＋單數名詞＋地點",
+          "examples": [
+            "There is a seesaw in the playground.",
+            "There is a chair in the restroom."
+          ]
+        },
+        {
+          "label": "There are＋數字／some＋複數名詞＋地點",
+          "examples": [
+            "There are two slides in the playground.",
+            "There are three oranges on the table."
+          ]
+        },
+        {
+          "label": "there 在此不是地方副詞，是「某處有……」的句型",
+          "examples": [
+            "There are a lot of books in the library."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "grammar-negative",
+      "title": "Grammar 2｜There is / are 否定句",
+      "page": "自修 p.240–241",
+      "type": "patterns",
+      "patterns": [
+        {
+          "label": "There isn't＋a(n)＋單數名詞＋地點",
+          "examples": [
+            "There isn't a swing in the park.",
+            "There isn't a T-shirt in the bedroom."
+          ]
+        },
+        {
+          "label": "There aren't＋any＋複數名詞＋地點（some 改 any）",
+          "examples": [
+            "There aren't any pets in the house.",
+            "There aren't any people in the school."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "grammar-questions",
+      "title": "Grammar 3｜There is / are 問答句",
+      "page": "自修 p.241",
+      "type": "patterns",
+      "patterns": [
+        {
+          "label": "Is there＋a(n)＋單數名詞＋地點?",
+          "examples": [
+            "Is there a book on the desk?",
+            "Yes, there is.",
+            "No, there isn't."
+          ]
+        },
+        {
+          "label": "Are there＋any＋複數名詞＋地點?",
+          "examples": [
+            "Are there any students on the bus?",
+            "Yes, there are.",
+            "No, there aren't."
+          ]
+        },
+        {
+          "label": "some 用於肯定句；any 用於否定句與疑問句",
+          "examples": [
+            "There are some zebras in the zoo.",
+            "Are there any zebras in the zoo?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pronunciation",
+      "title": "Pronunciation｜/l/ /r/ /m/ /n/",
+      "page": "自修 p.244",
+      "type": "table",
+      "columns": [
+        "發音",
+        "例字",
+        "說明"
+      ],
+      "rows": [
+        [
+          "/l/",
+          "look, girl, balloon, small",
+          "舌尖放在上齒齦，類似注音ㄌ；字首像ㄌㄜ"
+        ],
+        [
+          "/r/",
+          "right, robot, chair, your",
+          "舌頭前半往上抬、嘴脣稍圓，類似注音ㄦ；字首像ㄖ"
+        ],
+        [
+          "/m/",
+          "meet, milk, gym, Tom",
+          "雙脣閉上、氣流由鼻腔送出，類似注音ㄇ"
+        ],
+        [
+          "/n/",
+          "news, not, fun, gun",
+          "舌尖放在硬顎、氣流由鼻腔送出，類似注音ㄋ"
+        ]
+      ],
+      "notes": [
+        "四個都是有聲子音，喉嚨會振動。"
+      ]
+    },
+    {
+      "id": "english-club",
+      "title": "English Club｜this is＋人名",
+      "page": "自修 p.245",
+      "type": "patterns",
+      "patterns": [
+        {
+          "label": "面對面介紹自己：I'm...",
+          "examples": [
+            "I'm Mandy."
+          ]
+        },
+        {
+          "label": "打電話介紹自己：this is＋人名",
+          "examples": [
+            "Hello, this is Mandy."
+          ]
+        },
+        {
+          "label": "主持人介紹講者：This is＋人名",
+          "examples": [
+            "This is Mr. Kent Lin."
+          ]
+        },
+        {
+          "label": "講者對觀眾自我介紹：My name is... / I am...",
+          "examples": [
+            "Good evening. My name is Kent Lin."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "on-target",
+      "title": "On Target｜常考字彙、片語與句型",
+      "page": "自修 p.246",
+      "type": "points",
+      "items": [
+        "常考字彙：restroom 廁所、library 圖書館、playground 遊樂場、garden 花園、rest 休息、building 建築物、large 大的、classmate 同班同學、worry 擔心、still 仍然、hungry 飢餓的、meaning 意思、think 想、thing 事物、however 然而、friendly 友善的。",
+        "常考片語：show...around 帶……參觀（Liz can show you around the building.）",
+        "重要句型 1：There is a blanket on the bed. / There are some books on the desk.",
+        "重要句型 2：There isn't a polar bear in the zoo. / There aren't any students in the classroom.",
+        "重要句型 3：Are there any children on the sports field? — Yes, there are."
+      ]
+    },
+    {
+      "id": "exam-focus",
+      "title": "本課高頻考點",
+      "page": "",
+      "type": "points",
+      "items": [
+        "There is 接單數、There are 接複數；a lot of＋複數名詞用 are（There are a lot of sheep.）。",
+        "否定與疑問句 some 改 any：There aren't any... / Are there any...?",
+        "簡答用 there：Yes, there is/are. / No, there isn't/aren't.，不要用 it is / they are。",
+        "one 代替單數名詞、ones 代替複數：There isn't one.（沒有自助餐廳）",
+        "everyone 視為單數：Everyone at school is nice to me.",
+        "shelf→shelves、sandwich→sandwiches、foot→feet、library→libraries 複數變化。",
+        "find one's feet 適應新環境；worry about 擔心；show...around 帶……參觀；go for a walk 散步。",
+        "however 是副詞、but 是連接詞，however 不能連接兩句。",
+        "發音 /l/（look, small）與 /r/（right, chair）、/m/（gym）與 /n/（fun）對比。"
+      ]
+    }
+  ],
+  "sourceNote": "依國中英文自修七年級上學期第六課 p.221–254 整理（原始照片轉錄檔存於 Google Drive 國中教材參考資料／英文／自修／七年級上學期／第六課／整理資料）；屬教材複習參考，整理字彙、對話與閱讀重點、文法、發音與常考句型，不複製自修全文。自修原題（加油站＋段考篇 78 題）另見本課自修題庫。"
+}

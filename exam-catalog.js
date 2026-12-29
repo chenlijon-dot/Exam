@@ -117,9 +117,27 @@
     },
     {
       key: 'english-7-1-lesson-06', code: 'Lesson 6', title: 'Are There Any Shelves Outside the Door?', page: 85,
-      type: 'lesson', referenceReady: false, bankMenuReady: false,
+      type: 'lesson', referenceReady: true, bankMenuReady: true,
+      bankQuestionCounts: { easy: 20, medium: 30, hard: 40 },
+      referencePath: 'chapter-bank/english/7-1/lesson-06/reference.json',
+      banks: {
+        easy: 'chapter-bank/english/7-1/lesson-06/easy.json',
+        medium: 'chapter-bank/english/7-1/lesson-06/medium.json',
+        hard: 'chapter-bank/english/7-1/lesson-06/hard.json'
+      },
+      selfStudyReady: true, selfStudyQuestionCount: 78,
+      selfStudyPath: 'chapter-bank/english/7-1/lesson-06/self-study.json',
+      selfStudyNote: '需要聽音檔的題目（發音加油站 Track 45、聽力篇 Track 46–48）跳過未收錄。',
+      selfStudyGroups: [
+        { key: 'vocabulary', icon: '🔤', label: '字彙加油站', count: 11, desc: '中翻英 6 題＋字彙選擇 5 題（自修 p.231–232）。' },
+        { key: 'dialogue', icon: '💬', label: '對話加油站', count: 5, desc: '綜合測驗 5 題（自修 p.236）。' },
+        { key: 'reading', icon: '📖', label: '閱讀加油站', count: 5, desc: '綜合測驗 5 題（自修 p.239）。' },
+        { key: 'grammar', icon: '✏️', label: '文法加油站', count: 13, desc: '語法測驗 8 題＋依提示作答 5 題（自修 p.242–243）。' },
+        { key: 'exam', icon: '📝', label: '自我挑戰｜段考篇', count: 44, desc: '文意字彙、語法、完成句子、依提示、翻譯、克漏字、閱讀（自修 p.248–252）。' },
+        { key: 'all', icon: '📘', label: '全部自修原題', count: 78, desc: '加油站＋段考篇一次做完；聽力題（Track 45–48）跳過未收錄。' }
+      ],
       detail: '轉學生的第一天｜各國手勢學問大！', readingSkill: 'Making Inferences 推論',
-      desc: '學校設施、文化差異；There is / are 問答句。'
+      desc: '學校設施、文化差異；There is / are 問答句；教材參考資料、自編 20/30/40 與自修原題 78 題已建立。'
     },
     {
       key: 'english-7-1-review-03', code: 'Review 3', title: 'Lesson 5–6 複習', page: 101,
@@ -972,7 +990,7 @@
       <button class="catalog-back" id="backEnglishLessonBtn">← 返回 ${lesson.code}</button>
       <div class="catalog-path">英文　›　七年級上學期（一上）　›　第一冊　›　${lesson.code}　›　自修題庫</div>
       <h2 class="catalog-title">${lesson.code}　${lesson.title}｜自修原題</h2>
-      <p class="catalog-sub">自修加油站與自我挑戰段考篇原題，保留原題號與原選項順序；答案依原書 Answers 核對。需要聽音檔的題目（發音加油站 Track 38、聽力篇 Track 39–41）跳過未收錄。</p>
+      <p class="catalog-sub">自修加油站與自我挑戰段考篇原題，保留原題號與原選項順序；答案依原書 Answers 核對。${lesson.selfStudyNote || '需要聽音檔的題目（發音加油站 Track 38、聽力篇 Track 39–41）跳過未收錄。'}</p>
       <div class="catalog-grid">
         ${lesson.selfStudyGroups.map(group => `
           <button class="catalog-card" data-english-self-study-group="${group.key}">

@@ -1,0 +1,821 @@
+{
+  "schemaVersion": 1,
+  "exam": {
+    "key": "english-7-1-lesson-06-hard",
+    "examType": "english-school-lesson-practice",
+    "examTypeLabel": "英文七上 Lesson 6",
+    "subject": "english",
+    "subjectLabel": "英文",
+    "title": "Lesson 6｜Are There Any Shelves Outside the Door?｜困難",
+    "subtitle": "40 題｜字彙、文法、情境與閱讀",
+    "unit": "英文七上｜Lesson 6",
+    "difficulty": "english-7-1-lesson-06-hard",
+    "difficultyLabel": "困難",
+    "scoreMode": "percent",
+    "preserveOptionOrder": false,
+    "analysisEligible": true,
+    "sourceNote": "依國中英文自修七年級上學期第六課 p.221–254（字彙、對話、閱讀、文法、發音、English Club、On Target）自編；非官方試題，自修原題另見自修題庫。"
+  },
+  "questions": [
+    {
+      "questionId": "26122911500201",
+      "revision": 1,
+      "number": 1,
+      "q": "Choose the correct sentence.",
+      "o": [
+        "There are a lot of sheep in the photo.",
+        "There is a lot of sheep in the photo.",
+        "There are a lot of sheeps in the photo.",
+        "There is a lot of sheeps in the photo."
+      ],
+      "a": 0,
+      "fixedOptions": false,
+      "conceptIds": [
+        "english-7-1-l6-there-is-are"
+      ],
+      "e": "sheep 單複數同形，a lot of＋複數用 are。",
+      "sourceType": "practice-generated",
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "26122911500202",
+      "revision": 1,
+      "number": 2,
+      "q": "There aren't _____ books on the shelf. There is only one.",
+      "o": [
+        "much",
+        "a",
+        "some book",
+        "a lot of"
+      ],
+      "a": 3,
+      "fixedOptions": false,
+      "conceptIds": [
+        "english-7-1-l6-there-is-are"
+      ],
+      "e": "aren't a lot of books 沒有很多書。",
+      "sourceType": "practice-generated",
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "26122911500203",
+      "revision": 1,
+      "number": 3,
+      "q": "A: ______ are there in that red bag? B: There are eight oranges.",
+      "o": [
+        "Where",
+        "Who",
+        "What",
+        "How"
+      ],
+      "a": 2,
+      "fixedOptions": false,
+      "conceptIds": [
+        "english-7-1-l6-there-is-are"
+      ],
+      "e": "問有什麼用 What。",
+      "sourceType": "practice-generated",
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "26122911500204",
+      "revision": 1,
+      "number": 4,
+      "q": "Everyone in my class _____ nice to the new student.",
+      "o": [
+        "×",
+        "is",
+        "are",
+        "be"
+      ],
+      "a": 1,
+      "fixedOptions": false,
+      "conceptIds": [
+        "english-7-1-l6-there-is-are"
+      ],
+      "e": "everyone 單數 is。",
+      "sourceType": "practice-generated",
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "26122911500205",
+      "revision": 1,
+      "number": 5,
+      "q": "Larry's idea is good. ______, it can't work.",
+      "o": [
+        "However",
+        "But however",
+        "Because",
+        "So but"
+      ],
+      "a": 0,
+      "fixedOptions": false,
+      "conceptIds": [
+        "english-7-1-l6-vocabulary"
+      ],
+      "e": "however 副詞置句首表轉折，不能連接兩句。",
+      "sourceType": "practice-generated",
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "26122911500206",
+      "revision": 1,
+      "number": 6,
+      "q": "Arthur is tall enough. ______, he can't play basketball.",
+      "o": [
+        "But",
+        "So",
+        "Because",
+        "However"
+      ],
+      "a": 3,
+      "fixedOptions": false,
+      "conceptIds": [
+        "english-7-1-l6-vocabulary"
+      ],
+      "e": "However 然而。",
+      "sourceType": "practice-generated",
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "26122911500207",
+      "revision": 1,
+      "number": 7,
+      "q": "There are _____ birds in the tree.",
+      "o": [
+        "a",
+        "any bird",
+        "a lot of",
+        "much"
+      ],
+      "a": 2,
+      "fixedOptions": false,
+      "conceptIds": [
+        "english-7-1-l6-vocabulary"
+      ],
+      "e": "a lot of＋複數名詞。",
+      "sourceType": "practice-generated",
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "26122911500208",
+      "revision": 1,
+      "number": 8,
+      "q": "Put on your shoes and _____ them inside.",
+      "o": [
+        "rest",
+        "wear",
+        "put",
+        "find"
+      ],
+      "a": 1,
+      "fixedOptions": false,
+      "conceptIds": [
+        "english-7-1-l6-vocabulary"
+      ],
+      "e": "put on 穿上（動作），wear 穿著（狀態）。",
+      "sourceType": "practice-generated",
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "26122911500209",
+      "revision": 1,
+      "number": 9,
+      "q": "I'm looking for my watch, but I can't _____ it.",
+      "o": [
+        "find",
+        "look",
+        "wear",
+        "show"
+      ],
+      "a": 0,
+      "fixedOptions": false,
+      "conceptIds": [
+        "english-7-1-l6-vocabulary"
+      ],
+      "e": "look for 尋找，find 找到。",
+      "sourceType": "practice-generated",
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "26122911500210",
+      "revision": 1,
+      "number": 10,
+      "q": "The _____ of this word is '友善的'.",
+      "o": [
+        "thing",
+        "rest",
+        "gate",
+        "meaning"
+      ],
+      "a": 3,
+      "fixedOptions": false,
+      "conceptIds": [
+        "english-7-1-l6-vocabulary"
+      ],
+      "e": "meaning 意思。",
+      "sourceType": "practice-generated",
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "26122911500211",
+      "revision": 1,
+      "number": 11,
+      "q": "Are there any _____ outside the library?",
+      "o": [
+        "shelfs",
+        "shelveses",
+        "shelves",
+        "shelf"
+      ],
+      "a": 2,
+      "fixedOptions": false,
+      "conceptIds": [
+        "english-7-1-l6-vocabulary"
+      ],
+      "e": "shelf 複數 shelves。",
+      "sourceType": "practice-generated",
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "26122911500212",
+      "revision": 1,
+      "number": 12,
+      "q": "He can eat five _____.",
+      "o": [
+        "sandwiche",
+        "sandwiches",
+        "sandwich",
+        "sandwichs"
+      ],
+      "a": 1,
+      "fixedOptions": false,
+      "conceptIds": [
+        "english-7-1-l6-vocabulary"
+      ],
+      "e": "sandwich 複數 sandwiches。",
+      "sourceType": "practice-generated",
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "26122911500213",
+      "revision": 1,
+      "number": 13,
+      "q": "Choose the correct question.",
+      "o": [
+        "Are there any meetings in the morning?",
+        "Is there any meetings in the morning?",
+        "Are there some meeting in the morning?",
+        "There are any meetings in the morning?"
+      ],
+      "a": 0,
+      "fixedOptions": false,
+      "conceptIds": [
+        "english-7-1-l6-there-is-are"
+      ],
+      "e": "meetings 複數＋any 用 Are there...?",
+      "sourceType": "practice-generated",
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "26122911500214",
+      "revision": 1,
+      "number": 14,
+      "q": "There _____ any dragons in the movie.",
+      "o": [
+        "aren't",
+        "don't",
+        "doesn't",
+        "isn't"
+      ],
+      "a": 0,
+      "fixedOptions": false,
+      "conceptIds": [
+        "english-7-1-l6-there-is-are"
+      ],
+      "e": "dragons 複數否定 aren't。",
+      "sourceType": "practice-generated",
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "26122911500215",
+      "revision": 1,
+      "number": 15,
+      "q": "A: Are there twenty students in the classroom? B: _____.",
+      "o": [
+        "No, they aren't.",
+        "No, it isn't.",
+        "No, there aren't.",
+        "No, there isn't."
+      ],
+      "a": 2,
+      "fixedOptions": false,
+      "conceptIds": [
+        "english-7-1-l6-there-is-are"
+      ],
+      "e": "簡答用 there aren't。",
+      "sourceType": "practice-generated",
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "26122911500216",
+      "revision": 1,
+      "number": 16,
+      "q": "Yes, there are _____ boys in the gym. (十五個)",
+      "o": [
+        "five",
+        "fifteen",
+        "fiveteen",
+        "fifty"
+      ],
+      "a": 1,
+      "fixedOptions": false,
+      "conceptIds": [
+        "english-7-1-l6-there-is-are"
+      ],
+      "e": "fifteen 十五。",
+      "sourceType": "practice-generated",
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "26122911500217",
+      "revision": 1,
+      "number": 17,
+      "q": "Which is NOT true about the club schedule? (English club: Room 306, 20 members)",
+      "o": [
+        "The English club has twenty members.",
+        "The English club is in Room 306.",
+        "The English club has thirty members.",
+        "Mr. Smith is the English teacher."
+      ],
+      "a": 2,
+      "fixedOptions": false,
+      "conceptIds": [
+        "english-7-1-l6-reading"
+      ],
+      "e": "English 社團 20 人，不是 30 人。",
+      "sourceType": "practice-generated",
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "26122911500218",
+      "revision": 1,
+      "number": 18,
+      "q": "Ted's club has 25 students and his teacher is a good dancer. His club is _____.",
+      "o": [
+        "badminton",
+        "reading",
+        "math",
+        "dance"
+      ],
+      "a": 3,
+      "fixedOptions": false,
+      "conceptIds": [
+        "english-7-1-l6-reading"
+      ],
+      "e": "dance 社團 25 人、老師 Ms. Tsai。",
+      "sourceType": "practice-generated",
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "26122911500219",
+      "revision": 1,
+      "number": 19,
+      "q": "Room 105 is next to the library. Which club is there?",
+      "o": [
+        "English",
+        "reading",
+        "math",
+        "dance"
+      ],
+      "a": 3,
+      "fixedOptions": false,
+      "conceptIds": [
+        "english-7-1-l6-reading"
+      ],
+      "e": "Room 105 是 dance 社團。",
+      "sourceType": "practice-generated",
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "26122911500220",
+      "revision": 1,
+      "number": 20,
+      "q": "No food or drinks in the _____.",
+      "o": [
+        "playground",
+        "gym",
+        "library",
+        "garden"
+      ],
+      "a": 1,
+      "fixedOptions": false,
+      "conceptIds": [
+        "english-7-1-l6-reading"
+      ],
+      "e": "NOTICE：體育館內不可飲食。",
+      "sourceType": "practice-generated",
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "26122911500221",
+      "revision": 1,
+      "number": 21,
+      "q": "With our help, Dora can _____ here.",
+      "o": [
+        "find her feet",
+        "find her foot",
+        "looks for feet",
+        "worry feet"
+      ],
+      "a": 0,
+      "fixedOptions": false,
+      "conceptIds": [
+        "english-7-1-l6-reading"
+      ],
+      "e": "find one's feet 適應新環境。",
+      "sourceType": "practice-generated",
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "26122911500222",
+      "revision": 1,
+      "number": 22,
+      "q": "We worry about Dora and want to _____ her around our city.",
+      "o": [
+        "look",
+        "wear",
+        "find",
+        "show"
+      ],
+      "a": 3,
+      "fixedOptions": false,
+      "conceptIds": [
+        "english-7-1-l6-vocabulary"
+      ],
+      "e": "show...around 帶……參觀。",
+      "sourceType": "practice-generated",
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "26122911500223",
+      "revision": 1,
+      "number": 23,
+      "q": "Which pair has the same sound?",
+      "o": [
+        "meet / news",
+        "gym / fun",
+        "look / small",
+        "right / look"
+      ],
+      "a": 2,
+      "fixedOptions": false,
+      "conceptIds": [
+        "english-7-1-l6-pronunciation"
+      ],
+      "e": "look 與 small 都有 /l/。",
+      "sourceType": "practice-generated",
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "26122911500224",
+      "revision": 1,
+      "number": 24,
+      "q": "Which word does NOT have the /n/ sound?",
+      "o": [
+        "gym",
+        "news",
+        "fun",
+        "gun"
+      ],
+      "a": 0,
+      "fixedOptions": false,
+      "conceptIds": [
+        "english-7-1-l6-pronunciation"
+      ],
+      "e": "gym 是 /m/，其餘有 /n/。",
+      "sourceType": "practice-generated",
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "26122911500225",
+      "revision": 1,
+      "number": 25,
+      "q": "Which word has the /r/ sound at the end?",
+      "o": [
+        "chair",
+        "look",
+        "meet",
+        "small"
+      ],
+      "a": 0,
+      "fixedOptions": false,
+      "conceptIds": [
+        "english-7-1-l6-pronunciation"
+      ],
+      "e": "chair 字尾 r 發 /r/。",
+      "sourceType": "practice-generated",
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "26122911500226",
+      "revision": 1,
+      "number": 26,
+      "q": "Hello, this is Mandy. — This is used when _____.",
+      "o": [
+        "meeting face to face only",
+        "writing a letter",
+        "taking a photo",
+        "talking on the phone"
+      ],
+      "a": 3,
+      "fixedOptions": false,
+      "conceptIds": [
+        "english-7-1-l6-vocabulary"
+      ],
+      "e": "打電話用 this is＋人名。",
+      "sourceType": "practice-generated",
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "26122911500227",
+      "revision": 1,
+      "number": 27,
+      "q": "The host says, \"_____ Mr. Kent Lin.\"",
+      "o": [
+        "My name",
+        "He name is",
+        "This is",
+        "I'm"
+      ],
+      "a": 2,
+      "fixedOptions": false,
+      "conceptIds": [
+        "english-7-1-l6-vocabulary"
+      ],
+      "e": "主持人介紹講者用 This is＋人名。",
+      "sourceType": "practice-generated",
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "26122911500228",
+      "revision": 1,
+      "number": 28,
+      "q": "There is _____ old tree beside the house.",
+      "o": [
+        "some",
+        "an",
+        "a",
+        "any"
+      ],
+      "a": 1,
+      "fixedOptions": false,
+      "conceptIds": [
+        "english-7-1-l6-there-is-are"
+      ],
+      "e": "old 母音開頭用 an。",
+      "sourceType": "practice-generated",
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "26122911500229",
+      "revision": 1,
+      "number": 29,
+      "q": "Is there _____ smartphone under the books?",
+      "o": [
+        "a",
+        "any",
+        "some",
+        "many"
+      ],
+      "a": 0,
+      "fixedOptions": false,
+      "conceptIds": [
+        "english-7-1-l6-there-is-are"
+      ],
+      "e": "單數名詞用 a。",
+      "sourceType": "practice-generated",
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "26122911500230",
+      "revision": 1,
+      "number": 30,
+      "q": "There are some zebras in the zoo. → Question:",
+      "o": [
+        "Is there any zebras in the zoo?",
+        "Are there some zebra in the zoo?",
+        "There are any zebras in the zoo?",
+        "Are there any zebras in the zoo?"
+      ],
+      "a": 3,
+      "fixedOptions": false,
+      "conceptIds": [
+        "english-7-1-l6-there-is-are"
+      ],
+      "e": "疑問句 some 改 any、are 提前。",
+      "sourceType": "practice-generated",
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "26122911500231",
+      "revision": 1,
+      "number": 31,
+      "q": "My brothers have hot dogs _____ lunch on Mondays.",
+      "o": [
+        "of",
+        "to",
+        "for",
+        "from"
+      ],
+      "a": 2,
+      "fixedOptions": false,
+      "conceptIds": [
+        "english-7-1-l6-there-is-are"
+      ],
+      "e": "have...for lunch。",
+      "sourceType": "practice-generated",
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "26122911500232",
+      "revision": 1,
+      "number": 32,
+      "q": "In the Dialogue, there aren't any _____ in Ann's school.",
+      "o": [
+        "libraries",
+        "cafeterias",
+        "classrooms",
+        "gyms"
+      ],
+      "a": 1,
+      "fixedOptions": false,
+      "conceptIds": [
+        "english-7-1-l6-dialogue"
+      ],
+      "e": "學校沒有自助餐廳 cafeterias。",
+      "sourceType": "practice-generated",
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "26122911500233",
+      "revision": 1,
+      "number": 33,
+      "q": "Min-Ho can wear his shoes _____.",
+      "o": [
+        "inside",
+        "outside the door shelf",
+        "on the shelf",
+        "in the basket"
+      ],
+      "a": 0,
+      "fixedOptions": false,
+      "conceptIds": [
+        "english-7-1-l6-dialogue"
+      ],
+      "e": "可以在裡面穿鞋 inside。",
+      "sourceType": "practice-generated",
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "26122911500234",
+      "revision": 1,
+      "number": 34,
+      "q": "Brian has _____ for lunch today.",
+      "o": [
+        "a banana and milk",
+        "hot dogs",
+        "a large cake",
+        "sandwiches and an apple"
+      ],
+      "a": 3,
+      "fixedOptions": false,
+      "conceptIds": [
+        "english-7-1-l6-dialogue"
+      ],
+      "e": "三明治和一顆蘋果。",
+      "sourceType": "practice-generated",
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "26122911500235",
+      "revision": 1,
+      "number": 35,
+      "q": "Everyone _____ really nice to me.",
+      "o": [
+        "in school are",
+        "school is are",
+        "at school is",
+        "at school are"
+      ],
+      "a": 2,
+      "fixedOptions": false,
+      "conceptIds": [
+        "english-7-1-l6-reading"
+      ],
+      "e": "everyone 單數 is。",
+      "sourceType": "practice-generated",
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "26122911500236",
+      "revision": 1,
+      "number": 36,
+      "q": "There are a lot of different _____ in Taiwan.",
+      "o": [
+        "thinges",
+        "things",
+        "thing",
+        "a thing"
+      ],
+      "a": 1,
+      "fixedOptions": false,
+      "conceptIds": [
+        "english-7-1-l6-reading"
+      ],
+      "e": "a lot of＋複數 things。",
+      "sourceType": "practice-generated",
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "26122911500237",
+      "revision": 1,
+      "number": 37,
+      "q": "Choose the correct sentence.",
+      "o": [
+        "There isn't one in our school.",
+        "There isn't ones in our school.",
+        "There aren't one in our school.",
+        "There isn't it one in our school."
+      ],
+      "a": 0,
+      "fixedOptions": false,
+      "conceptIds": [
+        "english-7-1-l6-there-is-are"
+      ],
+      "e": "one 代替單數名詞。",
+      "sourceType": "practice-generated",
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "26122911500238",
+      "revision": 1,
+      "number": 38,
+      "q": "A: Can I have a banana? B: Sure. There's _____ on the table.",
+      "o": [
+        "ones",
+        "them",
+        "it one",
+        "one"
+      ],
+      "a": 3,
+      "fixedOptions": false,
+      "conceptIds": [
+        "english-7-1-l6-there-is-are"
+      ],
+      "e": "one 代替 banana。",
+      "sourceType": "practice-generated",
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "26122911500239",
+      "revision": 1,
+      "number": 39,
+      "q": "What are you doing? — I'm _____ my watch.",
+      "o": [
+        "finds",
+        "shows around",
+        "looking for",
+        "looking at watch"
+      ],
+      "a": 2,
+      "fixedOptions": false,
+      "conceptIds": [
+        "english-7-1-l6-vocabulary"
+      ],
+      "e": "looking for 尋找。",
+      "sourceType": "practice-generated",
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "26122911500240",
+      "revision": 1,
+      "number": 40,
+      "q": "Don't worry. There are two sandwiches in my _____.",
+      "o": [
+        "garden",
+        "bag",
+        "shelf",
+        "gate"
+      ],
+      "a": 1,
+      "fixedOptions": false,
+      "conceptIds": [
+        "english-7-1-l6-there-is-are"
+      ],
+      "e": "三明治在包包 bag 裡。",
+      "sourceType": "practice-generated",
+      "lifecycle": "active"
+    }
+  ]
+}

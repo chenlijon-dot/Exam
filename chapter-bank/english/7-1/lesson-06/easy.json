@@ -1,0 +1,421 @@
+{
+  "schemaVersion": 1,
+  "exam": {
+    "key": "english-7-1-lesson-06-easy",
+    "examType": "english-school-lesson-practice",
+    "examTypeLabel": "英文七上 Lesson 6",
+    "subject": "english",
+    "subjectLabel": "英文",
+    "title": "Lesson 6｜Are There Any Shelves Outside the Door?｜簡易",
+    "subtitle": "20 題｜字彙、文法、情境與閱讀",
+    "unit": "英文七上｜Lesson 6",
+    "difficulty": "english-7-1-lesson-06-easy",
+    "difficultyLabel": "簡易",
+    "scoreMode": "percent",
+    "preserveOptionOrder": false,
+    "analysisEligible": true,
+    "sourceNote": "依國中英文自修七年級上學期第六課 p.221–254（字彙、對話、閱讀、文法、發音、English Club、On Target）自編；非官方試題，自修原題另見自修題庫。"
+  },
+  "questions": [
+    {
+      "questionId": "26122911500001",
+      "revision": 1,
+      "number": 1,
+      "q": "We play basketball on the basketball _____.",
+      "o": [
+        "court",
+        "field",
+        "garden",
+        "library"
+      ],
+      "a": 0,
+      "fixedOptions": false,
+      "conceptIds": [
+        "english-7-1-l6-vocabulary"
+      ],
+      "e": "basketball court 籃球場。",
+      "sourceType": "practice-generated",
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "26122911500002",
+      "revision": 1,
+      "number": 2,
+      "q": "Please be quiet in the _____.",
+      "o": [
+        "library",
+        "playground",
+        "gate",
+        "gym"
+      ],
+      "a": 0,
+      "fixedOptions": false,
+      "conceptIds": [
+        "english-7-1-l6-vocabulary"
+      ],
+      "e": "圖書館 library 要安靜。",
+      "sourceType": "practice-generated",
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "26122911500003",
+      "revision": 1,
+      "number": 3,
+      "q": "Children play on the swing and the slide in the _____.",
+      "o": [
+        "playground",
+        "basket",
+        "restroom",
+        "building"
+      ],
+      "a": 0,
+      "fixedOptions": false,
+      "conceptIds": [
+        "english-7-1-l6-vocabulary"
+      ],
+      "e": "playground 遊樂場。",
+      "sourceType": "practice-generated",
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "26122911500004",
+      "revision": 1,
+      "number": 4,
+      "q": "There is a _____ in the park. We can play on it.",
+      "o": [
+        "building",
+        "seesaw",
+        "shelf",
+        "sandwich"
+      ],
+      "a": 1,
+      "fixedOptions": false,
+      "conceptIds": [
+        "english-7-1-l6-vocabulary"
+      ],
+      "e": "seesaw 蹺蹺板。",
+      "sourceType": "practice-generated",
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "26122911500005",
+      "revision": 1,
+      "number": 5,
+      "q": "I'm _____. I want a sandwich.",
+      "o": [
+        "friendly",
+        "hungry",
+        "large",
+        "still"
+      ],
+      "a": 1,
+      "fixedOptions": false,
+      "conceptIds": [
+        "english-7-1-l6-vocabulary"
+      ],
+      "e": "想吃東西是 hungry 飢餓的。",
+      "sourceType": "practice-generated",
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "26122911500006",
+      "revision": 1,
+      "number": 6,
+      "q": "Tom is my _____. We are in the same class.",
+      "o": [
+        "teacher",
+        "building",
+        "garden",
+        "classmate"
+      ],
+      "a": 3,
+      "fixedOptions": false,
+      "conceptIds": [
+        "english-7-1-l6-vocabulary"
+      ],
+      "e": "同班的是 classmate。",
+      "sourceType": "practice-generated",
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "26122911500007",
+      "revision": 1,
+      "number": 7,
+      "q": "Don't _____. Everything is OK.",
+      "o": [
+        "find",
+        "rest",
+        "worry",
+        "wear"
+      ],
+      "a": 2,
+      "fixedOptions": false,
+      "conceptIds": [
+        "english-7-1-l6-vocabulary"
+      ],
+      "e": "Don't worry. 別擔心。",
+      "sourceType": "practice-generated",
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "26122911500008",
+      "revision": 1,
+      "number": 8,
+      "q": "There _____ a book on the desk.",
+      "o": [
+        "am",
+        "is",
+        "are",
+        "be"
+      ],
+      "a": 1,
+      "fixedOptions": false,
+      "conceptIds": [
+        "english-7-1-l6-there-is-are"
+      ],
+      "e": "a book 單數用 There is。",
+      "sourceType": "practice-generated",
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "26122911500009",
+      "revision": 1,
+      "number": 9,
+      "q": "There _____ two slides in the playground.",
+      "o": [
+        "is",
+        "are",
+        "be",
+        "am"
+      ],
+      "a": 1,
+      "fixedOptions": false,
+      "conceptIds": [
+        "english-7-1-l6-there-is-are"
+      ],
+      "e": "two slides 複數用 There are。",
+      "sourceType": "practice-generated",
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "26122911500010",
+      "revision": 1,
+      "number": 10,
+      "q": "There _____ any pets in the house.",
+      "o": [
+        "aren't",
+        "don't",
+        "doesn't",
+        "isn't"
+      ],
+      "a": 0,
+      "fixedOptions": false,
+      "conceptIds": [
+        "english-7-1-l6-there-is-are"
+      ],
+      "e": "any pets 複數否定用 aren't。",
+      "sourceType": "practice-generated",
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "26122911500011",
+      "revision": 1,
+      "number": 11,
+      "q": "_____ there a gym in your school?",
+      "o": [
+        "Do",
+        "Does",
+        "Are",
+        "Is"
+      ],
+      "a": 3,
+      "fixedOptions": false,
+      "conceptIds": [
+        "english-7-1-l6-there-is-are"
+      ],
+      "e": "a gym 單數問句用 Is there...?",
+      "sourceType": "practice-generated",
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "26122911500012",
+      "revision": 1,
+      "number": 12,
+      "q": "Are there any students on the bus? — No, _____.",
+      "o": [
+        "it isn't",
+        "there isn't",
+        "there aren't",
+        "they aren't"
+      ],
+      "a": 2,
+      "fixedOptions": false,
+      "conceptIds": [
+        "english-7-1-l6-there-is-are"
+      ],
+      "e": "否定簡答 No, there aren't.",
+      "sourceType": "practice-generated",
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "26122911500013",
+      "revision": 1,
+      "number": 13,
+      "q": "I have _____ friends in Taipei.",
+      "o": [
+        "some",
+        "any",
+        "a",
+        "much"
+      ],
+      "a": 0,
+      "fixedOptions": false,
+      "conceptIds": [
+        "english-7-1-l6-there-is-are"
+      ],
+      "e": "肯定句用 some。",
+      "sourceType": "practice-generated",
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "26122911500014",
+      "revision": 1,
+      "number": 14,
+      "q": "There aren't _____ books on the shelf.",
+      "o": [
+        "any",
+        "a",
+        "much",
+        "some"
+      ],
+      "a": 0,
+      "fixedOptions": false,
+      "conceptIds": [
+        "english-7-1-l6-there-is-are"
+      ],
+      "e": "否定句用 any。",
+      "sourceType": "practice-generated",
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "26122911500015",
+      "revision": 1,
+      "number": 15,
+      "q": "Let's go for a _____ in the park.",
+      "o": [
+        "foot",
+        "building",
+        "walk",
+        "gym"
+      ],
+      "a": 2,
+      "fixedOptions": false,
+      "conceptIds": [
+        "english-7-1-l6-dialogue"
+      ],
+      "e": "go for a walk 去散步。",
+      "sourceType": "practice-generated",
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "26122911500016",
+      "revision": 1,
+      "number": 16,
+      "q": "I can work out in the gym _____ school.",
+      "o": [
+        "outside",
+        "after",
+        "inside",
+        "around"
+      ],
+      "a": 1,
+      "fixedOptions": false,
+      "conceptIds": [
+        "english-7-1-l6-dialogue"
+      ],
+      "e": "after school 放學後。",
+      "sourceType": "practice-generated",
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "26122911500017",
+      "revision": 1,
+      "number": 17,
+      "q": "Everyone at school _____ nice to Brian.",
+      "o": [
+        "is",
+        "are",
+        "am",
+        "be"
+      ],
+      "a": 0,
+      "fixedOptions": false,
+      "conceptIds": [
+        "english-7-1-l6-reading"
+      ],
+      "e": "everyone 單數用 is。",
+      "sourceType": "practice-generated",
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "26122911500018",
+      "revision": 1,
+      "number": 18,
+      "q": "Min-Ho is _____ South Korea.",
+      "o": [
+        "for",
+        "from",
+        "at",
+        "to"
+      ],
+      "a": 1,
+      "fixedOptions": false,
+      "conceptIds": [
+        "english-7-1-l6-reading"
+      ],
+      "e": "be from 來自。",
+      "sourceType": "practice-generated",
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "26122911500019",
+      "revision": 1,
+      "number": 19,
+      "q": "Which word has the /l/ sound?",
+      "o": [
+        "meet",
+        "news",
+        "right",
+        "look"
+      ],
+      "a": 3,
+      "fixedOptions": false,
+      "conceptIds": [
+        "english-7-1-l6-pronunciation"
+      ],
+      "e": "look 的 l 發 /l/。",
+      "sourceType": "practice-generated",
+      "lifecycle": "active"
+    },
+    {
+      "questionId": "26122911500020",
+      "revision": 1,
+      "number": 20,
+      "q": "Hello, _____ Mandy. (on the phone)",
+      "o": [
+        "my name",
+        "I'm",
+        "this is",
+        "she is"
+      ],
+      "a": 2,
+      "fixedOptions": false,
+      "conceptIds": [
+        "english-7-1-l6-vocabulary"
+      ],
+      "e": "打電話介紹自己用 this is＋人名。",
+      "sourceType": "practice-generated",
+      "lifecycle": "active"
+    }
+  ]
+}
